@@ -18,30 +18,30 @@ Interviews conducted:
 
 <hr>
 
-3. Summary of interviews (Audio)
-- Audio interview 1: [Summary]()
-- Complete Audio interview 1: [Audio]()
-- Transcript Interview 1: [Transcript Interview 1]()
+3. Summary of interviews 
+- Audio interview 1: [Summary]
+- Complete Audio interview 1: [Audio]
+- Transcript Interview 1: [Transcript Interview 1]
 
-- Audio interview 2: [Summary]()
-- Complete Audio interview 2: [Audio]()
-- Transcript Interview 2: [Transcript Interview 2]()
+- Audio interview 2: [Summary]
+- Complete Audio interview 2: [Audio]
+- Transcript Interview 2: [Transcript Interview 2]
 
-- Audio interview 3: [Summary]()
-- Complete Audio interview 3: [Audio]()
-- Transcript Interview 3: [Transcript Interview 3]()
+- Audio interview 3: [Summary]
+- Complete Audio interview 3: [Audio]
+- Transcript Interview 3: [Transcript Interview 3]
 
-- Audio interview 4: [Summary]()
-- Complete Audio interview 4: [Audio]()
-- Transcript Interview 4: [Transcript Interview 4]()
+- Audio interview 4: [Summary
+- Complete Audio interview 4: [Audio]
+- Transcript Interview 4: [Transcript Interview 4]
 
-- Audio interview 5: [Summary]()
-- Complete Audio interview 5: [Audio]()
-- Transcript Interview 5: [Transcript Interview 5]()
+- Audio interview 5: [Summary]
+- Complete Audio interview 5: [Audio]
+- Transcript Interview 5: [Transcript Interview 5]
 
-- Audio interview 6: [Summary]()
-- Complete Audio interview 6: [Audio]()
-- Transcript Interview 6: [Transcript Interview 6]()
+- Audio interview 6: [Summary]
+- Complete Audio interview 6: [Audio]
+- Transcript Interview 6: [Transcript Interview 6]
 
 
 <hr>
