@@ -85,7 +85,7 @@ Journey Map 2: Portal for tutoring for students struggling at learning some topi
 
 <hr>
 
-Selected Solutions – Emotional Music App
+Selected Solutions 
 
 
 <hr>
