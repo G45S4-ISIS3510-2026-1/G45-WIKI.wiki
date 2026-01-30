@@ -95,6 +95,14 @@ Selected Solutions
 
 
 
-Prototype preview
+Prototype Preview
 
-![images](https://github.com/user-attachments/assets/c0be6e65-c589-4b48-a231-00a2b0034e9a)
+| Home | Tutor Profile |
+|------|------------|
+| <img src="https://github.com/user-attachments/assets/daeec7ed-f63b-41bf-af73-8ceab8a2e308" width="250"/> | <img src="https://github.com/user-attachments/assets/7911d6a7-2110-4a64-87f0-f40804832338" width="250"/> |
+
+| Create Request | Tutor Offers List |
+|---------------|----------------|
+| <img src="https://github.com/user-attachments/assets/ef0af785-47aa-4825-a49b-134cb82d9af2" width="250"/> | <img src="https://github.com/user-attachments/assets/72ab003e-d509-437d-beb8-c5b0d04f2dc4" width="250"/> |
+
+
