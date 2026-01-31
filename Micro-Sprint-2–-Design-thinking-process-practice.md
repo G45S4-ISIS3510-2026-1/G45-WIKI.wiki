@@ -32,7 +32,7 @@ Interviews conducted:
 - Interview 3 – Conducted by: Mateo Jurado ([Interview 3])
 
 - Interview 4 – Conducted by: Carlos Vargas ([Interview 4])
-- Interview 5 – Conducted by: Juan Pablo Jerez ([Interview 5])
+- Interview 5 – Conducted by: Juan Pablo Jerez ([[Interview 5]])
 - Interview 6 – Conducted by: Diego Molano ([Interview 6])
 
 <hr>
