@@ -159,7 +159,7 @@ Example: User unable to... | He couldn't... | He got stuck in... | Because the i
 
 Journey Map 1: University Marketplace / Bartering App
 
-<img width="3256" height="2045" alt="🚴_♂️ User Journey Map Kit (Community)" src="https://github.com/user-attachments/assets/e6de3304-6ba9-4fac-a419-3630256e7a44" />
+<img width="1300" height="1000" alt="🚴_♂️ User Journey Map Kit (Community)" src="https://github.com/user-attachments/assets/e6de3304-6ba9-4fac-a419-3630256e7a44" />
 
 
 
