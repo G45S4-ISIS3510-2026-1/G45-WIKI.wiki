@@ -65,8 +65,8 @@ Full Interviews and Transcripts:
 - Audio interview 2: [Audio](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/MS2/Interviews/Audios/Interview%2B2-Nicolas%2BBallen-Marketplace.mp3)
 - Transcript Interview 2: [Transcripts](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/tree/main/MS2/Interviews/Transcripts/Interview%202)
 
-- Audio interview 3: 
-- Transcript Interview 3: [Transcript Interview 3]
+- Audio interview 3: (https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/MS2/Interviews/Audios/entrevista_moviles.mp3)
+- Transcript Interview 3: (https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/MS2/Interviews/Transcripts/Interview%202/Entrevista_mateo.pdf)
 
 - Audio interview 4: 
 - Transcript Interview 4: [Transcript Interview 4]
