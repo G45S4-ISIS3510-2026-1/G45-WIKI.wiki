@@ -9,7 +9,7 @@
 2. Interview structure
 Interviews conducted:
 
-- Interview 1 – Conducted by: Santiago Carrillo ([Interview 1])
+- Interview 1 – Conducted by: Santiago Carrillo [Interview 1](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Transcript-%E2%80%90-David-Carrillo)
 - Interview 2 – Conducted by: Nicolás Ballén (University Marketplace)
 
 | Stage | Question in Spanish | Question in English | Purpose |
