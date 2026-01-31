@@ -55,7 +55,7 @@ Interviews conducted:
 
 3. Summary of interviews 
 
-Interviews' Summary:  [Audio]
+Interviews' Summary:  [Audio](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/MS2/Interviews/Audios/Summary/Interviews%20Summary%20%E2%80%90%20Hecho%20con%20Clipchamp.m4a)
 
 Full Interviews and Transcripts:
 
