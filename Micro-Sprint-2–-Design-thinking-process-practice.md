@@ -120,6 +120,20 @@ Example: User unable to... | He couldn't... | He got stuck in... | Because the i
 
 - Insights Interview 4: ([Interview 4 Insights])
 - Insights Interview 5: ([Interview 5 Insights](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/MS2/Interviews/insights/insightsInterview5.txt))
+
+| Situation | What | How | Why | Who |
+|----------|------|-----|-----|-----|
+| 1. Needing academic materials occasionally | The student needs to acquire academic materials only at specific moments of the semester (exams or particular assignments). | Goes to the university stationery store or buys online depending on urgency and availability. | Because his degree program rarely requires physical materials. | The student, university stationery store. |
+| 2. Buying materials during peak vs off-peak hours | The student experiences different levels of difficulty when buying materials on campus. | Chooses off-peak hours to avoid long waiting times. | Because peak hours make purchasing slow and inconvenient. | The student, other students, campus store staff. |
+| 3. Avoiding campus stores for tech-related items | The student avoids buying technological items (e.g., USBs) at the university. | Purchases through online platforms like MercadoLibre. | Because campus prices are significantly higher and product variety is limited. | The student, online sellers, university store. |
+| 4. Choosing online platforms based on trust | The student selects platforms with built-in protection mechanisms. | Uses MercadoLibre due to verification, guarantees, and return policies. | Because trust in the platform is more important than trust in individual sellers. | The student, online marketplace platforms. |
+| 5. Avoiding informal marketplaces | The student avoids platforms like Facebook Marketplace or WhatsApp for buying and selling. | Does not use them or only uses them for information and negotiation. | Because they lack guarantees and depend too much on individual trust. | The student, informal sellers, buyers. |
+| 6. Using face-to-face exchange to reduce risk | The student prefers in-person payment and delivery when using less trusted channels. | Coordinates physical meetings and pays upon receiving the product. | Because it reduces the risk of fraud or defective products. | The student, individual sellers. |
+| 7. Keeping materials instead of reselling them | The student keeps academic materials after use. | Stores them for potential future use. | Because he expects to need them again in later semesters. | The student. |
+| 8. Avoiding second-hand materials | The student rarely buys used materials. | Prefers new products or officially refurbished items. | Because of concerns about hidden defects and long-term reliability. | The student, sellers of new or refurbished products. |
+| 9. Low relevance of books as materials | The student does not buy physical textbooks. | Uses digital PDFs provided by professors. | Because physical books are not required in his program. | The student, professors. |
+| 10. Evaluating a university-only marketplace | The student sees limited but situational value in a university-focused marketplace. | Imagines using it mainly for urgent needs (e.g., USBs). | Because immediate availability could replace waiting for shipping. | University students as buyers and sellers. |
+| 11. Limited adoption among tech-focused students | The student believes peers in his program would behave similarly. | Generalizes from personal and peer experience. | Because the program does not require many physical materials. | Systems Engineering students. |
 - Insights Interview 6: ([Interview 6 Insights])
 
 
