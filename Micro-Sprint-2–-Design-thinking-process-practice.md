@@ -119,7 +119,7 @@ Example: User unable to... | He couldn't... | He got stuck in... | Because the i
 | 4. Barreras para pedir ayuda (tiempo y vergüenza) | Evita pedir ayuda cuando tiene tareas urgentes o siente pena. | Experimenta ansiedad, inseguridad y preocupación por ser juzgada. | Porque teme que piensen que “es boba” y porque no todos quieren ayudar. | Ella misma, compañeros que no responden, estudiantes no dispuestos a ayudar. |
 
 - Insights Interview 4: ([Interview 4 Insights])
-- Insights Interview 5: ([Interview 5 Insights])
+- Insights Interview 5: ([Interview 5 Insights](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/MS2/Interviews/insights/insightsInterview5.txt))
 - Insights Interview 6: ([Interview 6 Insights])
 
 
