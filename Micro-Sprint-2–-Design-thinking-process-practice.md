@@ -72,7 +72,7 @@ Full Interviews and Transcripts:
 - Transcript Interview 4: [Transcript Interview 4]
 
 - Audio interview 5: 
-- Transcript Interview 5: [[Transcript Interview 5]]
+- Transcript Interview 5: [Transcript Interview 5](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/MS2/Interviews/Transcripts/Interview5)
 
 - Audio interview 6: 
 - Transcript Interview 6: [Transcript Interview 6]
