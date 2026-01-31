@@ -125,7 +125,7 @@ https://youtu.be/g-mhqW3TQ4U
 
 <hr>
 
-Selected Solutions 
+Selected Solutions: 
 Tutoring Appointment App
 
 <hr>
