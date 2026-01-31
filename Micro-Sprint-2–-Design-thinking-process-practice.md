@@ -97,6 +97,7 @@ Example: User unable to... | He couldn't... | He got stuck in... | Because the i
 
 
 - Insights Interview 3: 
+
 | Situation | What | How | Why | Who |
 |-----------|-------|------|------|------|
 | 1. Buscar apoyo académico institucional | La estudiante busca ayuda con profesores, monitores y asistentes graduados. | Se siente cómoda, el proceso le parece fácil y accesible. | Porque ellos responden rápido, tienen horarios de atención y son receptivos. | Profesores, monitores, asistentes graduados. |
