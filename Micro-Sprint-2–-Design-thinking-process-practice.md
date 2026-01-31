@@ -30,27 +30,7 @@ Interviews conducted:
 
 
 - Interview 3 – Conducted by: Mateo Jurado ([Interview 3])
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Stage | Question in Spanish | Question in English | Purpose
--- | -- | -- | --
-1. Introduction and Context | ¿Podrías contarme brevemente sobre ti: qué estudias y en qué semestre vas? | Could you briefly tell me about yourself: what do you study and what semester are you in? | Obtener información básica del entrevistado.
-1. Introduction and Context | Estamos investigando cómo los estudiantes buscan ayuda académica dentro de la universidad. ¿Está bien si grabamos esta entrevista para tomar notas? | We are researching how students seek academic support within the university. Would it be okay if we record this interview to take notes later? | Explicar el contexto de la entrevista y pedir consentimiento.
-2. General Curiosity | En general, ¿qué tan cómoda te has sentido buscando ayuda académica durante tu carrera? | In general, how comfortable have you felt when seeking academic help during your degree? | Explorar la experiencia general del estudiante con la búsqueda de ayuda.
-2. General Curiosity | ¿Sueles acudir a profesores, monitores o prefieres pedir ayuda a compañeros? | Do you usually turn to professors or teaching assistants, or do you prefer asking classmates? | Identificar a quién acuden primero y por qué.
-2. General Curiosity | ¿Has usado servicios institucionales como Pentágono u otros programas de apoyo académico? | Have you used institutional services like Pentágono or other academic support programs? | Identificar métodos de apoyo formal o informal.
-3. Focused Curiosity | ¿Alguna vez necesitaste aprender una herramienta o resolver un problema fuera de lo visto en clase? ¿Cómo buscaste ayuda? | Have you ever needed to learn a tool or solve a problem outside what was taught in class? How did you look for help? | Profundizar en un caso concreto de búsqueda de apoyo.
-3. Focused Curiosity | ¿Fue fácil encontrar a alguien que supiera del tema? | Was it easy to find someone who knew about the topic? | Explorar dificultades para encontrar expertos.
-3. Focused Curiosity | ¿Alguna vez has recibido solicitudes de ayuda de otros estudiantes? ¿Cómo te has sentido al ayudarlos? | Have other students ever asked you for help? How do you feel when helping them? | Entender la disposición del estudiante a ayudar.
-3. Focused Curiosity | ¿Qué factores te dificultan pedir ayuda: tiempo, vergüenza, desconocer a la persona correcta? | What factors make it difficult for you to ask for help: time, embarrassment, or not knowing the right person? | Identificar barreras personales y sociales.
-3. Focused Curiosity | Si existiera una app donde estudiantes pudieran publicar las habilidades que dominan, ¿te gustaría usarla? | If there were an app where students could publish the skills they master, would you like to use it? | Evaluar interés en la solución.
-4. Confrontational Curiosity | Entonces, ¿dirías que la falta de tiempo, la vergüenza y no saber quién realmente sabe del tema son tus mayores obstáculos al buscar ayuda? | So, would you say that lack of time, embarrassment, and not knowing who actually knows the topic are your main obstacles when seeking help? | Validar hipótesis exactas del problema.
-5. Closing and Reflection | ¿Crees que estas experiencias son comunes entre otros estudiantes? | Do you think these experiences are common among other students? | Generalizar el problema a la comunidad universitaria.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 - Interview 4 – Conducted by: Carlos Vargas ([Interview 4])
 - Interview 5 – Conducted by: Juan Pablo Jerez ([Interview 5])
 - Interview 6 – Conducted by: Diego Molano ([Interview 6])
