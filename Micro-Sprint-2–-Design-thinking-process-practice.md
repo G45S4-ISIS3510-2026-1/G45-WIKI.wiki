@@ -11,6 +11,24 @@ Interviews conducted:
 
 - Interview 1 – Conducted by: Santiago Carrillo ([Interview 1])
 - Interview 2 – Conducted by: Nicolás Ballén ([Interview 2])
+
+| Stage | Question in Spanish | Question in English | Purpose |
+|--------|---------------------|---------------------|----------|
+| 1. Introduction and Context | ¿Podrías contarme brevemente sobre ti: en qué semestre estás y qué carrera estudias? | Could you briefly tell me about yourself: what semester are you in and what program are you studying? | To get basic background information about the interviewee. |
+| 1. Introduction and Context | Estamos investigando cómo los estudiantes manejan materiales y recursos académicos. ¿Está bien si grabamos la entrevista para tomar notas después? | We are researching how students manage academic materials and resources. Would it be okay if we record the interview to take notes later? | To explain the purpose of the interview and request recording consent. |
+| 2. General Curiosity | En general, ¿qué tipos de materiales o recursos usas en tus diferentes materias? | In general, what kinds of materials or resources do you use in your courses? | To identify what types of materials and resources students commonly use. |
+| 2. General Curiosity | ¿Tienes materiales o recursos que tienden a acumularse con cada semestre? | Do you have materials or resources that tend to accumulate each semester? | To explore accumulation or storage habits across semesters. |
+| 2. General Curiosity | ¿Has tenido dificultades para conseguir algún material o equipo que necesitabas? | Have you had difficulties obtaining any material or equipment you needed? | To identify challenges related to access or availability of resources. |
+| 3. Focused Curiosity | Mencionaste que <experiencia del entrevistado>. ¿Cómo fue el proceso de conseguir ese recurso (nuevo o usado)? | You mentioned that <interviewee’s experience>. How was the process of getting that resource (new or used)? | To understand specific experiences obtaining materials. |
+| 3. Focused Curiosity | ¿Alguna vez has tratado de conseguir recursos usados o de otros estudiantes? | Have you ever tried to get used resources or materials from other students? | To explore openness to using second-hand or peer-sourced resources. |
+| 3. Focused Curiosity | ¿Has vendido, ofrecido o compartido materiales de semestres anteriores? | Have you sold, offered, or shared materials from previous semesters? | To explore practices of sharing, selling, or recycling academic materials. |
+| 3. Focused Curiosity | ¿Dónde sueles buscar los recursos que necesitas (páginas web, tiendas, redes sociales, etc.)? | Where do you usually look for the resources you need (websites, stores, social media, etc.)? | To identify common channels or platforms used to find materials. |
+| 3. Focused Curiosity | Mencionaste que <identificación de canales>. ¿Qué factores te han desmotivado o alejado de usarlos? | You mentioned that <identification of channels>. What factors discouraged or kept you from using them? | To understand barriers or motivations behind channel choice. |
+| 4. Confrontational Curiosity | Entonces, ¿dirías que la desconfianza y el tiempo de verificación son los principales obstáculos para comprar productos usados? | So, would you say that distrust and the time spent verifying sellers are the main obstacles to buying used products? | To confirm key perceived barriers to buying used items. |
+| 5. Closing and Reflection | ¿Crees que estas experiencias son comunes entre otros estudiantes o algo más personal? | Do you think these experiences are common among other students or more personal? | To encourage reflection and generalization beyond personal experience. |
+
+
+
 - Interview 3 – Conducted by: Mateo Jurado ([Interview 3])
 - Interview 4 – Conducted by: Carlos Vargas ([Interview 4])
 - Interview 5 – Conducted by: Juan Pablo Jerez ([Interview 5])
