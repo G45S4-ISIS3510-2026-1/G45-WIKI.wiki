@@ -45,7 +45,7 @@ Full Interviews and Transcripts:
 - Audio interview 1: 
 - Transcript Interview 1: [Transcript Interview 1]
 
-- Audio interview 2:
+- Audio interview 2: 
 - Transcript Interview 2: [Transcript Interview 2]
 
 - Audio interview 3: 
