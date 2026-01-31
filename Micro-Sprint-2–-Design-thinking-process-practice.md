@@ -63,6 +63,7 @@ Interviews conducted:
 
 
 - Interview 4 – Conducted by: Carlos Vargas ([Interview 4])
+
 | Stage | Question in Spanish | Question in English | Purpose | Interviewee’s Answer *(Translated to English)* | Observations / Emerging Codes |
 |-------|---------------------|---------------------|---------|-----------------------------------------------|--------------------------------|
 | **1. Introduction and Context** | Hola, gracias por tu tiempo. Estamos haciendo una investigación para un proyecto del curso Desarrollo de Aplicaciones Móviles sobre cómo los estudiantes buscan y comparten conocimiento académico. ¿Está bien si tomo notas durante la entrevista? | Hi, thank you for your time. We are conducting research for a Mobile App Development project about how students seek and share academic knowledge. Is it okay if I take notes during the interview? | Explain the purpose and request consent. | Yes, that’s fine. | **Consent**, **Research framing** |
@@ -85,7 +86,6 @@ Interviews conducted:
 | | ¿Qué cosas hacen difícil que los estudiantes compartan conocimiento? | What things make it difficult for students to share knowledge? | Identify barriers. | Not knowing who knows what, lack of time, and poor organization. | **Lack of visibility**, **Time pressure**, **Disorganization** |
 | **6. Closing and Reflection** | ¿Crees que estas experiencias son comunes entre otros estudiantes? | Do you think these experiences are common among other students? | Encourage reflection and generalization. | Yes, many students face similar problems when looking for academic help. | **Shared experience**, **Community-wide issue** |
 | | ¿Verías útil una aplicación para conectar estudiantes según sus habilidades? | Would you find an app useful to connect students based on their skills? | Validate solution idea. | Yes, especially for complex topics where finding the right person is difficult. | **Solution validation**, **Efficiency gain** |
-
 
 - Interview 5 – Conducted by: Juan Pablo Jerez ([Interview 5])
 
