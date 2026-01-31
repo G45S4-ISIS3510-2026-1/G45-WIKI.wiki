@@ -175,7 +175,22 @@ Example: User unable to... | He couldn't... | He got stuck in... | Because the i
 | 3. Dificultad para encontrar expertos en temas específicos | No conoce directamente a personas expertas y debe pedir contactos a amigos. | El proceso es lento, indirecto y a veces frustrante. | Porque la información está dispersa y no sabe quién domina el tema. | Amigos, conocidos, “amigos de amigos”, estudiantes expertos. |
 | 4. Barreras para pedir ayuda (tiempo y vergüenza) | Evita pedir ayuda cuando tiene tareas urgentes o siente pena. | Experimenta ansiedad, inseguridad y preocupación por ser juzgada. | Porque teme que piensen que “es boba” y porque no todos quieren ayudar. | Ella misma, compañeros que no responden, estudiantes no dispuestos a ayudar. |
 
-- Insights Interview 4: ([Interview 4 Insights])
+- Insights Interview 4:
+
+| Situation | What | How | Why | Who |
+|----------|------|-----|-----|-----|
+| Needing to learn advanced technical topics | The student must learn complex tools and concepts (Java OS, PyTorch, computer vision) not fully covered in class. | Relies on documentation, repositories, and generative AI to understand concepts and implementation. | Because advanced courses provide limited structured explanations and fewer monitors. | The student, professors, generative AI tools, documentation sources. |
+| Preference for self-learning supported by AI | The student primarily learns independently instead of seeking human help. | Uses generative AI to ask questions, structure learning pipelines, and clarify doubts. | Because AI provides immediate, adaptable, and personalized support. | The student, generative AI tools. |
+| Decreasing availability of institutional support | The student notices fewer academic support options in advanced semesters. | Mentions that most monitoring exists in early semesters, not for advanced electives. | Because advanced students have internships and limited time to act as monitors. | The student, monitors, advanced-semester students. |
+| Project-based learning as main driver | The student learns mainly through long-term course projects. | Applies theory directly while building projects over several weeks. | Because applied courses focus on outcomes rather than memorization. | The student, professors, project teams. |
+| Managing frustration during learning | The student experiences frustration but does not feel overwhelmed. | Uses structured workflows and AI assistance to manage difficulties. | Because he is accustomed to autonomous and tool-based learning. | The student. |
+| Frustration due to long feedback cycles | The most frustrating moments occur when results fail after long waiting times. | Waits hours for model training results and must restart when they fail. | Because trial-and-error processes are time-consuming and inefficient. | The student, machine learning tools, computing resources. |
+| Willingness to help peers | The student frequently helps classmates from lower or parallel semesters. | Shares advice, strategies, and project organization tips informally. | Because he wants others to avoid mistakes he experienced. | The student, classmates from different semesters. |
+| Selective enjoyment of helping others | Helping others is enjoyable but sometimes becomes a burden. | Helps close peers but avoids repetitive or unstructured requests. | Because time is limited and not all students value the help. | The student, close friends, classmates. |
+| Importance of structured prerequisites | The student believes learners should meet minimum knowledge requirements before seeking help. | Suggests defining prerequisites or diagnostics before tutoring. | Because teaching basic foundations wastes time for both parties. | Tutors, students seeking help. |
+| Perception of a skill-based student app | The student sees value in a skill-visibility app for specific needs. | Would use it for targeted questions rather than continuous tutoring. | Because expert access is useful in critical moments. | University students as learners and tutors. |
+| Importance of teaching ability | The student highlights that expertise alone is not enough to teach well. | Suggests reviews and categorization of tutors by teaching style. | Because good explanations depend on pedagogy, not only knowledge. | Student tutors, learners, platform users. |
+
 - Insights Interview 5: ([Interview 5 Insights](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/MS2/Interviews/insights/insightsInterview5.txt))
 
 | Situation | What | How | Why | Who |
