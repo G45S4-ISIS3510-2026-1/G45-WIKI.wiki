@@ -107,6 +107,22 @@ Interviews conducted:
 
 - Interview 6 – Conducted by: Diego Molano ([Interview 6])
 
+| Stage | Question in Spanish | Question in English | Purpose |
+|-------|---------------------|---------------------|---------|
+| **1. Introduction** | ¿Qué estudias y en qué semestre vas? | What do you study and what semester are you in? | Establish student profile. |
+|  | ¿Puedo grabar notas mientras hablamos? | Can I take notes while we talk? | Obtain informed consent. |
+| **2. General Experience** | ¿Qué tan cómodo te sientes buscando ayuda académica dentro de la universidad? | How comfortable do you feel seeking academic help within the university? | Gauge general openness to seeking help. |
+|  | ¿Sueles pedir ayuda a otros compañeros...? ¿Por qué sí o por qué no? | Do you usually ask classmates for help? Why or why not? | Identify preference for peer-to-peer support. |
+| **3. Critical Incident** | Cuéntame sobre la última vez que necesitaste aprender una herramienta, software o tema... | Tell me about the last time you needed to learn a tool, software, or topic... | Extract a real-world use case (e.g., Mobaxterm). |
+|  | ¿Qué tan fácil o difícil fue encontrar ayuda para ese problema en específico? | How easy or difficult was it to find help for that specific problem? | Identify the friction in the current search process. |
+|  | ¿Cómo te sentiste y cuál fue de pronto la parte más complicada? | How did you feel and what was perhaps the most complicated part? | Surface emotional pain points (feeling overwhelmed). |
+| **4. Disposition** | ¿Sueles tú ayudar a otros estudiantes? ¿Disfrutas este proceso? | Do you usually help other students? Do you enjoy this process? | Assess the supply side of the "knowledge market." |
+| **5. Identifying Barriers** | ¿Cuál dirías tú que es la principal barrera que evita que puedas apoyarte en otras personas? | What would you say is the main barrier that prevents you from relying on others? | Pinpoint why the current system fails (rudeness, TAs availability). |
+| **6. Solution Validation** | ¿Qué tan útil sería para ti tener una plataforma donde puedas ver perfiles de estudiantes con habilidades específicas? | How useful would it be to have a platform where you can see student profiles with specific skills? | Test the core value proposition of the app. |
+|  | ¿Te gustaría poder agendar una tutoría directamente con alguien de la U o externo? | Would you like to be able to schedule a tutoring session directly with someone from the Uni or external? | Validate the "Scheduling" feature. |
+|  | ¿Qué características te parecerían indispensables? (Filtros, calificaciones, respaldo). | What features would seem indispensable to you? (Filters, ratings, verification). | Gather functional requirements for development. |
+| **7. Closing** | ¿Cómo podemos trasladar ese "trato humano" a una aplicación? | How can we translate that "human touch" to an application? | Explore the UX/UI challenge of maintaining empathy in a digital tool. |
+
 <hr>
 
 3. Summary of interviews 
@@ -131,8 +147,8 @@ Full Interviews and Transcripts:
 - Audio interview 5: [audio](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/MS2/Interviews/Audios/interview_5_marketplace.mp3)
 - Transcript Interview 5: [Transcript Interview 5](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/MS2/Interviews/Transcripts/Interview5)
 
-- Audio interview 6: 
-- Transcript Interview 6: [Transcript Interview 6]
+- Audio interview 6: [audio](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/MS2/Interviews/Audios/Interview_6.mp3)
+- Transcript Interview 6: [Transcript Interview 6](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/tree/main/MS2/Interviews/Transcripts/Interview%206)
 
 
 <hr>
@@ -206,8 +222,18 @@ Example: User unable to... | He couldn't... | He got stuck in... | Because the i
 | 9. Low relevance of books as materials | The student does not buy physical textbooks. | Uses digital PDFs provided by professors. | Because physical books are not required in his program. | The student, professors. |
 | 10. Evaluating a university-only marketplace | The student sees limited but situational value in a university-focused marketplace. | Imagines using it mainly for urgent needs (e.g., USBs). | Because immediate availability could replace waiting for shipping. | University students as buyers and sellers. |
 | 11. Limited adoption among tech-focused students | The student believes peers in his program would behave similarly. | Generalizes from personal and peer experience. | Because the program does not require many physical materials. | Systems Engineering students. |
-- Insights Interview 6: ([Interview 6 Insights])
 
+- Insights Interview 6:
+
+| Situation | What | How | Why | Who |
+|-----------|-----|-----|-----|-----|
+| 1. Struggling with complex technical software | The student faced difficulties using Mobaxterm for Quantum Chemistry due to unintuitive code and overwhelming data output. | Tried to interpret long strings of information alone before eventually seeking help from a Teaching Assistant (TA). | Because the software logic felt nonsensical and there was no clarity on what specific data to look for. | The student, Teaching Assistant (TA). |
+| 2. Experiencing negative social barriers | The student encounters "rude" or "blunt" attitudes from classmates when asking for academic help. | Sometimes avoids asking peers or feels discouraged when they explain "halfway" or get annoyed by follow-up questions. | Because some students lack patience or the willingness to support their peers, making the interaction "horrible." | The student, classmates with bad attitudes. |
+| 3. Facing academic failure due to lack of support | The student failed Organic Chemistry III after being unable to find a study group or someone to explain the topics. | Attempted to learn everything alone, but ultimately ran out of time and felt completely overwhelmed. | Because complex subjects are better understood through group study, and the lack of a support network led to a total loss of the subject. | The student, potential study peers (missing). |
+| 4. Balancing embarrassment with the need for help | The student feels "pena" (embarrassment) when initially approaching TAs or experts for help. | Hesitates at first but eventually asks because the need for understanding outweighs the discomfort. | Because there is a natural social friction or fear of judgment when admitting one doesn't understand a topic. | The student, Teaching Assistants. |
+| 5. Evaluating the potential of a tutoring app | The student shows high interest in a platform that lists people with specific skills and allows for direct scheduling. | Suggests using keyword filters, schedules, and a "reliable backup" of knowledge (verification). | Because knowing exactly who has the skills and seeing ratings from others reduces the risk of a bad explanation. | The student, student tutors (internal or external). |
+| 6. Acting as a knowledge provider (Tutor) | The student enjoys explaining topics to others and is willing to guide those who don't understand. | Focuses on being pedagogical, patient, and making words understandable. | Because helping others is personally rewarding, provided the person has the right "human touch" and disposition. | The student as a mentor, other students. |
+| 7. Preference for TAs over peers for reliability | The student finds TAs more reliable and professional than regular classmates. | Seeks out TAs whenever possible, despite their limited availability across different subjects. | Because TAs are not "rude" and are officially designated to help, whereas peers can be hit-or-miss in their attitude. | The student, TAs. |
 
 <hr>
 
