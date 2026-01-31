@@ -59,8 +59,8 @@ Interviews' Summary:  [Audio]
 
 Full Interviews and Transcripts:
 
-- Audio interview 1: 
-- Transcript Interview 1: [Transcript Interview 1]
+- Audio interview 1: [Audio](https://jumpshare.com/share/2tgXvgrSCTroT9lrKDO2)
+- Transcript Interview 1: [Transcript Interview 1](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Transcript-%E2%80%90-David-Carrillo)
 
 - Audio interview 2: [Audio](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/MS2/Interviews/Audios/Interview%2B2-Nicolas%2BBallen-Marketplace.mp3)
 - Transcript Interview 2: [Transcripts](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/tree/main/MS2/Interviews/Transcripts/Interview%202)
@@ -120,13 +120,12 @@ Journey Map 2: Portal for tutoring for students struggling at learning some topi
 
 6. Brainstorming process and solutions
 
-https://youtu.be/g-mhqW3TQ4U
+![images](https://github.com/user-attachments/assets/c0be6e65-c589-4b48-a231-00a2b0034e9a)
 
 
 <hr>
 
-Selected Solutions:
-Tutoring Appointment App
+Selected Solutions 
 
 
 <hr>
