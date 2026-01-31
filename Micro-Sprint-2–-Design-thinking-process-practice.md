@@ -96,7 +96,14 @@ Example: User unable to... | He couldn't... | He got stuck in... | Because the i
 | **6. Post-Interview Analysis** | Difficulty acquiring precise technical resources (headphones, software) and specific legal codes. Preference for new products over used ones. | First searches for new purchases online → borrows from close friends → social media or professors (not used). Accumulates books but prefers lending over selling. | **Distrust of used technical items:** risk of defects, hygiene, lack of precision. **Lack of visibility:** doesn't know accessible channels. **Time pressure:** needs immediacy for classes. **Legal books:** used items acceptable because they're "precise". | 4th semester Law + Music + German student. Buyer profile (not seller). Mixed majors (theoretical/practical). Privileged resources but recognizes inequality. |
 
 
-- Insights Interview 3: ([Interview 3 Insights])
+- Insights Interview 3: 
+| Situation | What | How | Why | Who |
+|-----------|-------|------|------|------|
+| 1. Buscar apoyo académico institucional | La estudiante busca ayuda con profesores, monitores y asistentes graduados. | Se siente cómoda, el proceso le parece fácil y accesible. | Porque ellos responden rápido, tienen horarios de atención y son receptivos. | Profesores, monitores, asistentes graduados. |
+| 2. Preferir ayuda de compañeros antes que servicios institucionales | No usa Pentágono ni servicios formales; se apoya principalmente en compañeros. | Lo hace con confianza y naturalidad, es su primera opción. | Porque sus compañeros explican de forma más directa y entienden su contexto. | Compañeros de carrera, amigos del semestre. |
+| 3. Dificultad para encontrar expertos en temas específicos | No conoce directamente a personas expertas y debe pedir contactos a amigos. | El proceso es lento, indirecto y a veces frustrante. | Porque la información está dispersa y no sabe quién domina el tema. | Amigos, conocidos, “amigos de amigos”, estudiantes expertos. |
+| 4. Barreras para pedir ayuda (tiempo y vergüenza) | Evita pedir ayuda cuando tiene tareas urgentes o siente pena. | Experimenta ansiedad, inseguridad y preocupación por ser juzgada. | Porque teme que piensen que “es boba” y porque no todos quieren ayudar. | Ella misma, compañeros que no responden, estudiantes no dispuestos a ayudar. |
+
 - Insights Interview 4: ([Interview 4 Insights])
 - Insights Interview 5: ([Interview 5 Insights])
 - Insights Interview 6: ([Interview 6 Insights])
@@ -125,7 +132,7 @@ https://youtu.be/g-mhqW3TQ4U
 
 <hr>
 
-Selected Solutions: 
+Selected Solutions 
 Tutoring Appointment App
 
 <hr>
