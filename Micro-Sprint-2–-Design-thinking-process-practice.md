@@ -73,7 +73,7 @@ Journey Map 1: University Marketplace / Bartering App
 
 Journey Map 2: Portal for tutoring for students struggling at learning some topics
 
-![images](https://github.com/user-attachments/assets/c0be6e65-c589-4b48-a231-00a2b0034e9a)
+<img width="1500" height="1000" alt="🚴_♂️ User Journey Map Kit (Community)" src="https://github.com/user-attachments/assets/28b35ba5-69e7-4b2d-890b-83ccb937b394" />
 
 
 <hr>
