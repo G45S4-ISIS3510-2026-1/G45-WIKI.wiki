@@ -72,10 +72,12 @@ Example: User unable to... | He couldn't... | He got stuck in... | Because the i
 
 
 - Insights Interview 1: ([Interview 1 Insights])
-- Insights Interview 2: 
+- Insights Interview 2:
+ 
 | Stage                          | Insight "What"                                                                                          | Insight "How"                                                                                                                  | Insight "Why"                                                                                                                    | Insight "Who"                                                                 |
 |--------------------------------|---------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
 | **6. Post-Interview Analysis** | Difficulty acquiring precise technical resources (headphones, software) and specific legal codes. Preference for new products over used ones. | First searches for new purchases online → borrows from close friends → social media or professors (not used). Accumulates books but prefers lending over selling. | **Distrust of used technical items:** risk of defects, hygiene, lack of precision. **Lack of visibility:** doesn't know accessible channels. **Time pressure:** needs immediacy for classes. **Legal books:** used items acceptable because they're "precise". | 4th semester Law + Music + German student. Buyer profile (not seller). Mixed majors (theoretical/practical). Privileged resources but recognizes inequality. |
+
 
 - Insights Interview 3: ([Interview 3 Insights])
 - Insights Interview 4: ([Interview 4 Insights])
