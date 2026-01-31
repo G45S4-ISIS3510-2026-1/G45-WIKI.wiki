@@ -195,6 +195,9 @@ Journey Map 2: Portal for tutoring for students struggling at learning some topi
 <hr>
 
 6. Brainstorming process and solutions
+Our brainstorming process consisted on an online meeting in which we discussed our insights on both of the main problems we highlighted for the journey maps. Through a virtual classboard, we recognized some of the painpoint or drawback behind our ideas (pin pointing them with red cards), while also the possible solutions or counters that could be included in a hypothetical app, so such solution could be rational (pin pointed with blue cards). As a result, we noticed that most of the interviewee presented with the marketplace context or idea really did not show interest or concern on such topic, discard second hand purchases as an option to be considered, specially when having most of our resources being either digital or publicly accessible, with just some minor exceptions. Adding to that the significant lack of trust many of them had at potentially defective or dirty products, we have so far found the tutoring app way more feasable. Despite some drawbacks like the virtually inexistent difficulty to simply ask an IA assitant or the questioning prices some tutors may have, we found this path had way more positives than negatives. Many interviewees recognized the need for tutors with an underperforming offer, making the flexible offering of tutorships from high-semester student willing to teach something more than desirable.
+
+<img width="1242" height="543" alt="image" src="https://github.com/user-attachments/assets/9bfd56eb-0353-42c6-984b-477f6dcbdd5f" />
 
 https://youtu.be/g-mhqW3TQ4U
 
