@@ -48,7 +48,7 @@ Interviews conducted:
 
 
 - Interview 4 – Conducted by: Carlos Vargas ([Interview 4])
-- Interview 5 – Conducted by: Juan Pablo Jerez ([[Interview 5]])
+- Interview 5 – Conducted by: Juan Pablo Jerez ([Interview 5])
 - Interview 6 – Conducted by: Diego Molano ([Interview 6])
 
 <hr>
@@ -72,7 +72,7 @@ Full Interviews and Transcripts:
 - Transcript Interview 4: [Transcript Interview 4]
 
 - Audio interview 5: 
-- Transcript Interview 5: [Transcript Interview 5]
+- Transcript Interview 5: [[Transcript Interview 5]]
 
 - Audio interview 6: 
 - Transcript Interview 6: [Transcript Interview 6]
