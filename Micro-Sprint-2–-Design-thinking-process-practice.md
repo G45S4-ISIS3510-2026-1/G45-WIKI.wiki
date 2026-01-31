@@ -88,7 +88,20 @@ Situation | What | How | Why | Who
 Example: User unable to... | He couldn't... | He got stuck in... | Because the interface... | Who does that...
 
 
-- Insights Interview 1: ([Interview 1 Insights])
+- Insights Interview 1:
+
+| Situation | What | How | Why | Who |
+|----------|------|-----|-----|-----|
+| 1. Needing mandatory safety materials for a course | The student must obtain specific safety equipment required to participate in fieldwork activities. | Searches through personal contacts and asks friends who previously took the course for recommendations. | Because the materials are mandatory and necessary to complete the course safely. | The student, classmates, friends who already completed the course. |
+| 2. Difficulty balancing price and quality | The student struggles to find materials that are both affordable and meet safety standards. | Compares options, asks questions, and evaluates different sellers before deciding. | Because low-quality materials could compromise safety, and high prices are not affordable. | The student, material sellers, peers giving recommendations. |
+| 3. Using second-hand materials | The student considers buying used equipment instead of new items. | Looks for used materials in good condition through friends or online platforms. | Because used materials are cheaper and often still functional for academic use. | The student, other university students selling used materials. |
+| 4. Evaluating trustworthiness of sellers | The student needs to determine whether a seller or listing is reliable. | Checks seller history, reviews, asks for photos or videos, and inspects items in person when possible. | Because there is a risk of fraud or receiving materials in poor condition. | The student, online sellers, peers acting as intermediaries. |
+| 5. Reusing or redistributing materials after the course | The student decides what to do with materials after finishing the course. | Keeps them for future courses or plans to sell or donate them later. | Because the materials can still be useful and represent a significant investment. | The student, future classmates, friends, donation recipients. |
+| 6. Considering a student-only marketplace | The student reflects on the idea of a university-focused marketplace. | Imagines a platform with verified student users and quality standards. | Because it would increase trust, reduce risk, and improve buying and selling experiences. | University students acting as buyers and sellers. |
+
+
+
+
 - Insights Interview 2:
  
 | Stage                          | Insight "What"                                                                                          | Insight "How"                                                                                                                  | Insight "Why"                                                                                                                    | Insight "Who"                                                                 |
