@@ -30,6 +30,7 @@ Interviews conducted:
 
 
 - Interview 3 – Conducted by: Mateo Jurado ([Interview 3])
+
 | Stage                         | Question in Spanish                                                                 | Question in English                                                                                  | Purpose                                                                                     |
 |------------------------------|---------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
 | 1. Introduction and Context  | ¿Podrías contarme brevemente sobre ti: qué estudias y en qué semestre vas?            | Could you briefly tell me about yourself: what do you study and what semester are you in?           | Obtener información básica del entrevistado.                                                |
