@@ -84,7 +84,7 @@ Full Interviews and Transcripts:
 - Transcript Interview 3: [Transcript](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/MS2/Interviews/Transcripts/Interview%202/Entrevista_mateo.pdf)
 
 - Audio interview 4: 
-- Transcript Interview 4: [Transcripts](https://github.com/user-attachments/files/24978187/Transcription.ES.txt)
+- Transcript Interview 4:[Transcripts](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/tree/main/MS2/Interviews/Transcripts/Interview%204)
 
 
 - Audio interview 5: [audio](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/MS2/Interviews/Audios/interview_5_marketplace.mp3)
