@@ -120,13 +120,13 @@ Journey Map 2: Portal for tutoring for students struggling at learning some topi
 
 6. Brainstorming process and solutions
 
-![images](https://github.com/user-attachments/assets/c0be6e65-c589-4b48-a231-00a2b0034e9a)
+https://youtu.be/g-mhqW3TQ4U
 
 
 <hr>
 
 Selected Solutions 
-
+Tutoring Appointment App
 
 <hr>
 
