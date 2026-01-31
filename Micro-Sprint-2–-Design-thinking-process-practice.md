@@ -10,7 +10,7 @@
 Interviews conducted:
 
 - Interview 1 – Conducted by: Santiago Carrillo ([Interview 1])
-- Interview 2 – Conducted by: Nicolás Ballén ([Interview 2])
+- Interview 2 – Conducted by: Nicolás Ballén (University Marketplace)
 
 | Stage | Question in Spanish | Question in English | Purpose |
 |--------|---------------------|---------------------|----------|
@@ -37,28 +37,27 @@ Interviews conducted:
 <hr>
 
 3. Summary of interviews 
-- Audio interview 1: [Summary]
-- Complete Audio interview 1: [Audio]
+
+Interviews' Summary:  [Audio]
+
+Full Interviews and Transcripts:
+
+- Audio interview 1: 
 - Transcript Interview 1: [Transcript Interview 1]
 
-- Audio interview 2: [Summary]
-- Complete Audio interview 2: [Audio]
+- Audio interview 2:
 - Transcript Interview 2: [Transcript Interview 2]
 
-- Audio interview 3: [Summary]
-- Complete Audio interview 3: [Audio]
+- Audio interview 3: 
 - Transcript Interview 3: [Transcript Interview 3]
 
-- Audio interview 4: [Summary
-- Complete Audio interview 4: [Audio]
+- Audio interview 4: 
 - Transcript Interview 4: [Transcript Interview 4]
 
-- Audio interview 5: [Summary]
-- Complete Audio interview 5: [Audio]
+- Audio interview 5: 
 - Transcript Interview 5: [Transcript Interview 5]
 
-- Audio interview 6: [Summary]
-- Complete Audio interview 6: [Audio]
+- Audio interview 6: 
 - Transcript Interview 6: [Transcript Interview 6]
 
 
