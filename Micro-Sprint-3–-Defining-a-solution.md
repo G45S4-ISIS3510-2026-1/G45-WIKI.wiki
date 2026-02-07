@@ -15,6 +15,13 @@ These conditions reveal gaps in the academic ecosystem. While peer-to-peer knowl
 Based on the interviews conducted, this project needs to be focused on consolidating a solution that supports peer-to-peer academic assistance in a way that improves the visibility of student expertise, while also making it easier to find the correct tutor, enabling more efficient, targeted, and respectful tutoring sessions within the university for those who may need them.
 
 ### Why/how did we choose this problem->idea?
+During our ideation stage, the team aimed to determine which problem space offered the strongest potential for impact. Through a structured brainstorming process, several ideas emerged, but two major directions gained traction. The first proposed creating a broader marketplace solution intended to connect students around different types of services and exchanges. The second focused specifically on improving how peer tutoring could be discovered, scheduled, and delivered within the university ecosystem.
+
+To select between these alternatives, we analyzed their expected value for users, the clarity of the pain points involved, and the feasibility of building a meaningful first version of the product. Although the marketplace concept was attractive due to its breadth, we found that its problem definition was more diffuse and less urgent. It addressed convenience rather than a critical academic bottleneck. In contrast, the tutoring-centered proposal directly targeted a recurring and high-stakes difficulty: obtaining effective academic support when it is most needed.
+
+Furthermore, the tutoring approach aligned more naturally with the strengths of our team and with the profiles of users we wanted to empower, particularly experienced monitors who could expand their reach through digital tools. By concentrating on this area, we saw a clearer path toward generating measurable value, fostering trust, and improving learning outcomes.
+
+After discussing these considerations, the team conducted a vote to consolidate the decision. The outcome showed near-unanimous agreement in favor of pursuing the tutoring application. This consensus reflected our shared belief that solving access to academic guidance represented a more concrete, impactful, and achievable opportunity than developing a general marketplace.
 
 
 ## 3. Empathy Maps (EM)
@@ -35,9 +42,3 @@ Based on the interviews conducted, this project needs to be focused on consolida
 - PP 3: [Persona #3](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Persona-3%E2%80%90First-Year-Student)
 
 ## 5. Solution description
-
-University students frequently encounter difficulties when trying to access timely and reliable academic support outside the classroom. Although informal help networks exist, they are often disorganized, inconsistent, and dependent on personal contacts. This creates barriers for students who need structured guidance, verified knowledge, and flexible scheduling. At the same time, many experienced teaching assistants and peer tutors are willing to provide support, but lack efficient mechanisms to connect with the right students, manage sessions, and formalize their work.
-
-During the ideation process, our team explored multiple ways to address gaps in student support. After an initial brainstorming phase, two main alternatives stood out: a marketplace-oriented solution and a tutoring-centered platform. We evaluated both options by considering their potential impact, feasibility, and the urgency of the problems they aimed to solve.
-
-Through this comparison, we concluded that the tutoring approach responded to a clearer and more critical need within the university environment. While the marketplace idea offered interesting opportunities, it did not tackle a pain point as immediate or significant as improving access to academic guidance. Consequently, the team moved toward prioritizing the tutoring concept. A final vote confirmed this direction, with an almost unanimous agreement that a peer tutoring application would deliver greater value to students and align better with our project objectives.
