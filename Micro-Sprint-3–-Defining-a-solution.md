@@ -35,3 +35,9 @@ Based on the interviews conducted, this project needs to be focused on consolida
 - PP 3: [Persona #3](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Persona-3%E2%80%90First-Year-Student)
 
 ## 5. Solution description
+
+University students frequently encounter difficulties when trying to access timely and reliable academic support outside the classroom. Although informal help networks exist, they are often disorganized, inconsistent, and dependent on personal contacts. This creates barriers for students who need structured guidance, verified knowledge, and flexible scheduling. At the same time, many experienced teaching assistants and peer tutors are willing to provide support, but lack efficient mechanisms to connect with the right students, manage sessions, and formalize their work.
+
+During the ideation process, our team explored multiple ways to address gaps in student support. After an initial brainstorming phase, two main alternatives stood out: a marketplace-oriented solution and a tutoring-centered platform. We evaluated both options by considering their potential impact, feasibility, and the urgency of the problems they aimed to solve.
+
+Through this comparison, we concluded that the tutoring approach responded to a clearer and more critical need within the university environment. While the marketplace idea offered interesting opportunities, it did not tackle a pain point as immediate or significant as improving access to academic guidance. Consequently, the team moved toward prioritizing the tutoring concept. A final vote confirmed this direction, with an almost unanimous agreement that a peer tutoring application would deliver greater value to students and align better with our project objectives.
