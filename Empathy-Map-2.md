@@ -1,0 +1,1 @@
+<img width="772" height="761" alt="Empathy map Borja" src="https://github.com/user-attachments/assets/d83e36c0-b53c-43ad-8f26-bed67673ac4c" />
