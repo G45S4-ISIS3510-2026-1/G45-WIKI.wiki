@@ -2,19 +2,19 @@
 
 The objective of the brainstorming session was to identify the main problems faced by students and tutors in academic learning contexts, explore existing alternatives currently used to address these problems, and propose solution ideas aligned with our tutoring platform. The goal was to ensure a clear **Problem → Alternative → Solution** fit.
 
-## Brainstorming Method and Process
+### Brainstorming Method and Process
 
 We conducted a collaborative brainstorming session using a digital whiteboard tool. The process followed the PAS (Problem, Alternative, Solution) strategy explained in class
 
 The brainstorming was carried out in three main phases.
 
-### 1. Problem Identification
+#### 1. Problem Identification
 
 We first focused on identifying real and recurrent problems experienced in academic environments from both perspectives:
 - Student perspective: learning difficulties, access issues, and emotional barriers.
 - Tutor perspective: teaching inefficiencies and time constraints.
 
-### 2. Exploration of Alternatives
+#### 2. Exploration of Alternatives
 
 For each problem, we identified current alternatives or workarounds that users typically rely on, such as:
 - Recorded lectures and course materials.
@@ -23,38 +23,38 @@ For each problem, we identified current alternatives or workarounds that users t
 
 These alternatives helped us validate that the problems are real, while also revealing that existing solutions are often incomplete, unstructured, or ineffective.
 
-### 3. Solution Ideation
+#### 3. Solution Ideation
 
 Finally, we proposed platform-based solutions that directly respond to each problem and improve upon existing alternatives. Each solution was designed to be user-centered, feasible within a digital platform, and clearly linked to one specific problem. We intentionally limited ourselves to one solution per problem to maintain clarity and traceability.
 
-## Identified Problems, Alternatives, and Solutions
+### Identified Problems, Alternatives, and Solutions
 
-### 1. Large Class Sizes
+#### 1. Large Class Sizes
 - **Problem:** Large class sizes prevent personalized explanations.
 - **Alternative:** Students review recorded lectures and materials.
 - **Solution:** One-on-one tutoring sessions provide personalized explanations.
 
-### 2. Lack of Foundations
+#### 2. Lack of Foundations
 - **Problem:** Students lack foundational knowledge for advanced topics.
 - **Alternative:** Tutors share general advice based on past experience.
 - **Solution:** Tutors design sessions focused on reinforcing missing foundations.
 
-### 3. Unstructured Informal Help
+#### 3. Unstructured Informal Help
 - **Problem:** Helping students informally is time-consuming and unstructured.
 - **Alternative:** Tutors give quick help through WhatsApp or informal explanations.
 - **Solution:** Structured tutoring requests clarify student needs before sessions.
 
-### 4. Complex or Personal Doubts
+#### 4. Complex or Personal Doubts
 - **Problem:** Some doubts are too complex or personal for in-class explanations.
 - **Alternative:** Students try to solve doubts using AI assistants.
 - **Solution:** Students request focused tutoring on specific personal doubts.
 
-### 5. Schedule Conflicts
+#### 5. Schedule Conflicts
 - **Problem:** Monitoring sessions overlap with students’ schedules.
 - **Alternative:** Students rely on recorded sessions and materials.
 - **Solution:** Flexible scheduling based on student availability.
 
-### 6. Shyness When Asking for Help
+#### 6. Shyness When Asking for Help
 - **Problem:** Students feel shy asking for help publicly.
 - **Alternative:** Students avoid asking questions and study alone.
 - **Solution:** Private tutoring requests through the platform.
