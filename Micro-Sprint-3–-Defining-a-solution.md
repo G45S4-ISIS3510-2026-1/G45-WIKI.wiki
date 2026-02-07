@@ -92,7 +92,7 @@ After discussing these considerations, the team conducted a vote to consolidate 
 - EM 2: [Empathy Map #2](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Empathy-Map-2)
 - EM 3: [Empathy Map #3](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Empathy-Map-3%E2%80%90Nicolas-Ball%C3%A9n)
 - EM 4: [Empathy Map #4](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Empathy-Map-4%E2%80%90Diego-Molano)
-- EM 5:
+- EM 5: [Empathy Map #5](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Empathy-map-5)
 
 ## 4. Personas Profiles (PP)
 - PP 1:[Persona #1](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Persona-1%E2%80%90Informal-Inexperienced-Tutor)
