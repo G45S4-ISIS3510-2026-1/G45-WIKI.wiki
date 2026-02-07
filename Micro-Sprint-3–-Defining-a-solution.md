@@ -16,7 +16,7 @@
 
 ## 4. Personas Profiles (PP=
 - PP 1:
-<img width="1521" height="1636" alt="Tutor Persona actualizado drawio" src="https://github.com/user-attachments/assets/6d899043-e134-43ec-9df9-343d17fdbe38" />
+<img width="600" height="1636" alt="Tutor Persona actualizado drawio" src="https://github.com/user-attachments/assets/6d899043-e134-43ec-9df9-343d17fdbe38" />
 
 - PP 2:
 - PP 3:
