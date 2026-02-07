@@ -14,7 +14,7 @@
 - EM 4:
 - EM 5:
 
-## 4. Personas Profiles (PP=
+## 4. Personas Profiles (PP)
 - PP 1:
 <img width="1200" height="1636" alt="Tutor Persona actualizado drawio" src="https://github.com/user-attachments/assets/6d899043-e134-43ec-9df9-343d17fdbe38" />
 
