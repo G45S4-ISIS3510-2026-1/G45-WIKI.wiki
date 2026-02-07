@@ -4,6 +4,12 @@
 
 ## 2. Problem descriptions and the decision consolidation
 
+During university courses, students are required to learn complex topics, tools, frameworks, and concepts that, more often than not, are not fully covered during class sessions or are not well documented. While foundational support exists, such as monitors and institutional services, their availability tends to decrease in later semesters, especially in advanced electives or project-based courses.
+As a result, students are left to find solutions on their own to resolve their doubts. These include asking classmates through personal means, searching online for scattered documentation, or using generative AI tools, which, when it comes to complex topics or performing mathematical operations, tend to be inaccurate. Sometimes these strategies might work, but students often fail to identify a single place to consistently find what they are looking for, meaning learning becomes time-consuming and inefficient, and knowledge remains fragmented across multiple sources. Additionally, some students experience hesitation or embarrassment when asking for help in public, which further discourages them from seeking help.
+From a tutor’s perspective, students who are willing to offer a helping hand often face difficulties. Their efforts are informal, unplanned, and often do not have a defined time frame, scope, or expectations. Tutors may end up repeating explanations, addressing gaps in foundational knowledge, or investing more time than anticipated, leading to discouragement from sustained participation.
+These conditions reveal gaps in the academic ecosystem. While peer-to-peer knowledge exchange exists, it often lacks structure, visibility, or coordination. There is no clear path for students to make known the skills they possess so that others can find the help they require in an organized way that benefits both parties.
+Based on the interviews conducted, this project needs to be focused on consolidating a solution that supports peer-to-peer academic assistance in a way that improves the visibility of student expertise, while also making it easier to find the correct tutor, enabling more efficient, targeted, and respectful tutoring sessions within the university for those who may need them.
+
 
 ## 3. Empathy Maps (EM)
 - EM 1: [Empathy Map #1](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Empathy-map-%E2%80%90-David-Carrillo)
