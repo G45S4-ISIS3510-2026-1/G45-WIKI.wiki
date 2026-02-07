@@ -34,8 +34,7 @@ After discussing these considerations, the team conducted a vote to consolidate 
 ## 4. Personas Profiles (PP)
 - PP 1:[Persona #1](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Persona-1%E2%80%90Informal-Inexperienced-Tutor)
 
-- PP 2:
-<img width="1521" height="1636" alt="PP3 drawio" src="https://github.com/user-attachments/assets/f8b69e74-21ed-4652-986c-be6b234da7ce" />
+- PP 2:[Person #2](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Person-2%E2%80%90Formal-Experienced-Tutor)
 
 
 - PP 3: [Persona #3](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Persona-3%E2%80%90First-Year-Student)
