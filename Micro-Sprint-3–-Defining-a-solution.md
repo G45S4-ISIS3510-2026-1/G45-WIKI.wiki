@@ -6,9 +6,18 @@
 ## 2. Problem descriptions and the decision consolidation
 
 
-## 3. XY empathy maps
+## 3. Empathy Maps (EM)
+- EM 1:
+- EM 2:
+- EM 3:
+- EM 4:
+- EM 5:
 
-
-## 4. YX personas
+## 4. Personas Profiles (PP=
+- PP 1:
+- PP 2:
+- PP 3:
+- PP 4:
+- PP 5:
 
 ## 5. Solution description
