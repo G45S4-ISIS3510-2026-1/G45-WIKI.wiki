@@ -2,9 +2,9 @@
 ## 1. Brainstorming process
 
 
-## Problem descriptions and the decision consolidation
+## 2. Problem descriptions and the decision consolidation
 
-### 2. Problem descriptions
+### Problem descriptions
 During university courses, students are required to learn complex topics, tools, frameworks, and concepts that, more often than not, are not fully covered during class sessions or are not well documented. While foundational support exists, such as monitors and institutional services, their availability tends to decrease in later semesters, especially in advanced electives or project-based courses.
 
 As a result, students are left to find solutions on their own to resolve their doubts. These include asking classmates through personal means, searching online for scattered documentation, or using generative AI tools, which, when it comes to complex topics or performing mathematical operations, tend to be inaccurate. Sometimes these strategies might work, but students often fail to identify a single place to consistently find what they are looking for, meaning learning becomes time-consuming and inefficient, and knowledge remains fragmented across multiple sources. Additionally, some students experience hesitation or embarrassment when asking for help in public, which further discourages them from seeking help.
