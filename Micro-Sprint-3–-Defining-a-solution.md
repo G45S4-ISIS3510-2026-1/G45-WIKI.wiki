@@ -103,3 +103,9 @@ After discussing these considerations, the team conducted a vote to consolidate 
 - PP 3: [Persona #3](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Persona-3%E2%80%90First-Year-Student)
 
 ## 5. Solution description
+
+To address this problem, we propose the development of a mobile and web application that connects students who possess academic skills with those who need support. The platform will allow students to create verified profiles where they can publish the subjects, tools, or topics in which they have demonstrated proficiency during their academic journey. Since the app is designed specifically for the university context, each student’s identity and academic status can be validated through institutional credentials, ensuring trust and credibility.
+
+The application will include a searchable directory where students can browse tutors based on subject, skill, availability, or academic program. Once a suitable tutor is found, the system will allow users to schedule mentoring or tutoring sessions through an integrated appointment module. This module will manage available times, session formats (in-person or virtual), and notifications for both parties.
+
+In general terms, the solution works by centralizing academic knowledge within the student community and providing a structured way to share it. By facilitating direct connections between peers, the platform encourages collaborative learning, promotes student autonomy, and strengthens academic support networks inside the university.
