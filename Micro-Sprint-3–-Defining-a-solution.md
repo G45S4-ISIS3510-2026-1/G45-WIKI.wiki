@@ -32,8 +32,6 @@ Based on the interviews conducted, this project needs to be focused on consolida
 <img width="1521" height="1636" alt="PP3 drawio" src="https://github.com/user-attachments/assets/f8b69e74-21ed-4652-986c-be6b234da7ce" />
 
 
-- PP 3:
-- PP 4:
-- PP 5:
+- PP 3: [Persona #3](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Persona-3%E2%80%90First-Year-Student)
 
 ## 5. Solution description
