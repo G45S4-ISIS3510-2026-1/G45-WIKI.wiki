@@ -7,10 +7,10 @@
 
 
 ## 3. Empathy Maps (EM)
-- [Empathy Map #1](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Empathy-map-%E2%80%90-David-Carrillo)
-- Empathy Map #2 <img width="772" height="761" alt="Empathy map Borja" src="https://github.com/user-attachments/assets/d83e36c0-b53c-43ad-8f26-bed67673ac4c" />
+- EM 1: [Empathy Map #1](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Empathy-map-%E2%80%90-David-Carrillo)
+- EM 2: <img width="772" height="761" alt="Empathy map Borja" src="https://github.com/user-attachments/assets/d83e36c0-b53c-43ad-8f26-bed67673ac4c" />
 
-- EM 3:
+- EM 3: [Empathy Map #3]()
 - EM 4:
 - EM 5:
 
