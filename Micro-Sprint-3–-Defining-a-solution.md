@@ -32,8 +32,7 @@ After discussing these considerations, the team conducted a vote to consolidate 
 - EM 5:
 
 ## 4. Personas Profiles (PP)
-- PP 1:
-<img width="1200" height="1636" alt="Tutor Persona actualizado drawio" src="https://github.com/user-attachments/assets/6d899043-e134-43ec-9df9-343d17fdbe38" />
+- PP 1:[Persona #1](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Persona-1%E2%80%90Informal-Inexperienced-Tutor)
 
 - PP 2:
 <img width="1521" height="1636" alt="PP3 drawio" src="https://github.com/user-attachments/assets/f8b69e74-21ed-4652-986c-be6b234da7ce" />
