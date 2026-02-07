@@ -2,7 +2,7 @@
 ## 1. Brainstorming process
 
 
-## 2. Problem descriptions and the decision consolidation
+## Problem descriptions and the decision consolidation
 
 ### 2. Problem descriptions
 During university courses, students are required to learn complex topics, tools, frameworks, and concepts that, more often than not, are not fully covered during class sessions or are not well documented. While foundational support exists, such as monitors and institutional services, their availability tends to decrease in later semesters, especially in advanced electives or project-based courses.
