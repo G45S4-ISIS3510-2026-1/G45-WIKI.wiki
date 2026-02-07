@@ -1,15 +1,14 @@
 # Micro Sprint 3– Defining a solution: problem, solution, empathy maps, and personas
 
-## Brainstorming process
+## 1. Brainstorming process
 
 
-## Problem descriptions and the decision
+## 2. Problem descriptions and the decision consolidation
 
 
-## Solution description
+## 3. XY empathy maps
 
 
-## XY empathy maps
+## 4. YX personas
 
-
-## YX personas
+## 5. Solution description
