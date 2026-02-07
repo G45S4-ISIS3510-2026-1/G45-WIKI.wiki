@@ -7,7 +7,7 @@
 
 
 ## 3. Empathy Maps (EM)
-- EM 1:
+- [Empathy Map #1](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Empathy-map-%E2%80%90-David-Carrillo)
 - EM 2:
 - EM 3:
 - EM 4:
