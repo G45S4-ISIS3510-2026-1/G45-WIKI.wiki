@@ -7,3 +7,6 @@ Students often struggle to find the right academic support because there is no c
 The proposed solution is a mobile and web application where students can create profiles showcasing the academic skills they are willing to share. The platform will allow users to browse these profiles, view skill descriptions or evidence, and schedule tutoring appointments with the peers who best match their needs. This creates an accessible space for peer-to-peer learning and strengthens academic collaboration within the student community.
 
 # PAS 
+| Problem | Alternative | Solution |
+|----------|-----------|-----------|
+| To find someone who can explain a topic to me | Ask acquaintances if they know anyone who can explain it. | Having a place to find people who know about the required topic |
