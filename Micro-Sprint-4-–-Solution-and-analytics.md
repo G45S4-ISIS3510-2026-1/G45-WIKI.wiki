@@ -15,7 +15,7 @@ The proposed solution is a mobile and web application where students can create 
 | (Tutor) Helping others can become time-consuming and unstructured, especially when preliminary knowledge is unclear. | (Tutor) I give informal help to classmates through WhatsApp or quick explanations if they reach out. | Structured tutoring requests allow tutors to understand the student’s level and needs before the session. |
 | (Student) Certain doubts within courses are too complex or personal; in-class explanations are not enough. | (Student) Try to clarify my doubts through AI assistants (GPT). | Students can request focused, short tutoring on the topic they are currently struggling with. |
 | (Student) Can’t go to monitoring sessions because they overlap with other classes in my schedule. | (Student) Rely on recorded sessions and other course materials in BN, along with AI. | Tutoring sessions are scheduled flexibly based on the student’s availability. |
-| To find someone who can explain a topic to me | Ask acquaintances if they know anyone who can explain it. | Having a place to find people who know about the required topic |
+| (Student) To find someone who can explain a topic to me | (Student) Ask acquaintances if they know anyone who can explain it. | Having a place to find people who know about the required topic |
 
 
 # Context Canvas
