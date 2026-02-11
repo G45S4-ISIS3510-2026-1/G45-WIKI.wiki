@@ -20,6 +20,8 @@ The proposed solution is a mobile and web application where students can create 
 | 5 | (Student) Certain doubts within courses are too complex or personal; in-class explanations are not enough. | (Student) Try to clarify my doubts through AI assistants (GPT). | Students can request focused, short tutoring on the topic they are currently struggling with. |
 | 6 | (Student) Can’t go to monitoring sessions because they overlap with other classes in my schedule. | (Student) Rely on recorded sessions and other course materials in BN, along with AI. | Tutoring sessions are scheduled flexibly based on the student’s availability. |
 | 7 | (Student) To find someone who can explain a topic to me | (Student) Ask acquaintances if they know anyone who can explain it. | Having a place to find people who know about the required topic |
+| 8 | (Tutor-Junior) Getting to promote my tutoring service without previous exposition nor official university means (availability) | (Student) Work through my own, limited social network and media to get my inner circle and fellow students to spread the word. | Having a place to find people who know about the required topic |
+
 
 
 # 4. Context Canvas
@@ -27,5 +29,10 @@ The proposed solution is a mobile and web application where students can create 
 
 # 5. Business Questions
 
+## 5.1 Type 1: Telemetry
+## 5.2 Type 2: User Experience
+## 5.3 Type 3: Features
+## 5.4 Type 4: Benefits
+## 5.5 Type *: Multitype
 
 # 6. VD Map
