@@ -10,3 +10,11 @@ The proposed solution is a mobile and web application where students can create 
 | Problem | Alternative | Solution |
 |----------|-----------|-----------|
 | To find someone who can explain a topic to me | Ask acquaintances if they know anyone who can explain it. | Having a place to find people who know about the required topic |
+
+# Context Canvas
+
+
+# Business Questions
+
+
+# VD Map
