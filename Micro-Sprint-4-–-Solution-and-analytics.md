@@ -7,15 +7,15 @@ Students often struggle to find the right academic support because there is no c
 The proposed solution is a mobile and web application where students can create profiles showcasing the academic skills they are willing to share. The platform will allow users to browse these profiles, view skill descriptions or evidence, and schedule tutoring appointments with the peers who best match their needs. This creates an accessible space for peer-to-peer learning and strengthens academic collaboration within the student community.
 
 # PAS 
-| **Problems** | **Alternatives** | **Solutions (ISIS 3510 PROJECT)** |
-|----------|-----------|-----------|
-| (Student) Large class sizes prevent personalized explanations. | (Student) Review slides and recorded lectures hoping the explanation becomes clearer. | One-to-one tutoring sessions enable personalized explanations that are not possible in large classes. |
-| (Student) Feels shy or uncomfortable asking for help in front of classmates or professors. | (Student) Avoid asking questions in class and try to solve doubts alone. | Students can request help privately, reducing fear or shyness when asking questions. |
-| (Tutor) I often see students struggling because they lack the foundations needed for advanced topics. | (Tutor) I share advice based on my past mistakes so they don’t waste time like I did. | Tutors can design sessions focused on reinforcing missing foundations before moving to advanced topics. |
-| (Tutor) Helping others can become time-consuming and unstructured, especially when preliminary knowledge is unclear. | (Tutor) I give informal help to classmates through WhatsApp or quick explanations if they reach out. | Structured tutoring requests allow tutors to understand the student’s level and needs before the session. |
-| (Student) Certain doubts within courses are too complex or personal; in-class explanations are not enough. | (Student) Try to clarify my doubts through AI assistants (GPT). | Students can request focused, short tutoring on the topic they are currently struggling with. |
-| (Student) Can’t go to monitoring sessions because they overlap with other classes in my schedule. | (Student) Rely on recorded sessions and other course materials in BN, along with AI. | Tutoring sessions are scheduled flexibly based on the student’s availability. |
-| (Student) To find someone who can explain a topic to me | (Student) Ask acquaintances if they know anyone who can explain it. | Having a place to find people who know about the required topic |
+| # | **Problems** | **Alternatives** | **Solutions (ISIS 3510 PROJECT)** |
+|---|----------|-----------|-----------|
+| 1 | (Student) Large class sizes prevent personalized explanations. | (Student) Review slides and recorded lectures hoping the explanation becomes clearer. | One-to-one tutoring sessions enable personalized explanations that are not possible in large classes. |
+| 2 | (Student) Feels shy or uncomfortable asking for help in front of classmates or professors. | (Student) Avoid asking questions in class and try to solve doubts alone. | Students can request help privately, reducing fear or shyness when asking questions. |
+| 3 | (Tutor) I often see students struggling because they lack the foundations needed for advanced topics. | (Tutor) I share advice based on my past mistakes so they don’t waste time like I did. | Tutors can design sessions focused on reinforcing missing foundations before moving to advanced topics. |
+| 4 | (Tutor) Helping others can become time-consuming and unstructured, especially when preliminary knowledge is unclear. | (Tutor) I give informal help to classmates through WhatsApp or quick explanations if they reach out. | Structured tutoring requests allow tutors to understand the student’s level and needs before the session. |
+| 5 | (Student) Certain doubts within courses are too complex or personal; in-class explanations are not enough. | (Student) Try to clarify my doubts through AI assistants (GPT). | Students can request focused, short tutoring on the topic they are currently struggling with. |
+| 6 | (Student) Can’t go to monitoring sessions because they overlap with other classes in my schedule. | (Student) Rely on recorded sessions and other course materials in BN, along with AI. | Tutoring sessions are scheduled flexibly based on the student’s availability. |
+| 7 | (Student) To find someone who can explain a topic to me | (Student) Ask acquaintances if they know anyone who can explain it. | Having a place to find people who know about the required topic |
 
 
 # Context Canvas
