@@ -9,6 +9,8 @@ The proposed solution is a mobile and web application where students can create 
 
 # 2. Analytics Persona
 
+[Education Corporation/Institution Representative](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Analytics-Persona%E2%80%90Eduction-Corporation-Representative-Institution)
+
 # 3. PAS Diagram
 
 | # | **Problems** | **Alternatives** | **Solutions (ISIS 3510 PROJECT)** |
