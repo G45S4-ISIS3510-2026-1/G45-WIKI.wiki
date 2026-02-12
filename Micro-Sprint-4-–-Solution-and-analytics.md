@@ -30,7 +30,16 @@ The proposed solution is a mobile and web application where students can create 
 # 5. Business Questions
 
 ## 5.1 Type 1: Telemetry
+| **Question** | **Persona/Consumer** | **Rationale** |
+|----------|-----------|-----------|
+|What is the average latency increment rate during/near the final exam week? | Developers/Our Team | We are focusing on the performance of the app during possible high peaks of usage, which could give us an idea of the peak capacity our app could need. Furthermore, in a more professional/advanced phase of development, this could guide us into considering architectures with fixed or dynamic capacities|
 ## 5.2 Type 2: User Experience
+| **Question** | **Persona/Consumer** | **Rationale** |
+|----------|-----------|-----------|
+|What is the mean time users spend to fulfill registration after downloading and executing the app for the first time?|Students/Tutors||
+|Is the next scheduled session within the next 24 hours, giving us enough time to notify either the student or tutor about any novelty?|Students/Tutors||
+|In average, how long does it take for a tutor to structure and publish his/her tutoring schedule for the first time?|Tutors||
+|In average, how long does it take for a student to find a tutor meeting his/her search criteria for the first time?|Students||
 ## 5.3 Type 3: Features
 ## 5.4 Type 4: Benefits
 ## 5.5 Type *: Multitype
