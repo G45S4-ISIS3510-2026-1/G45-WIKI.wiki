@@ -54,5 +54,5 @@ The proposed solution is a mobile and web application where students can create 
 ## 5.5 Type *: Multitype
 | **Question** | **Persona/Consumer** | **Rationale** |
 |----------|-----------|-----------|
-|Which subjects show the highest student demand, and how can this insight improve user recommendations and guide partnerships with tutoring companies that need more tutors in those areas? |Educational Representatives/Students||
+|Which subjects show the highest student demand, and how can this insight improve user recommendations and guide partnerships with tutoring companies that need more tutors in those areas? |Educational Representatives/Students|As explained in the question's context, the students tendencies can be sold to tutoring or education institutions in general, looking to prioritize student supplys and/or tutors related to the preferred areas in determined times. Furthermore, with possibly more tutors participating in the app, we would be able to highlight tutors with the most requested skills, improving the students' experience.|
 # 6. VD Map
