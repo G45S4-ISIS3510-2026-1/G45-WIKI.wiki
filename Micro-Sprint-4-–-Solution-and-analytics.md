@@ -43,16 +43,16 @@ The proposed solution is a mobile and web application where students can create 
 ## 5.3 Type 3: Features
 | **Question** | **Persona/Consumer** | **Rationale** |
 |----------|-----------|-----------|
-|What is the rate with which subscribed tutors offer grouped tutoring sessions (2+ students in the same reservation) in the past month? |||
-|How many times/for how long has the user checked reviews of a professor before scheduling a session? |||
-|What percentage of students have created reviews for tutors after attending class with them in the past month? |||
+|What is the rate with which subscribed tutors offer grouped tutoring sessions (2+ students in the same reservation) in the past month? |Tutors/Developers|With this question we evaluate whether tutors are willing to tutor more than one student per session or not, helping us to decide if we should or not simplify the scheduling/conditions to only single-student sessions. On other hand, if the frequency ended up being high, we could check further on the avarege amount of students in such sessions, optimizing the feature into maybe different session types that could omit the need to define the clasroom size every time.|
+|How many times/for how long has the user checked reviews of a professor before scheduling a session? |Student/Developers|Depending on our initial implementation, the reviews' display could cover a mayor part of the tutor profile display, and considering whether the feature is actually being checked or ignored by students could help us reconsider the UI dsitribution to prioritize more checked sections|
+|What percentage of students have created reviews for tutors after attending class with them in the past month? |Student/Developers|Similar to the previous one, but focused on the usage for new reviews rather than on the visualization of previous one. Once again, depending on the implementation, reviews could be of longer or shorter length, with which we could decide if it is worth maintaining text reviews, or maybe simplify it to plain ratings with a predefined scale (1-5 stars for example).|
 ## 5.4 Type 4: Benefits
 | **Question** | **Persona/Consumer** | **Rationale** |
 |----------|-----------|-----------|
-|Which tutors/tutor profiles have received the highest ratings within the different skills/areas offered? |||
+|Which tutors/tutor profiles have received the highest ratings within the different skills/areas offered? |Eduction Representatives (Analytics)|Official institutions in education could be interested on hiring further staff, so getting to know about potential prospects in education through our app could guide their search.|
 
 ## 5.5 Type *: Multitype
 | **Question** | **Persona/Consumer** | **Rationale** |
 |----------|-----------|-----------|
-|Which subjects show the highest student demand, and how can this insight improve user recommendations and guide partnerships with tutoring companies that need more tutors in those areas? |||
+|Which subjects show the highest student demand, and how can this insight improve user recommendations and guide partnerships with tutoring companies that need more tutors in those areas? |Educational Representatives/Students||
 # 6. VD Map
