@@ -41,7 +41,18 @@ The proposed solution is a mobile and web application where students can create 
 |In average, how long does it take for a tutor to structure and publish his/her tutoring schedule, and/or for a student to schedule a tutoring session for the first time?|Tutors/Student|This double-claused question relies mostly on evaluating usability. Beyond testing whether the core functionalities perform within desired time ranges (more type 1 or 3 oriented), we want to focus on the first use to evaluate whether the users can instinctively understand how the app works|
 |Has a recently/previously scheduled tutor changed his/her tariff within the last 24 hours?|Students|As an improvement/support for the user experience from the size of the students, a positive answer could guide the application into notifying the change, therefore encouraging the student into rescheduling under what would seem a deal. This assuming a positive experience with the tutor and a price reduction were the case; if not, it would still enhance the experience, giving the student insight on whether rescheduling with that tutor or not.|
 ## 5.3 Type 3: Features
+| **Question** | **Persona/Consumer** | **Rationale** |
+|----------|-----------|-----------|
+|What is the rate with which subscribed tutors offer grouped tutoring sessions (2+ students in the same reservation) in the past month? |||
+|How many times/for how long has the user checked reviews of a professor before scheduling a session? |||
+|What percentage of students have created reviews for tutors after attending class with them in the past month? |||
 ## 5.4 Type 4: Benefits
-## 5.5 Type *: Multitype
+| **Question** | **Persona/Consumer** | **Rationale** |
+|----------|-----------|-----------|
+|Which tutors/tutor profiles have received the highest ratings within the different skills/areas offered? |||
 
+## 5.5 Type *: Multitype
+| **Question** | **Persona/Consumer** | **Rationale** |
+|----------|-----------|-----------|
+|Which subjects show the highest student demand, and how can this insight improve user recommendations and guide partnerships with tutoring companies that need more tutors in those areas? |||
 # 6. VD Map
