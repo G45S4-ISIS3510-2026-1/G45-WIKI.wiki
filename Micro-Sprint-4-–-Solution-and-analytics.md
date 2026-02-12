@@ -36,8 +36,8 @@ The proposed solution is a mobile and web application where students can create 
 ## 5.2 Type 2: User Experience
 | **Question** | **Persona/Consumer** | **Rationale** |
 |----------|-----------|-----------|
-|What is the mean time users spend to fulfill registration after downloading and executing the app for the first time?|Students/Tutors||
-|Is the next scheduled session within the next 24 hours, giving us enough time to notify either the student or tutor about any novelty?|Students/Tutors||
+|What is the mean time users spend to fulfill registration after downloading and executing the app for the first time?|Students/Tutors|The purpose behind this question is to evaluate the first impression of the app once downloaded. Beyond taking into account the performance during the initial setup of the account, we can try to measure the users initiative to use the app from looking at its initial layout. Furthermore, long registration times and/or unfinished registrations (churn) could indicate a lack of interest in need to be countered|
+|Is the next scheduled session within the next 24 hours, giving us enough time to notify either the student or tutor about any novelty?|Students/Tutors|More oriented toward the users consumption, this question assumes the need to have 24 hour or more time to either notify changes on the schedule or cancelletions from either party, along with the opportunity to remember the users their appointments. We not only ensure fairness/time on both sides to repurpose their schedules in case of an unexpected event, but also help ensuring the fulfillment of the sessions if there are no real reported drawbacks.|
 |In average, how long does it take for a tutor to structure and publish his/her tutoring schedule for the first time?|Tutors||
 |In average, how long does it take for a student to find a tutor meeting his/her search criteria for the first time?|Students||
 ## 5.3 Type 3: Features
