@@ -27,6 +27,7 @@ The proposed solution is a mobile and web application where students can create 
 
 
 # 4. Context Canvas
+<img width="2327" height="1302" alt="ContextCanvas drawio" src="https://github.com/user-attachments/assets/1f3876ed-919b-454b-a998-d1cd84d8242b" />
 
 
 # 5. Business Questions
