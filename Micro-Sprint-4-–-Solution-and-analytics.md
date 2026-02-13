@@ -23,7 +23,8 @@ The proposed solution is a mobile and web application where students can create 
 | 6 | (Student) Can’t go to monitoring sessions because they overlap with other classes in my schedule. | (Student) Rely on recorded sessions and other course materials in BN, along with AI. | Tutoring sessions are scheduled flexibly based on the student’s availability. |
 | 7 | (Student) To find someone who can explain a topic to me | (Student) Ask acquaintances if they know anyone who can explain it. | Having a place to find people who know about the required topic |
 | 8 | (Tutor-Junior) Getting to promote my tutoring service without previous exposition nor official university means (availability) | (Student) Work through my own, limited social network and media to get my inner circle and fellow students to spread the word. | Having a place to find people who know about the required topic |
-
+| 9 | (Tutor-Junior) Giving my personal information like phone number | (Tutor-Junior) Contact only via email | Giving an interface where tutor and student can contact each other |
+| 10 | (Tutor-Formed) | Knowing what a fair price is to charge for tutoring | to have a fixed price, based on what others are charging | Provide a suggested price based on similar tutors and class demand. |
 
 
 # 4. Context Canvas
