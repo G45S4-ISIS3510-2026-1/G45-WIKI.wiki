@@ -28,7 +28,7 @@ The proposed solution is a mobile and web application where students can create 
 
 
 # 4. Context Canvas
-<img width="2327" height="900" alt="ContextCanvas drawio" src="https://github.com/user-attachments/assets/1f3876ed-919b-454b-a998-d1cd84d8242b" />
+<img width="1500" height="1000" alt="ContextCanvas drawio" src="https://github.com/user-attachments/assets/1f3876ed-919b-454b-a998-d1cd84d8242b" />
 
 
 # 5. Business Questions
@@ -60,3 +60,4 @@ The proposed solution is a mobile and web application where students can create 
 |----------|-----------|-----------|
 |Which subjects show the highest student demand, and how can this insight improve user recommendations and guide partnerships with tutoring companies that need more tutors in those areas? |Educational Representatives/Students|As explained in the question's context, the students tendencies can be sold to tutoring or education institutions in general, looking to prioritize student supplys and/or tutors related to the preferred areas in determined times. Furthermore, with possibly more tutors participating in the app, we would be able to highlight tutors with the most requested skills, improving the students' experience.|
 # 6. VD Map
+<img width="1500" height="1000" alt="Moviles_G45_VD drawio" src="https://github.com/user-attachments/assets/33f1dc84-3af8-494c-887e-1af6355f6537" />
