@@ -25,6 +25,8 @@ The proposed solution is a mobile and web application where students can create 
 | 8 | (Tutor-Junior) Getting to promote my tutoring service without previous exposition nor official university means (availability) | (Student) Work through my own, limited social network and media to get my inner circle and fellow students to spread the word. | Having a place to find people who know about the required topic |
 | 9 | (Tutor-Junior) Giving my personal information like phone number | (Tutor-Junior) Contact only via email | Giving an interface where tutor and student can contact each other |
 | 10 | (Tutor-Formed) Knowing what a fair price is to charge for tutoring | to have a fixed price, based on what others are charging | Provide a suggested price based on similar tutors and class demand. |
+| 11 | (Tutor) To know if a student will be serious about class time | Nothing | Giving the student a rating about their commitment to the tutoring |
+| 12 | (Tutor) To have confidence that I will receive payment for the tutoring | trusting the person or asking for an advance | Making a 2-step condition where both student and tutor have to meet each other to prove the tutoring |
 
 
 # 4. Context Canvas
