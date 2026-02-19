@@ -1,1 +1,1 @@
-<img width="1500" height="750" alt="ContextCanvas drawio" src="https://github.com/user-attachments/assets/1f3876ed-919b-454b-a998-d1cd84d8242b" />
+<img width="1000" height="500" alt="ContextCanvas drawio" src="https://github.com/user-attachments/assets/1f3876ed-919b-454b-a998-d1cd84d8242b" />
