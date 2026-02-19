@@ -29,6 +29,7 @@ The proposed solution is a mobile and web application where students can create 
 | 12 | (Tutor) To have confidence that I will receive payment for the tutoring | trusting the person or asking for an advance | Making a 2-step condition where both student and tutor have to meet each other to prove the tutoring |
 
 # 3. Context canvas
+[Context Canvas Display Page](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Context-Canvas)
 <img width="1000" height="500" alt="ContextCanvas drawio" src="https://github.com/user-attachments/assets/1f3876ed-919b-454b-a998-d1cd84d8242b" />
 
 # 4. Personas
