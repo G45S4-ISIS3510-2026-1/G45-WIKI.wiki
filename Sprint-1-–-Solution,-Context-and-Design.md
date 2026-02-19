@@ -1,8 +1,87 @@
-# Problem 1
-## PAS
-## Context canvas
-## Personas
-## Empathy maps
-## VD Map
-## Functional and quality scenarios
-## Business model and value proposition
+# 1. Problem Recap
+## 1.1 Problem Description
+
+Students often struggle to find the right academic support because there is no centralized way to connect with peers who already have experience in specific subjects or tools. Although many students develop valuable skills throughout their university journey, this knowledge remains scattered and difficult to access, making it hard for others to identify who can help them.
+
+## 1.2 Proposed Solution
+
+The proposed solution is a mobile and web application where students can create profiles showcasing the academic skills they are willing to share. The platform will allow users to browse these profiles, view skill descriptions or evidence, and schedule tutoring appointments with the peers who best match their needs. This creates an accessible space for peer-to-peer learning and strengthens academic collaboration within the student community.
+
+## 1.3 Business and revenue model
+
+## 1.4 Value proposition
+
+# 2. PAS Diagram
+
+| # | **Problems** | **Alternatives** | **Solutions (ISIS 3510 PROJECT)** |
+|---|----------|-----------|-----------|
+| 1 | (Student) Large class sizes prevent personalized explanations. | (Student) Review slides and recorded lectures hoping the explanation becomes clearer. | One-to-one tutoring sessions enable personalized explanations that are not possible in large classes. |
+| 2 | (Student) Feels shy or uncomfortable asking for help in front of classmates or professors. | (Student) Avoid asking questions in class and try to solve doubts alone. | Students can request help privately, reducing fear or shyness when asking questions. |
+| 3 | (Tutor) I often see students struggling because they lack the foundations needed for advanced topics. | (Tutor) I share advice based on my past mistakes so they don’t waste time like I did. | Tutors can design sessions focused on reinforcing missing foundations before moving to advanced topics. |
+| 4 | (Tutor) Helping others can become time-consuming and unstructured, especially when preliminary knowledge is unclear. | (Tutor) I give informal help to classmates through WhatsApp or quick explanations if they reach out. | Structured tutoring requests allow tutors to understand the student’s level and needs before the session. |
+| 5 | (Student) Certain doubts within courses are too complex or personal; in-class explanations are not enough. | (Student) Try to clarify my doubts through AI assistants (GPT). | Students can request focused, short tutoring on the topic they are currently struggling with. |
+| 6 | (Student) Can’t go to monitoring sessions because they overlap with other classes in my schedule. | (Student) Rely on recorded sessions and other course materials in BN, along with AI. | Tutoring sessions are scheduled flexibly based on the student’s availability. |
+| 7 | (Student) To find someone who can explain a topic to me | (Student) Ask acquaintances if they know anyone who can explain it. | Having a place to find people who know about the required topic |
+| 8 | (Tutor-Junior) Getting to promote my tutoring service without previous exposition nor official university means (availability) | (Student) Work through my own, limited social network and media to get my inner circle and fellow students to spread the word. | Having a place to find people who know about the required topic |
+| 9 | (Tutor-Junior) Giving my personal information like phone number | (Tutor-Junior) Contact only via email | Giving an interface where tutor and student can contact each other |
+| 10 | (Tutor-Formed) Knowing what a fair price is to charge for tutoring | to have a fixed price, based on what others are charging | Provide a suggested price based on similar tutors and class demand. |
+| 11 | (Tutor) To know if a student will be serious about class time | Nothing | Giving the student a rating about their commitment to the tutoring |
+| 12 | (Tutor) To have confidence that I will receive payment for the tutoring | trusting the person or asking for an advance | Making a 2-step condition where both student and tutor have to meet each other to prove the tutoring |
+
+# 3. Context canvas
+<img width="1500" height="1000" alt="ContextCanvas drawio" src="https://github.com/user-attachments/assets/1f3876ed-919b-454b-a998-d1cd84d8242b" />
+
+# 4. Personas
+## 4.1 Prospective Personas
+- PP 1:[Persona #1](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Persona-1%E2%80%90Informal-Inexperienced-Tutor)
+
+- PP 2:[Person #2](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Person-2%E2%80%90Formal-Experienced-Tutor)
+
+- PP 3: [Persona #3](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Persona-3%E2%80%90First-Year-Student)
+
+## 4.2 Analytics Persona
+[Education Corporation/Institution Representative](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Analytics-Persona%E2%80%90Eduction-Corporation-Representative-Institution)
+
+# 5. Empathy maps
+- EM 1: [Empathy Map #1](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Empathy-map-%E2%80%90-David-Carrillo)
+- EM 2: [Empathy Map #2](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Empathy-Map-2)
+- EM 3: [Empathy Map #3](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Empathy-Map-3%E2%80%90Nicolas-Ball%C3%A9n)
+- EM 4: [Empathy Map #4](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Empathy-Map-4%E2%80%90Diego-Molano)
+- EM 5: [Empathy Map #5](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Empathy-map-5)
+
+# 6. Business Questions
+## 6.1 Type 1: Telemetry
+| **Question** | **Persona/Consumer** | **Rationale** |
+|----------|-----------|-----------|
+|What is the average latency increment rate during/near the final exam week? | Developers/Our Team | We are focusing on the performance of the app during possible high peaks of usage, which could give us an idea of the peak capacity our app could need. Furthermore, in a more professional/advanced phase of development, this could guide us into considering architectures with fixed or dynamic capacities|
+
+## 6.2 Type 2: User Experience
+| **Question** | **Persona/Consumer** | **Rationale** |
+|----------|-----------|-----------|
+|What is the mean time users spend to fulfill registration after downloading and executing the app for the first time?|Students/Tutors|The purpose behind this question is to evaluate the first impression of the app once downloaded. Beyond taking into account the performance during the initial setup of the account, we can try to measure the users initiative to use the app from looking at its initial layout. Additionally, this could be ranged to identify missed or forgotten registrations, notifying users one fulfilling it. Finally, long registration times and/or unfinished registrations (churn) could indicate a lack of interest in need to be countered (improvement of the registration experience/usability).
+|Is the next scheduled session within the next 24 hours, giving us enough time to notify either the student or tutor about any novelty?|Students/Tutors|More oriented toward the users consumption, this question assumes the need to have 24 hour or more time to either notify changes on the schedule or cancelletions from either party, along with the opportunity to remember the users their appointments. We not only ensure fairness/time on both sides to repurpose their schedules in case of an unexpected event, but also help ensuring the fulfillment of the sessions if there are no real reported drawbacks.|
+|In average, how long does it take for a tutor to structure and publish his/her tutoring schedule, and/or for a student to schedule a tutoring session for the first time?|Tutors/Student|This double-claused question relies mostly on evaluating usability. Beyond testing whether the core functionalities perform within desired time ranges (more type 1 or 3 oriented), we want to focus on the first use to evaluate whether the users can instinctively understand how the app works. Furthermore, identifying the first successfull use could open the opportunity to ask for direct feedback through a notified review request, showing interest from our teams towards the user experience, while also offering insight directly from students/tutors|
+|Has a recently/previously scheduled tutor changed his/her tariff within the last 24 hours?|Students|As an improvement/support for the user experience from the size of the students, a positive answer could guide the application into notifying the change, therefore encouraging the student into rescheduling under what would seem a deal. This assuming a positive experience with the tutor and a price reduction were the case; if not, it would still enhance the experience, giving the student insight on whether rescheduling with that tutor or not.|
+
+## 6.3 Type 3: Features
+| **Question** | **Persona/Consumer** | **Rationale** |
+|----------|-----------|-----------|
+|What is the rate with which subscribed tutors offer grouped tutoring sessions (2+ students in the same reservation) in the past month? |Tutors/Developers|With this question we evaluate whether tutors are willing to tutor more than one student per session or not, helping us to decide if we should or not simplify the scheduling/conditions to only single-student sessions. On other hand, if the frequency ended up being high, we could check further on the avarege amount of students in such sessions, optimizing the feature into maybe different session types that could omit the need to define the clasroom size every time.|
+|How many times/for how long has the user checked reviews of a professor before scheduling a session? |Student/Developers|Depending on our initial implementation, the reviews' display could cover a mayor part of the tutor profile display, and considering whether the feature is actually being checked or ignored by students could help us reconsider the UI dsitribution to prioritize more checked sections|
+|What percentage of students have created reviews for tutors after attending class with them in the past month? |Student/Developers|Similar to the previous one, but focused on the usage for new reviews rather than on the visualization of previous one. Once again, depending on the implementation, reviews could be of longer or shorter length, with which we could decide if it is worth maintaining text reviews, or maybe simplify it to plain ratings with a predefined scale (1-5 stars for example).|
+
+## 6.4 Type 4: Benefits
+| **Question** | **Persona/Consumer** | **Rationale** |
+|----------|-----------|-----------|
+|Which tutors/tutor profiles have received the highest ratings within the different skills/areas offered? |Eduction Representatives (Analytics)|Official institutions in education could be interested on hiring further staff, so getting to know about potential prospects in education through our app could guide their search.|
+
+## 6.5 Type *: Multitype
+| **Question** | **Persona/Consumer** | **Rationale** |
+|----------|-----------|-----------|
+|Which subjects show the highest student demand, and how can this insight improve user recommendations and guide partnerships with tutoring companies that need more tutors in those areas? |Educational Representatives/Students|As explained in the question's context, the students tendencies can be sold to tutoring or education institutions in general, looking to prioritize student supplys and/or tutors related to the preferred areas in determined times. Furthermore, with possibly more tutors participating in the app, we would be able to highlight tutors with the most requested skills, improving the students' experience.|
+
+# 7. VD Map
+
+# 8. Functional scenarios
+
+# 9. Quality scenarios
