@@ -124,6 +124,10 @@ This model generates revenue even outside the direct class transactions and supp
 <img width="1200" alt="VD Map" src="https://github.com/user-attachments/assets/252618a7-b6aa-4b59-a338-13e3694cdef8" />
 
 # 8. Functional scenarios
+| **#** | **Scenario name** | **Who** | **What** | **How** | **Why (Value)** |
+|-------|------------------|---------|----------|---------|-----------------|
+| 1 | Booking a Tutoring Session | A student | Wants to book a tutoring session | Using the search, filter, and scheduling features of the app | To receive personalized academic support efficiently before an exam |
+| 2 | Publishing a Tutor Schedule | A tutor | Wants to publish their availability schedule | Through the tutor dashboard in the app | To make their availability visible and receive session bookings |
 
 # 9. Quality scenarios
 | **#** | **Scenario name** | **Quality attributes** | **App status and context** | **Changes in the context** | **System reaction** |
