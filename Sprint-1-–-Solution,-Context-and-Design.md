@@ -126,10 +126,21 @@ This model generates revenue even outside the direct class transactions and supp
 <img width="1200" alt="VD Map" src="https://github.com/user-attachments/assets/252618a7-b6aa-4b59-a338-13e3694cdef8" />
 
 # 8. Functional scenarios
-| **#** | **Scenario name** | **Who** | **What** | **How** | **Why (Value)** |
-|-------|------------------|---------|----------|---------|-----------------|
-| 1 | Booking a Tutoring Session | A student | Wants to book a tutoring session | Using the search, filter, and scheduling features of the app | To receive personalized academic support efficiently before an exam |
-| 2 | Publishing a Tutor Schedule | A tutor | Wants to publish their availability schedule | Through the tutor dashboard in the app | To make their availability visible and receive session bookings |
+
+ID | Scenario Name | Persona | Execution Context (Runtime) | Persona Action | System Reaction | Value of the Scenario
+-- | -- | -- | -- | -- | -- | --
+FS1 | Search Tutor by Subject and Filters | Antonio (Student) | Mobile app, logged in, exam week, stable internet | Searches for “Physics – Kinematics” and applies filters (rating ≥ 4.5, available this week) | Retrieves matching tutors, applies filters dynamically, displays ranked tutor cards | Enables efficient discovery of relevant tutors, reducing time to find academic support
+FS2 | View Detailed Tutor Profile | Antonio (Student) | Mobile app, browsing search results | Opens Mariana’s profile to review experience | Displays bio, subjects, ratings, reviews, and availability | Builds trust and supports informed decision-making before booking
+FS3 | Book a Virtual Tutoring Session | Antonio (Student) | Mobile app, viewing available time slots | Selects Friday 6 PM, adds session notes, confirms booking | Reserves slot, validates request, updates status to “Pending,” sends notification | Facilitates structured scheduling and ensures clear coordination between student and tutor
+FS4 | Accept Booking Request | Mariana (Tutor) | Mobile app, push notifications enabled | Opens and accepts Antonio’s booking request | Updates session to “Confirmed,” locks slot, notifies both users | Finalizes commitment and guarantees availability reliability
+FS5 | Reject Booking Request | Mariana (Tutor) | Mobile app, pending booking request | Rejects booking due to conflict | Updates session to “Rejected,” notifies Antonio, releases slot | Maintains schedule integrity and prevents double commitments
+FS6 | Create Tutor Profile in Tutor Mode | Mariana (Tutor) | Mobile app, first-time Tutor Mode activation | Adds subjects, bio, rate, and availability | Validates data and publishes tutor profile | Expands tutor supply and enables students to discover new academic support options
+FS7 | Update Tutor Availability | Laura (Advanced Tutor) | Mobile app, upcoming sessions scheduled | Modifies availability calendar | Checks conflicts and updates availability in real time | Ensures accurate scheduling and prevents booking inconsistencies
+FS8 | Send Message Before Booking | Antonio (Student) | Mobile app, viewing tutor profile | Sends message with question and image attachment | Opens chat, uploads attachment securely, notifies tutor | Encourages clarification before booking, improving match quality
+FS9 | Respond to Student Message | Laura (Advanced Tutor) | Mobile app, message notification received | Opens chat and replies to Antonio | Updates conversation thread and sends notification | Promotes communication and increases likelihood of successful booking
+FS10 | Save Tutor to Favorites | Antonio (Student) | Mobile app, browsing tutor profile | Saves Laura’s profile | Stores tutor in favorites list for quick access | Supports long-term engagement and recurring tutoring relationships
+FS11 | Join Session from Reminder Notification | Antonio (Student) | Mobile app, confirmed session starting soon | Opens reminder notification and accesses session details | Deep links to session screen and displays meeting information | Reduces missed sessions and improves punctuality
+FS12 | Submit Review After Completed Session | Antonio (Student) | Mobile app, session marked completed | Leaves rating and written feedback | Stores review, recalculates rating, updates public profile | Builds reputation system and increases trust across the platform
 
 # 9. Quality scenarios
 | **#** | **Scenario name** | **Quality attributes** | **App status and context** | **Changes in the context** | **System reaction** |
