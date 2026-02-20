@@ -9,6 +9,42 @@ The proposed solution is a mobile and web application where students can create 
 
 ## 1.3 Business and revenue model
 
+# Revenue Model
+
+### 1. Subscription Plans for Tutors
+The platform offers optional monthly subscription tiers that provide upgraded features for tutors.  
+These plans may include:
+- Reduced transaction fees.
+- Priority visibility in search results.
+- Access to profile analytics and performance metrics.
+- Monthly promotional boosts.
+
+The subscription model provides predictable recurring revenue and incentivizes long-term tutor engagement.
+
+---
+
+### 2. Per-Transaction Fee
+For every confirmed and completed class, the platform applies a fixed percentage fee.  
+This fee is automatically deducted during the payment process, and the remaining amount is transferred to the tutor.
+
+Characteristics:
+- Scales with platform usage.
+- Simple to manage and integrate with the payment infrastructure.
+- Low friction for students and tutors.
+
+---
+
+### 3. Reverse-Auction Visibility Boost
+In the reverse-auction system, tutors can optionally pay to increase the visibility of their offers.
+
+Mechanisms:
+- Tutors can boost their position so their offer appears higher in the auction list.
+- Boosts can be purchased as one-time actions or through visibility credit packs.
+- The boosting system increases competition and allows tutors to improve their chances of being selected.
+
+This model generates revenue even outside the direct class transactions and supports a competitive marketplace environment.
+
+
 ## 1.4 Value proposition
 
 # 2. PAS Diagram
