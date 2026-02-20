@@ -88,6 +88,7 @@ The proposed solution is a mobile and web application where students can create 
 # 8. Functional scenarios
 
 # 9. Quality scenarios
-| **Quality scenario** | **Scenario name** | **Quality attributes** | **App status and context** | **Changes in the context** | **System reaction** |
+| **#** | **Scenario name** | **Quality attributes** | **App status and context** | **Changes in the context** | **System reaction** |
 |----------------------|------------------|------------------------|----------------------------|----------------------------|---------------------|
-| a | a | a | a | a | a |
+| 1 | Privacy protection | Security / Privacy | A tutor wants to communicate with a potential student without sharing their phone number | A student tries to contact a tutor through the app | The system provides an internal chat interface, masking personal information until a booking is confirmed |
+| 2 | Exam week surge | Scalability / Availability / Performance | A student opens the app during or inmediately before finals week | User traffic increments 300% in 2 hours | The system maintains latency <2s for searches |
