@@ -127,6 +127,8 @@ This model generates revenue even outside the direct class transactions and supp
 
 # 9. Quality scenarios
 | **#** | **Scenario name** | **Quality attributes** | **App status and context** | **Changes in the context** | **System reaction** |
-|----------------------|------------------|------------------------|----------------------------|----------------------------|---------------------|
+|-------|------------------|------------------------|----------------------------|----------------------------|---------------------|
 | 1 | Privacy protection | Security / Privacy | A tutor wants to communicate with a potential student without sharing their phone number | A student tries to contact a tutor through the app | The system provides an internal chat interface, masking personal information until a booking is confirmed |
-| 2 | Exam week surge | Scalability / Availability / Performance | A student opens the app during or inmediately before finals week | User traffic increments 300% in 2 hours | The system maintains latency <2s for searches |
+| 2 | Exam week surge | Scalability / Availability / Performance | A student opens the app during or immediately before finals week | User traffic increments 300% in 2 hours | The system automatically scales resources and maintains latency < 2s for searches and bookings |
+| 3 | Registration process performance | Usability / Performance | A new student downloads the app and begins the registration process | The user navigates through multiple registration sections (personal information, academic data, skill selection) | Each section loads in <1s, progress indicators are displayed clearly, and partial data is saved automatically to prevent abandonment |
+| 4 | System resilience during session booking | Reliability / Availability | The app is operating normally while a student is booking a tutoring session | A temporary network interruption occurs during booking confirmation | The system retries the transaction, prevents duplicate bookings, preserves session data, and informs the user of the booking status clearly ||
