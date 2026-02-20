@@ -121,6 +121,8 @@ This model generates revenue even outside the direct class transactions and supp
 
 # 7. VD Map
 
+<img width="2311" height="1865" alt="Copy of Moviles_G45_VD drawio" src="https://github.com/user-attachments/assets/252618a7-b6aa-4b59-a338-13e3694cdef8" />
+
 # 8. Functional scenarios
 
 # 9. Quality scenarios
