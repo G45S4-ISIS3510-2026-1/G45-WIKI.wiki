@@ -83,7 +83,7 @@ The proposed solution is a mobile and web application where students can create 
 | **Question** | **Persona/Consumer** | **Rationale** |
 |----------|-----------|-----------|
 |Which subjects/areas of knowledge show the highest demands during the final/midterm exams season? |Educational Representatives/Students|As explained in the question's context, the students tendencies can be sold to tutoring or education institutions in general, looking to prioritize student supplys and/or tutors related to the preferred areas in pre-determined peak seasons. Furthermore, with possibly more tutors participating in the app, we would be able to prioritize/increase the exposition of tutors with the most requested skills, improving the students' experience upon the idea of them feeling they are receiving the most adequate tutors from the beginning.|
-|Which subjects show the highest student demand, and how can this insight improve user recommendations and guide partnerships with tutoring companies that need more tutors in those areas? |Educational Representatives/Students|As explained in the question's context, the students tendencies can be sold to tutoring or education institutions in general, looking to prioritize student supplys and/or tutors related to the preferred areas in determined times. Furthermore, with possibly more tutors participating in the app, we would be able to highlight tutors with the most requested skills, improving the students' experience.|
+|During the initial registration process, in what section does the users spend most time |Student+Tutor||
 
 # 7. VD Map
 
