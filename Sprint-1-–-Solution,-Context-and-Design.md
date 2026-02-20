@@ -88,3 +88,6 @@ The proposed solution is a mobile and web application where students can create 
 # 8. Functional scenarios
 
 # 9. Quality scenarios
+| **Quality scenario** | **Scenario name** | **Quality attributes** | **App status and context** | **Changes in the context** | **System reaction** |
+|----------------------|------------------|------------------------|----------------------------|----------------------------|---------------------|
+| a | a | a | a | a | a |
