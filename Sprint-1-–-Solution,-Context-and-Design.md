@@ -33,10 +33,8 @@ The proposed solution is a mobile and web application where students can create 
 
 # 4. Personas
 ## 4.1 Prospective Personas
-- PP 1:[Persona #1](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Persona-1%E2%80%90Informal-Inexperienced-Tutor)
-
-- PP 2:[Person #2](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Person-2%E2%80%90Formal-Experienced-Tutor)
-
+- PP 1: [Persona #1](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Persona-1%E2%80%90Informal-Inexperienced-Tutor)
+- PP 2: [Persona #2](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Person-2%E2%80%90Formal-Experienced-Tutor)
 - PP 3: [Persona #3](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Persona-3%E2%80%90First-Year-Student)
 
 ## 4.2 Analytics Persona
