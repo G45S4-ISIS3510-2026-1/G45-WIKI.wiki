@@ -9,7 +9,9 @@ The proposed solution is a mobile and web application where students can create 
 
 ## 1.3 Business and revenue model
 
-# Revenue Model
+# Revenue Model(s)
+
+Upon the app's development, we envision the following revenue models, which could very well finance our apps maintenence in singular or in parallel:
 
 ### 1. Subscription Plans for Tutors
 The platform offers optional monthly subscription tiers that provide upgraded features for tutors.  
