@@ -49,6 +49,17 @@ This model generates revenue even outside the direct class transactions and supp
 
 ## 1.4 Value proposition
 
+Our platform connects students with qualified tutors quickly and efficiently through a flexible and accessible learning marketplace.  
+We solve the common issues of slow booking, high tutoring costs, and low tutor visibility by offering:
+
+- **Instant access to verified tutors**
+- **Transparent and dynamic pricing**
+- **A reverse-auction system that reduces wait time and cost**
+- **Optional visibility boosts and subscriptions for tutors**
+
+Unlike traditional tutoring platforms with fixed processes and limited flexibility, our solution provides faster matching, more competitive pricing, and better opportunities for tutors to stand out.
+
+
 # 2. PAS Diagram
 
 | # | **Problems** | **Alternatives** | **Solutions (ISIS 3510 PROJECT)** |
