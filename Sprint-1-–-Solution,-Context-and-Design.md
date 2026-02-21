@@ -173,4 +173,4 @@ FS14 | Edit or Remove Previous Review | Student | Mobile app, session completed 
 | **QS12** | Offline booking support | Availability / Usability | A student with limited internet tries to reserve a session | The connection drops mid-booking | The app caches booking data locally, completes the transaction automatically once reconnected, and notifies the user any novelty on the process |
 
 # 10. Ethical reflection
-Ethical reflection: [Ethical Reflection]
+Ethical reflection: [Ethical Reflection](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Ethical-reflection)
