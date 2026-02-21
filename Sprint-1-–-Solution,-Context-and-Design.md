@@ -49,15 +49,15 @@ This model generates revenue even outside the direct class transactions and supp
 
 ## 1.4 Value proposition
 
-Our platform connects students with qualified tutors quickly and efficiently through a flexible and accessible learning marketplace.  
-We solve the common issues of slow booking, high tutoring costs, and low tutor visibility by offering:
+Our platform focuses on solving the main pain points students face when looking for tutoring in important academic subjects.  
+We guarantee a fair price, trusted tutors, and high-quality sessions, addressing the most common concerns of our users.
 
-- **Instant access to verified tutors**
-- **Transparent and dynamic pricing**
-- **A reverse-auction system that reduces wait time and cost**
-- **Optional visibility boosts and subscriptions for tutors**
+We provide:
+- Reliable tutors verified through profile checks and student feedback.
+- Fair and transparent pricing without hidden fees.
+- A secure system that ensures the tutoring session will take place as agreed.
 
-Unlike traditional tutoring platforms with fixed processes and limited flexibility, our solution provides faster matching, more competitive pricing, and better opportunities for tutors to stand out.
+Unlike traditional informal tutoring methods where reliability, price clarity, and session quality are uncertain, our platform ensures a consistent and trustworthy learning experience for every student.
 
 
 # 2. PAS Diagram
