@@ -171,3 +171,6 @@ FS14 | Edit or Remove Previous Review | Student | Mobile app, session completed 
 | **QS10** | Version deployment stability | Maintainability / Reliability | User interacting with the current app version normally | Development team deploys updated version | The app notifies mandatory update, redirecting user to the corresponding version download. |
 | **QS11** | Unauthorized access attempt | Security / Integrity | A malicious actor tries to brute-force tutor accounts | The attacker sends multiple failed login attempts | The system limits login attempts, triggers CAPTCHA, and alerts admins of suspicious IPs |
 | **QS12** | Offline booking support | Availability / Usability | A student with limited internet tries to reserve a session | The connection drops mid-booking | The app caches booking data locally, completes the transaction automatically once reconnected, and notifies the user any novelty on the process |
+
+# 10. Ethical reflection
+Ethical reflection: [Ethical Reflection]
