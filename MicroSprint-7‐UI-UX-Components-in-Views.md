@@ -1,7 +1,5 @@
 # 1. Features contribution to out value proposition
 
-## Basic Value Proposition of the Solution
-
 Our tutoring application helps students quickly find the right tutor for their academic needs while making the tutoring process more efficient and trustworthy for both students and tutors.
 
 ### How do the smart features help generate value?
