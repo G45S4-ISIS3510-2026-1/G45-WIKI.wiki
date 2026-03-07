@@ -18,8 +18,6 @@
 
 ### Login and First Configuration
 
-**Title 1**
-
 <img width="240" height="535" alt="Login Screen" src="https://github.com/user-attachments/assets/4b45b2f1-6143-4a46-908e-b15c8d585688" />
 
 ---
@@ -28,13 +26,9 @@
 
 #### Light Mode
 
-**Title 2**
-
 <img width="296" height="777" alt="Home Light Mode" src="https://github.com/user-attachments/assets/fac1454c-eea3-4066-8442-5adc2502b0e1" />
 
 #### Dark Mode
-
-**Title 3**
 
 <img width="289" height="773" alt="Home Dark Mode" src="https://github.com/user-attachments/assets/65ef8f81-0aa3-4ebb-8116-5ec0da4353e5" />
 
