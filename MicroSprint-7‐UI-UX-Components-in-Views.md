@@ -44,7 +44,7 @@
 
 ### Reservation Gateway and Details
 
-| Title 6 | Title 7 |
+| Form Reserva | Body |
 |--------|--------|
 | <img width="364" height="829" alt="Reservation Gateway" src="https://github.com/user-attachments/assets/bbed69df-4669-49ff-aeef-fbf599ef7cb8" /> | <img width="234" height="697" alt="Reservation Details" src="https://github.com/user-attachments/assets/a853620e-e39e-4780-bee0-533282381f1c" /> |
 
