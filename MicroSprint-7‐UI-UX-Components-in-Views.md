@@ -24,11 +24,11 @@
 
 ### Home Page
 
-#### Light Mode
+**Light Mode**
 
 <img width="296" height="777" alt="Home Light Mode" src="https://github.com/user-attachments/assets/fac1454c-eea3-4066-8442-5adc2502b0e1" />
 
-#### Dark Mode
+**Dark Mode**
 
 <img width="289" height="773" alt="Home Dark Mode" src="https://github.com/user-attachments/assets/65ef8f81-0aa3-4ebb-8116-5ec0da4353e5" />
 
