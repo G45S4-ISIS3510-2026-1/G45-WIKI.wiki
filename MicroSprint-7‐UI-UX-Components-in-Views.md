@@ -18,9 +18,9 @@
 <img width="240" height="535" alt="image" src="https://github.com/user-attachments/assets/4b45b2f1-6143-4a46-908e-b15c8d585688" />
 
 ### Home Page
-
+## Light Mode
 <img width="296" height="777" alt="image" src="https://github.com/user-attachments/assets/fac1454c-eea3-4066-8442-5adc2502b0e1" />
-
+##Dark Mode
 <img width="289" height="773" alt="image" src="https://github.com/user-attachments/assets/65ef8f81-0aa3-4ebb-8116-5ec0da4353e5" />
 
 ### Tutors Catalog and Profile
