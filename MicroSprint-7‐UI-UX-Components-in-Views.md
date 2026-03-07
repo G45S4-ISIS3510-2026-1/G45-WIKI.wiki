@@ -1,4 +1,17 @@
 # 1. Features contribution to out value proposition
+
+## Basic Value Proposition of the Solution
+
+Our tutoring application helps students quickly find the right tutor for their academic needs while making the tutoring process more efficient and trustworthy for both students and tutors.
+
+### How do the smart features help generate value?
+
+The smart feature analyzes the profiles a student has visited and their recent searches to recommend relevant tutors. This reduces the time students spend searching and increases the chances of finding a tutor that fits their needs, subjects, and preferences. By personalizing recommendations, the platform improves the user experience and makes the process of choosing a tutor faster and more effective.
+
+### How do the Context-Aware System (CAS) features help generate value?
+
+The application includes a QR-based system that confirms when a tutoring session begins. Each student has a unique QR code that the tutor scans using their camera at the start of the session. This context-aware feature verifies the presence of both participants in real time, ensuring that the tutoring session actually takes place. It adds reliability, transparency, and accountability to the tutoring process, preventing disputes and helping track completed sessions accurately.
+
 # 2. UI/UX Components and Views
 ## 2.1 UI/UX Components Recap
 
