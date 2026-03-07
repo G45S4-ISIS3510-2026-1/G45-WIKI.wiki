@@ -52,15 +52,11 @@
 
 ### Tutoring Scheduling / Tutoree Agenda
 
-**Title 8**
-
 <img width="365" height="833" alt="Tutoring Agenda" src="https://github.com/user-attachments/assets/427c11e5-0062-43e8-a757-d813a4247c84" />
 
 ---
 
 ### Account Profile
-
-**Title 9**
 
 <img width="291" height="824" alt="Account Profile" src="https://github.com/user-attachments/assets/00267aa6-2b70-429f-b3c1-f474cfd82b38" />
 
@@ -68,15 +64,12 @@
 
 ### Notifications
 
-**Title 10**
-
 <img width="294" height="734" alt="Notifications" src="https://github.com/user-attachments/assets/6668e0cc-6186-415e-a5fc-70f2a321678b" />
 
 ---
 
 ### Complaints
 
-**Title 11**
 
 <img width="292" height="700" alt="Complaints" src="https://github.com/user-attachments/assets/0c70ed83-6627-4d14-8e9e-4d58903ee05f" />
 
