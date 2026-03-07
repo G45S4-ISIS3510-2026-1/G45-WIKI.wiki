@@ -22,12 +22,18 @@
 
 <img width="289" height="773" alt="image" src="https://github.com/user-attachments/assets/65ef8f81-0aa3-4ebb-8116-5ec0da4353e5" />
 ### Tutors Catalog and Profile
+<img width="289" height="729" alt="image" src="https://github.com/user-attachments/assets/44bdefe1-0c10-45e9-947b-9a3ea9050deb" />
+<img width="236" height="781" alt="image" src="https://github.com/user-attachments/assets/4c53ab93-b5a4-46d8-a364-4463a48fd4cd" />
 
 ### Reservation Gatewar and Details
+<img width="364" height="829" alt="image" src="https://github.com/user-attachments/assets/bbed69df-4669-49ff-aeef-fbf599ef7cb8" />
+<img width="234" height="697" alt="image" src="https://github.com/user-attachments/assets/a853620e-e39e-4780-bee0-533282381f1c" />
 
 ### Tutoring Scheduling/Tutoree Agenda
+<img width="365" height="833" alt="image" src="https://github.com/user-attachments/assets/427c11e5-0062-43e8-a757-d813a4247c84" />
 
 ### Account profile
+<img width="291" height="824" alt="image" src="https://github.com/user-attachments/assets/00267aa6-2b70-429f-b3c1-f474cfd82b38" />
 
 ### Notifications
 
