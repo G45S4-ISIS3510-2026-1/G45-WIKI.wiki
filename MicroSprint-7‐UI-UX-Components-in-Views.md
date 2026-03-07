@@ -18,9 +18,11 @@
 <img width="240" height="535" alt="image" src="https://github.com/user-attachments/assets/4b45b2f1-6143-4a46-908e-b15c8d585688" />
 
 ### Home Page
+
 <img width="296" height="777" alt="image" src="https://github.com/user-attachments/assets/fac1454c-eea3-4066-8442-5adc2502b0e1" />
 
 <img width="289" height="773" alt="image" src="https://github.com/user-attachments/assets/65ef8f81-0aa3-4ebb-8116-5ec0da4353e5" />
+
 ### Tutors Catalog and Profile
 <img width="289" height="729" alt="image" src="https://github.com/user-attachments/assets/44bdefe1-0c10-45e9-947b-9a3ea9050deb" />
 <img width="236" height="781" alt="image" src="https://github.com/user-attachments/assets/4c53ab93-b5a4-46d8-a364-4463a48fd4cd" />
@@ -36,7 +38,9 @@
 <img width="291" height="824" alt="image" src="https://github.com/user-attachments/assets/00267aa6-2b70-429f-b3c1-f474cfd82b38" />
 
 ### Notifications
+<img width="294" height="734" alt="image" src="https://github.com/user-attachments/assets/6668e0cc-6186-415e-a5fc-70f2a321678b" />
 
 ### Complains
+<img width="292" height="700" alt="image" src="https://github.com/user-attachments/assets/0c70ed83-6627-4d14-8e9e-4d58903ee05f" />
 
 MOCKUPS (FIGMA) Links: https://www.figma.com/design/E6jtEOTQy1CvmOR5SL9ngU/Mockup-Tutoring?node-id=1-60&t=9I7fuiXyPd7MtMQx-1
