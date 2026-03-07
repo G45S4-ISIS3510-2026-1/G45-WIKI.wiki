@@ -36,7 +36,7 @@
 
 ### Tutors Catalog and Profile
 
-| Title 4 | Title 5 |
+| Catalogo | Perfil Tutor |
 |--------|--------|
 | <img width="289" height="729" alt="Tutors Catalog" src="https://github.com/user-attachments/assets/44bdefe1-0c10-45e9-947b-9a3ea9050deb" /> | <img width="236" height="781" alt="Tutor Profile" src="https://github.com/user-attachments/assets/4c53ab93-b5a4-46d8-a364-4463a48fd4cd" /> |
 
