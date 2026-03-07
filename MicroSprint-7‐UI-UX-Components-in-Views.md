@@ -48,7 +48,10 @@
 
 ### Tutoring Scheduling / Tutoree Agenda
 
-<img width="365" height="833" alt="Tutoring Agenda" src="https://github.com/user-attachments/assets/427c11e5-0062-43e8-a757-d813a4247c84" />
+| **Agenda** | **Disponibilidad** |
+|------------|--------------------|
+| <img width="365" height="833" alt="Tutoring Agenda" src="https://github.com/user-attachments/assets/427c11e5-0062-43e8-a757-d813a4247c84" /> | <img width="336" height="786" alt="Disponibilidad" src="https://github.com/user-attachments/assets/ff54deb5-50c3-48b4-99c8-137bb50a89e4" /> |
+
 
 ---
 
