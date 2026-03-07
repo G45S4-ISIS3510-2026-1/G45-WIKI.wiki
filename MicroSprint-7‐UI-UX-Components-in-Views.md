@@ -17,9 +17,9 @@
 ---
 
 ### Login and First Configuration
-
-<img width="240" height="535" alt="Login Screen" src="https://github.com/user-attachments/assets/4b45b2f1-6143-4a46-908e-b15c8d585688" />
-
+| **Login** | **Preferencias de estudio** | **Configuración tutor** |
+|-----------|-----------------------------|-------------------------|
+| <img width="240" height="535" alt="Login Screen" src="https://github.com/user-attachments/assets/4b45b2f1-6143-4a46-908e-b15c8d585688" /> | <img width="299" height="781" alt="Preferencias de estudio" src="https://github.com/user-attachments/assets/42dc12b6-7ca7-425a-adca-0e8da3edec35" /> | <img width="226" height="656" alt="Configuración tutor" src="https://github.com/user-attachments/assets/7df84f83-4597-4085-99f4-3763e47b6b04" /> |
 ---
 
 ### Home Page
