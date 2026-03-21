@@ -147,3 +147,10 @@ In practice, this keeps dependencies low, keeps responsibilities separated, and 
 # Implemented features
 
 # Repositories Links
+[Kotlin App Repo](https://github.com/[G45S4-ISIS3510-2026-1/G45-KOTLIN](https://github.com/G45S4-ISIS3510-2026-1/G45-KOTLIN))
+[Flutter App Repo](https://github.com/[G45S4-ISIS3510-2026-1/G45-FLUTTER](https://github.com/G45S4-ISIS3510-2026-1/G45-FLUTTER))
+[Backend Repo](https://github.com/[G45S4-ISIS3510-2026-1/G45-BACKEND](https://github.com/G45S4-ISIS3510-2026-1/G45-BACKEND))
+[Analytics Initial Repo](https://github.com/[G45S4-ISIS3510-2026-1/G45-Analytics](https://github.com/G45S4-ISIS3510-2026-1/G45-Analytics))
+
+# Ethics Reflexion/Video:
+[Video]()
