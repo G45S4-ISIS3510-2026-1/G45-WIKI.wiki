@@ -63,7 +63,29 @@ Each screen in the architecture (Auth, Home, Reservation) acts as a context prov
 
 ![BQ1analytics drawio](https://github.com/user-attachments/assets/63fab71d-c880-40b4-a9ea-68045e272d0c)
 
+## BQ 4
+To figure this out, we instrumented the app so we can see what people do right before they book a session.
 
+In Firebase Analytics we track three moments in that flow:
+
+view_tutor_profile — when someone opens a tutor’s profile
+time_spent_on_reviews — how long they actually spend in the reviews area (seconds)
+schedule_session — when they kick off the booking step
+
+We also attach basics like tutor_id to each event so we can follow the full path for a specific tutor instead of mixing everything together.
+
+Once that data is coming in, we can answer a few practical questions:
+
+How long booking usually takes
+For example, the time between a first profile view and the booking event.
+Whether people come back before committing
+Some users book right away, others check the same tutor a few times. Repeated profile views make that visible.
+If reviews seem to move the needle
+We can compare booking rates for users who spend time reading reviews vs. users who don’t, and then look at whether more review time tends to line up with more bookings.
+
+The diagram below shows the full flow from the in-app actions we track to the insights we use on the business side.
+
+<img width="1701" height="575" alt="BQ4V2" src="https://github.com/user-attachments/assets/3da4346c-e17b-4898-a54a-32804213f6c9" />
 
 # Architectural Design
 
