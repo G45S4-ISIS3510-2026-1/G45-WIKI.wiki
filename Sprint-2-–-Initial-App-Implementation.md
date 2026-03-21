@@ -1,4 +1,4 @@
-# Business Questions
+![alt](url)# Business Questions
 
 ## BQ 1 
 Which services and in which code sections are most crashes/bug reports presented? **(Type 1)** 
@@ -109,7 +109,6 @@ The diagram below shows the full flow from the in-app actions we track to the in
 ### LoginView Example:
 
 <img width="812" height="526" alt="image" src="https://github.com/user-attachments/assets/c8fe9913-fbbb-4de5-a23d-13698db190da" />
-
 
 ## Design Patterns:
 
