@@ -96,6 +96,9 @@ The diagram below shows the full flow from the in-app actions we track to the in
 
 ## Architectural Pattern (MVVM):
 
+<img width="997" height="275" alt="image" src="https://github.com/user-attachments/assets/01e529a5-61b4-4691-b8b8-546dc1f84f3f" />
+
+
 ## Design Patterns:
 
 ### Repository
