@@ -15,7 +15,7 @@ Rationale:
 ## BQ 3 
 Is the next scheduled session within the next 24 hours, giving us enough time to notify either the student or tutor about any novelty? **(Type 2)** 
 
-Rationale:
+Rationale: The rationale for this business question centers on operational reliability and the mitigation of "no-show" costs, which are the primary sources of friction in a tutoring ecosystem. By proactively identifying sessions within a 24-hour window, the business transitions from a reactive model to a predictive one, creating a critical buffer zone that allows both students and tutors to manage "novelties"—such as sudden illnesses, scheduling conflicts, or technical issues—before they result in lost revenue or wasted time. This 24-hour lead time serves as a psychological commitment point that significantly improves attendance rates and stabilizes the tutor's income stream. Furthermore, implementing this check as an automated background process demonstrates platform reliability, reducing "academic anxiety" for the student and fostering long-term user trust and retention by ensuring the service remains consistent even when the original plan requires adjustment.
 
 ## BQ 4
 How many times/for how long has the user checked reviews of a professor before scheduling a session? **(Type 3)** 
@@ -66,6 +66,9 @@ Each screen in the architecture (Auth, Home, Reservation) acts as a context prov
 ![BQ1analytics drawio](https://github.com/user-attachments/assets/63fab71d-c880-40b4-a9ea-68045e272d0c)
 
 ---
+## BQ 3
+The flow begins in the App Layer, where a user interaction triggers a session creation event via a POST request to the FastAPI Backend, which serves as the central orchestrator to persist the data into the Database. To solve the time-sensitivity of the business requirement, the pipeline employs a decoupled background loop that proactively queries the database for any sessions scheduled within the critical 24-hour window. Once these upcoming sessions are identified, the backend triggers an integration with Firebase (FCM) to dispatch push notifications, which are then delivered to the Recipient's Application to provide the necessary lead time for both parties to confirm their attendance or report any novelties before the session begins.
+![Blank diagram(1)](https://github.com/user-attachments/assets/61ec1a85-298e-4b6a-a1af-fcc985914a4e)
 
 ## BQ 4
 To figure this out, we instrumented the app so we can see what people do right before they book a session.
