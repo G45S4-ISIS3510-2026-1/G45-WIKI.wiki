@@ -10,7 +10,6 @@ Has a recently/previously scheduled tutor changed his/her tariff within the last
 
 Rationale: One of the main pain points when scheduling private tutoring sessions is the pricing, as it tend to be a bigger expense on the side of the tutoree. By checking on possible price changes on tutors the users tend or wish to book a session with (favourite tutors for example) and notifying the users, we enhance their user experience, offering them the opportunity of being aware of raises or decreases on prices, therefore, taking care of the assets they plan on investing in the tutor.
 
-Rationale:
 
 ## BQ 3 
 Is the next scheduled session within the next 24 hours, giving us enough time to notify either the student or tutor about any novelty? **(Type 2)** 
