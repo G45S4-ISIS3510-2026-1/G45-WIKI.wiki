@@ -20,18 +20,10 @@ Rationale: The rationale for this business question centers on operational relia
 ## BQ 4
 How many times/for how long has the user checked reviews of a professor before scheduling a session? **(Type 3)** 
 
-Type
-Type 3 – Analytics-driven behavioral question
+
 
 Rationale
-We want to see what people really do right before they book. More specifically: do reviews play a role in the decision, and does spending more time reading them make someone more likely to schedule a session?
-
-Implementation: (Firebase Analytics)
-To capture this, we track three events:
-
-view_tutor_profile: fired when the user opens a tutor’s profile
-time_spent_on_reviews: tracks how long the user is actively in the reviews section (not just sitting on the profile page)
-schedule_session: fired when the user successfully books
+We want to see what people really do right before they book. More specifically: do reviews play a role in the decision, and does spending more time reading them make someone more likely to schedule a session? To capture this, we track three events: view_tutor_profile: fired when the user opens a tutor’s profile, time_spent_on_reviews: tracks how long the user is actively in the reviews section (not just sitting on the profile page), schedule_session: fired when the user successfully books
 
 What this helps us measure:
 Once those events are in place, we can pull out a few practical signals:
