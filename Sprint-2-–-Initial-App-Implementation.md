@@ -115,6 +115,7 @@ Nonetheless, features like the notifications act upon an evento caused by a user
 
 <img width="1277" height="611" alt="image" src="https://github.com/user-attachments/assets/92541fe8-00f1-4896-acf4-78d16696b0f0" />
 
+As for the analytics side of our Project, once again, communication is regulated on a call/return style, yet the path data has to follow in order to result in usable information for our analytics engine assumes a data flow style. As seeing inthe diagram, "data flows" from the users interaction registered both in GoogleAnalytics and our backend, which then serve as datasources for the analytics engine, in charge of transforming the data into visual information for our future analytics frontend.
 
 ## Architectural Pattern (MVVM):
 
