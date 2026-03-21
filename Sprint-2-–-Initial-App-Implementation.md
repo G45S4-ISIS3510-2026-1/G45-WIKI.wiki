@@ -132,7 +132,15 @@ To address this business question, the system captures every student–tutor int
 
 
 ### Singletons
+<img width="671" height="174" alt="Singleton" src="https://github.com/user-attachments/assets/1283cfd4-edcf-4ec0-9594-dc6c480c92d7" />
 
+We made AuthViewModel a singleton so there’s only one place in the app that owns the login state.
+
+It stores the signed-in user and can pull that user back from cache when the app starts up. Because every screen uses the same instance, HomePage, CatalogPage, and TutorProfilePage all see the same user without drifting out of sync.
+
+Under the hood it’s the classic setup: _instance + getInstance() for access, plus _cachedUser for the cached user. getCachedUser() and handleLogin() are the main entry points for reading and updating that state.
+
+Net effect: one source of truth for auth, fewer bugs from duplicate instances, and less repeated work.
 ### Observer
 
 ![Observer drawio](https://github.com/user-attachments/assets/55289c82-fd11-4c41-bc5e-b97246fbebba)
