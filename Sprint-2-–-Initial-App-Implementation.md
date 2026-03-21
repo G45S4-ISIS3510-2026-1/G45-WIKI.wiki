@@ -132,7 +132,7 @@ Rationale: We use the MVVM pattern in both the Kotlin and Flutter versions of th
 ### Repository
 
 <img width="1000" height="409" alt="image" src="https://github.com/user-attachments/assets/64f52c09-3b6d-4085-9609-d59803704051" />
-
+We ended up putting a repository layer in the middle because having ViewModels talk to three different places got messy fast. One screen would read from local storage, another would pull from Firebase, and someone else would call the API straight from the ViewModel. It worked until it didn’t. With the repository, the screens just ask for the data and don’t care where it comes from. The repository makes the call on our behalf—use cached data if it’s still valid, otherwise fetch fresh data and update what’s stored. The big win is consistency: one set of rules for data access, instead of each ViewModel doing its own version.
 
 ### DTO and DAO
 
