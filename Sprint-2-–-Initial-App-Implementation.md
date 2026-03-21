@@ -105,6 +105,9 @@ The diagram below shows the full flow from the in-app actions we track to the in
 
 ### DTO and DAO
 
+<img width="768" height="520" alt="image" src="https://github.com/user-attachments/assets/f291efb4-773b-49bb-ad77-08bc70aead63" />
+
+
 ### Singletons
 
 ### Observer
