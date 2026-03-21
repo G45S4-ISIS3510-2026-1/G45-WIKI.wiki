@@ -207,3 +207,15 @@ Managed Infrastructure: Utilizing a trusted third-party service guarantees high 
 
 # Ethics Reflexion/Video:
 [Video](https://www.youtube.com/watch?v=TceM0Jfe0b8)
+
+# Flutter views
+## Login
+<img width="501" height="831" alt="image" src="https://github.com/user-attachments/assets/f81c14ee-4168-414d-b160-38d59c88b0aa" />
+## Home page
+<img width="499" height="829" alt="image" src="https://github.com/user-attachments/assets/8e5d31a2-db30-44c7-82d7-162cebb35ab0" />
+## Reserve tutoring
+<img width="498" height="700" alt="image" src="https://github.com/user-attachments/assets/3eab4cfe-5196-469b-8485-bdc1504bf17f" />
+## Tutoring session detail
+<img width="498" height="828" alt="image" src="https://github.com/user-attachments/assets/0d97545a-84eb-455a-91ed-dff85b801601" />
+## Tutor catalog
+<img width="497" height="831" alt="image" src="https://github.com/user-attachments/assets/029c8a45-5fe7-40bf-b62b-20cc7ce20039" />
