@@ -100,7 +100,7 @@ The diagram below shows the full flow from the in-app actions we track to the in
 
 ### Repository
 
-### DTO
+### DTO and DAO
 
 ### Singletons
 
