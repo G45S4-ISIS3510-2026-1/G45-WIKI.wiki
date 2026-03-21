@@ -127,6 +127,16 @@ The diagram below shows the full flow from the in-app actions we track to the in
 
 ### Facade
 
+### Factory
+
+<img width="1201" height="604" alt="Factory" src="https://github.com/user-attachments/assets/934e2ed4-3145-445d-879c-215aac9d2da4" />
+
+For data access, we pair the Repository Pattern with a small factory so the rest of the app doesn’t care where the data comes from.
+
+ViewModels only interact with ITutorRepository and ISkillRepository. A RepositoryFactory is responsible for returning the correct concrete repository. Right now, that means the factory provides the API-based implementations, but the same setup lets us switch to Firebase or a local store later without rewriting ViewModels.
+
+In practice, this keeps dependencies low, keeps responsibilities separated, and makes it easier to expand the data layer as the project grows.
+
 ## Tactics
 
 ### Security Encapsulation (External Authentication Module)
