@@ -155,11 +155,7 @@ Key benefit: This decouples business logic from the UI, providing a reactive and
 ### Facade
 <img width="741" height="201" alt="Facade" src="https://github.com/user-attachments/assets/42f550b7-5373-436f-b1db-fe75a9cb7cc8" />
 
-We didn’t want ViewModels to be tied to a single backend, so they only talk to ITutorRepository and ISkillRepository. The decision about which repository to use happens in one place: RepositoryFactory.
-
-Right now the factory always returns the API implementations, since that’s the active data source. But if we decide to move to Firebase or add offline storage, we can swap the implementation through the factory instead of touching the ViewModels.
-
-The main benefit is that the app stays modular: the UI logic stays the same even if the data source changes.
+We introduced TutorServiceFacade mainly to stop data access code from spreading across the ViewModels. Before that, every screen risked doing its own thing: one might hit Firebase, another might call the API directly, and another might read from local storage. With the facade in place, the ViewModels just request what they need (tutors, skills, majors) and move on. The facade is where the details live—like deciding whether cached data is good enough or whether a fresh fetch is needed, and translating raw responses into the models the UI expects. That keeps changes contained when we tweak endpoints, caching, or providers.
 ### Factory
 
 <img width="1201" height="604" alt="Factory" src="https://github.com/user-attachments/assets/934e2ed4-3145-445d-879c-215aac9d2da4" />
