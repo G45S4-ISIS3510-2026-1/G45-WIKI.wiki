@@ -101,6 +101,8 @@ To address this business question, the system captures every student–tutor int
 
 ## Architecture Styles:
 
+It is worth mentioning that, given that we worked our backend under a single module to serve as an API REST, the communication between this and the frontend module (app) is mainly call/return based. This also applies to the api-call made to the different external apis from firebase services. Nonetheless, further communication and behaviour shows aspecto of other architecture styles that we are going to see next.
+
 ### Event Based + Call Return (Own Backend Interaction):
 
 <img width="1148" height="585" alt="image" src="https://github.com/user-attachments/assets/00a6adf9-9fd3-4247-a28f-d20b5e694e72" />
