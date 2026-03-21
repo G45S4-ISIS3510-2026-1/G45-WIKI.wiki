@@ -107,6 +107,10 @@ It is worth mentioning that, given that we worked our backend under a single mod
 
 <img width="1148" height="585" alt="image" src="https://github.com/user-attachments/assets/00a6adf9-9fd3-4247-a28f-d20b5e694e72" />
 
+As mentioned before, the main communication flow among our modules is based on a call/return style, in which our client (app) requests services or actions over the firestore database through API calls to the backend, which then regulates communication with firestore. In this way serving the client needs only when needed, equally being present on the authentication features regulated between the app and the Firebase auth module. 
+
+Nonetheless, features like the notifications act upon an evento caused by a user requested, deploying FCM push notifications on users that didn't requested them. In this sense, serving as an evento/based style, as it would not be efficient to have users asking on the existance of a message they are not aware about in the first place.
+
 ### DataFlow (Analytics Engine)
 
 <img width="1277" height="611" alt="image" src="https://github.com/user-attachments/assets/92541fe8-00f1-4896-acf4-78d16696b0f0" />
