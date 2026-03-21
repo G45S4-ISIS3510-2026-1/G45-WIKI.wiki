@@ -49,18 +49,17 @@ Which have been the most used filter/order categories for tutor search? **(Type 
 Rationale:
 
 ## BQ 6
-Which tutors/tutor profiles (faculty,subjects,skills, etc) have received the highest ratings and/or retention? **(Type 4)**
+Which tutors/tutor profiles (faculty, subjects, skills, etc) have received the highest ratings and/or retention? **(Type 4)**
 
-Rationale:
-
+Rationale: The purpose of this question is to determine which tutor characteristics, including faculty affiliation, subject expertise, and specific skills, are associated with the highest student ratings and the strongest retention levels. Understanding these patterns allows the organization to identify which tutor profiles consistently generate better outcomes. With this insight, the business can focus recruitment and training efforts on the attributes that truly impact student satisfaction, improve the matching process between students and tutors, and strengthen long-term engagement. This contributes to higher service quality and more efficient resource allocation across the tutoring operation.
 
 # Analytics pipeline
 
 ## BQ 1 
 
-To address the business question, we implemented a module-based traceability approach. Instead of relying solely on the stack trace (which can sometimes be too generic), we inject a dynamic metadata field called current_service into the global error context of the application.
+To address the business question, we implemented a module-based traceability approach. Instead of relying solely on the stack trace (which can sometimes be too generic), we inject a dynamic metadata field, current_service, into the application's global error context.
 
-Each screen in the architecture (Auth, Home, Reservation) acts as a context provider. When the user enters a section, the AnalyticsManager updates this key within the Crashlytics execution context. This ensures that any exception even unhandled ones is automatically associated with the responsible service, enabling immediate root cause analysis.
+Each screen in the architecture (Auth, Home, Reservation) acts as a context provider. When the user enters a section, the AnalyticsManager updates this key within the Crashlytics execution context. This ensures that any exception, even unhandled ones, is automatically associated with the responsible service, enabling immediate root-cause analysis.
 
 ![BQ1analytics drawio](https://github.com/user-attachments/assets/63fab71d-c880-40b4-a9ea-68045e272d0c)
 
