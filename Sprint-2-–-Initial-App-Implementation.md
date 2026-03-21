@@ -178,6 +178,11 @@ In practice, this keeps dependencies low, keeps responsibilities separated, and 
 
 <img width="739" height="219" alt="image" src="https://github.com/user-attachments/assets/5e3d5e6e-f2ca-4387-9d03-fc264b6f3f90" />
 
+Rationale: This tactic delegates identity management and credential verification to a specialized external provider (Firebase Auth). The application acts as a client that consumes authentication tokens without managing sensitive password data directly.
+Why we chose this tactic:
+Reduced Attack Surface: Since credentials are not stored or processed locally, the risk of data breaches is significantly minimized.
+Industry Standards: We leverage proven security protocols like OAuth (for Microsoft Login) and JWT, ensuring reliable and secure session management.
+Managed Infrastructure: Utilizing a trusted third-party service guarantees high availability and compliance with global security standards, allowing the team to focus on core tutoring features.
 
 # Implemented features
 
