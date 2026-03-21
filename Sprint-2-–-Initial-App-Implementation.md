@@ -68,5 +68,27 @@ Each screen in the architecture (Auth, Home, Reservation) acts as a context prov
 
 # Architectural Design
 
+## Architecture Styles:
+
+### Event Based + Call Return (Own Backend Interaction)
+### DataFlow (Analytics Engine)
+
+## Architectural Pattern (MVVM):
+
+## Design Patterns:
+
+### Repository
+
+### DTO
+
+### Singletons
+
+### Observer
+
+### Facade
+
+## Tactics
+
+### Security Encapsulation (External Authentication Module)
 
 # Implemented features
