@@ -129,4 +129,7 @@ The diagram below shows the full flow from the in-app actions we track to the in
 
 ### Security Encapsulation (External Authentication Module)
 
+<img width="739" height="219" alt="image" src="https://github.com/user-attachments/assets/5e3d5e6e-f2ca-4387-9d03-fc264b6f3f90" />
+
+
 # Implemented features
