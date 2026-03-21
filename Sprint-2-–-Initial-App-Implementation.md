@@ -90,6 +90,12 @@ The diagram below shows the full flow from the in-app actions we track to the in
 
 <img width="1701" height="575" alt="BQ4V2" src="https://github.com/user-attachments/assets/3da4346c-e17b-4898-a54a-32804213f6c9" />
 
+## BQ 5
+
+
+<img width="2021" height="821" alt="BQ5" src="https://github.com/user-attachments/assets/1bbd8d19-7924-4728-8832-daa5ee9dc53b" />
+
+
 ## BQ 6
 
 To address this business question, the system captures every student–tutor interaction through the Tutoring UI and Review UI, enriching each event with the tutor’s profile attributes such as faculty, subject and skills. All reviews and session completions are stored in the backend and centralized in the Reviews Collection. The analytics engine processes these records to compute aggregated performance metrics including average rating and retention indicators. These insights are then delivered to the analytics dashboard, enabling the business to identify which tutor profiles consistently achieve the highest ratings and student return rates.
@@ -213,13 +219,23 @@ Managed Infrastructure: Utilizing a trusted third-party service guarantees high 
 [Video](https://www.youtube.com/watch?v=TceM0Jfe0b8)
 
 # Flutter views
+
 ## Login
+
 <img width="501" height="831" alt="image" src="https://github.com/user-attachments/assets/f81c14ee-4168-414d-b160-38d59c88b0aa" />
+
 ## Home page
+
 <img width="499" height="829" alt="image" src="https://github.com/user-attachments/assets/8e5d31a2-db30-44c7-82d7-162cebb35ab0" />
+
 ## Reserve tutoring
+
 <img width="498" height="700" alt="image" src="https://github.com/user-attachments/assets/3eab4cfe-5196-469b-8485-bdc1504bf17f" />
+
 ## Tutoring session detail
+
 <img width="498" height="828" alt="image" src="https://github.com/user-attachments/assets/0d97545a-84eb-455a-91ed-dff85b801601" />
+
 ## Tutor catalog
+
 <img width="497" height="831" alt="image" src="https://github.com/user-attachments/assets/029c8a45-5fe7-40bf-b62b-20cc7ce20039" />
