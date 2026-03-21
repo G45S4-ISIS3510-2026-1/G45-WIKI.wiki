@@ -189,7 +189,10 @@ Managed Infrastructure: Utilizing a trusted third-party service guarantees high 
 
 ## Bussines features
 
--  
+- View details of tutoring sessions
+- List tutors based on certain criteria (skills)
+- Make reservation for a tutoring
+- View tutor profile
 
 ## Requested features
 
