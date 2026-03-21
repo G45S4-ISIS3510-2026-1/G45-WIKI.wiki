@@ -161,4 +161,4 @@ In practice, this keeps dependencies low, keeps responsibilities separated, and 
 [Analytics Initial Repo](https://github.com/[G45S4-ISIS3510-2026-1/G45-Analytics](https://github.com/G45S4-ISIS3510-2026-1/G45-Analytics))
 
 # Ethics Reflexion/Video:
-[Video]()
+[Video](https://www.youtube.com/watch?v=TceM0Jfe0b8)
