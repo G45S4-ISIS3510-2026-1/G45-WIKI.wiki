@@ -58,6 +58,10 @@ Each screen in the architecture (Auth, Home, Reservation) acts as a context prov
 ![BQ1analytics drawio](https://github.com/user-attachments/assets/63fab71d-c880-40b4-a9ea-68045e272d0c)
 
 ---
+## BQ 2
+
+<img width="1279" height="419" alt="image" src="https://github.com/user-attachments/assets/780246b7-3fee-4f5b-aa09-23eb4bb0657e" />
+
 ## BQ 3
 The flow begins in the App Layer, where a user interaction triggers a session creation event via a POST request to the FastAPI Backend, which serves as the central orchestrator to persist the data into the Database. To solve the time-sensitivity of the business requirement, the pipeline employs a decoupled background loop that proactively queries the database for any sessions scheduled within the critical 24-hour window. Once these upcoming sessions are identified, the backend triggers an integration with Firebase (FCM) to dispatch push notifications, which are then delivered to the Recipient's Application to provide the necessary lead time for both parties to confirm their attendance or report any novelties before the session begins.
 ![Blank diagram(1)](https://github.com/user-attachments/assets/61ec1a85-298e-4b6a-a1af-fcc985914a4e)
