@@ -172,6 +172,10 @@ In practice, this keeps dependencies low, keeps responsibilities separated, and 
 
 # Implemented features
 
+## Bussines features
+
+## Requested features
+
 # Repositories Links
 [Kotlin App Repo](https://github.com/[G45S4-ISIS3510-2026-1/G45-KOTLIN](https://github.com/G45S4-ISIS3510-2026-1/G45-KOTLIN))
 [Flutter App Repo](https://github.com/[G45S4-ISIS3510-2026-1/G45-FLUTTER](https://github.com/G45S4-ISIS3510-2026-1/G45-FLUTTER))
