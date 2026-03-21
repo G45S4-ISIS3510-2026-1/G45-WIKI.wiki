@@ -185,9 +185,11 @@ In practice, this keeps dependencies low, keeps responsibilities separated, and 
 
 ## Requested features
 
-- Save user in cache
+- Recomendations of tutor by recent searchs
 - Open the camera for the QR lecture (CAS feature)
 - Login with microsoft (Authentication)
+- Notification for upcoming session
+- Limitation by hour
 
 # Repositories Links
 [Kotlin App Repo](https://github.com/[G45S4-ISIS3510-2026-1/G45-KOTLIN](https://github.com/G45S4-ISIS3510-2026-1/G45-KOTLIN))
