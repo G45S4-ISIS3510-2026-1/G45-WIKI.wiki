@@ -172,7 +172,7 @@ In practice, this keeps dependencies low, keeps responsibilities separated, and 
 
 ## Bussines features
 
-- Login with microsoft 
+-  
 
 ## Requested features
 
