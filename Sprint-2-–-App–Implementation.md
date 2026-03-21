@@ -3,7 +3,7 @@
 ## BQ 1 
 Which services and in which code sections are most crashes/bug reports presented? **(Type 1)** 
 
-Rationale:
+Rationale: Understanding where crashes and errors occur most frequently allows the team to prioritize fixes in the most critical parts of the application. This improves overall app stability, enhances user experience, and ensures development efforts are focused on high impact issues rather than minor or isolated bugs.
 
 ## BQ 2 
 Has a recently/previously scheduled tutor changed his/her tariff within the last 24 hours? **(Type 2)**
@@ -55,6 +55,15 @@ Rationale:
 
 
 # Analytics pipeline
+
+## BQ 1 
+
+To address the business question, we implemented a module-based traceability approach. Instead of relying solely on the stack trace (which can sometimes be too generic), we inject a dynamic metadata field called current_service into the global error context of the application.
+
+Each screen in the architecture (Auth, Home, Reservation) acts as a context provider. When the user enters a section, the AnalyticsManager updates this key within the Crashlytics execution context. This ensures that any exception even unhandled ones is automatically associated with the responsible service, enabling immediate root cause analysis.
+
+![BQ1analytics drawio](https://github.com/user-attachments/assets/63fab71d-c880-40b4-a9ea-68045e272d0c)
+
 
 
 # Architectural Design
