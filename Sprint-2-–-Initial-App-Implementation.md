@@ -173,6 +173,9 @@ In practice, this keeps dependencies low, keeps responsibilities separated, and 
 
 ## Requested features
 
+- Save user in cache
+- Open the camera for the QR lecture (CAS feature)
+
 # Repositories Links
 [Kotlin App Repo](https://github.com/[G45S4-ISIS3510-2026-1/G45-KOTLIN](https://github.com/G45S4-ISIS3510-2026-1/G45-KOTLIN))
 [Flutter App Repo](https://github.com/[G45S4-ISIS3510-2026-1/G45-FLUTTER](https://github.com/G45S4-ISIS3510-2026-1/G45-FLUTTER))
