@@ -10,6 +10,7 @@ Has a recently/previously scheduled tutor changed his/her tariff within the last
 
 Rationale: One of the main pain points when scheduling private tutoring sessions is the pricing, as it tend to be a bigger expense on the side of the tutoree. By checking on possible price changes on tutors the users tend or wish to book a session with (favourite tutors for example) and notifying the users, we enhance their user experience, offering them the opportunity of being aware of raises or decreases on prices, therefore, taking care of the assets they plan on investing in the tutor.
 
+Rationale:
 
 ## BQ 3 
 Is the next scheduled session within the next 24 hours, giving us enough time to notify either the student or tutor about any novelty? **(Type 2)** 
@@ -64,6 +65,8 @@ Each screen in the architecture (Auth, Home, Reservation) acts as a context prov
 
 ![BQ1analytics drawio](https://github.com/user-attachments/assets/63fab71d-c880-40b4-a9ea-68045e272d0c)
 
+---
+
 ## BQ 4
 To figure this out, we instrumented the app so we can see what people do right before they book a session.
 
@@ -87,6 +90,13 @@ We can compare booking rates for users who spend time reading reviews vs. users 
 The diagram below shows the full flow from the in-app actions we track to the insights we use on the business side.
 
 <img width="1701" height="575" alt="BQ4V2" src="https://github.com/user-attachments/assets/3da4346c-e17b-4898-a54a-32804213f6c9" />
+
+## BQ 6
+
+To address this business question, the system captures every student–tutor interaction through the Tutoring UI and Review UI, enriching each event with the tutor’s profile attributes such as faculty, subject and skills. All reviews and session completions are stored in the backend and centralized in the Reviews Collection. The analytics engine processes these records to compute aggregated performance metrics including average rating and retention indicators. These insights are then delivered to the analytics dashboard, enabling the business to identify which tutor profiles consistently achieve the highest ratings and student return rates.
+
+<img width="858" height="431" alt="image" src="https://github.com/user-attachments/assets/4041496d-2b75-4841-81eb-62bb5bea101b" />
+
 
 # Architectural Design
 
