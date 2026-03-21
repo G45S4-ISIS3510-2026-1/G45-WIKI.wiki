@@ -125,6 +125,14 @@ The diagram below shows the full flow from the in-app actions we track to the in
 
 ### Observer
 
+![Observer drawio](https://github.com/user-attachments/assets/55289c82-fd11-4c41-bc5e-b97246fbebba)
+
+rationale: This diagram represents the Observer Pattern implemented through Kotlin StateFlow and Jetpack Compose:
+Subject (HomeViewModel): Manages the state and updates it by emitting new immutable instances of HomeState into the StateFlow.
+Observable (StateFlow): Acts as the reactive bridge. It holds the current state and automatically notifies all subscribers whenever a change occurs.
+Observer (HomeScreen): Subscribes to the stream using collectAsState(). When a new state is emitted, it triggers a recomposition, ensuring the UI always reflects the latest data.
+Key benefit: This decouples business logic from the UI, providing a reactive and lifecycle-aware architecture.
+
 ### Facade
 
 ### Factory
