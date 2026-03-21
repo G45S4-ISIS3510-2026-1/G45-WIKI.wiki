@@ -120,6 +120,8 @@ Nonetheless, features like the notifications act upon an evento caused by a user
 
 <img width="997" height="275" alt="image" src="https://github.com/user-attachments/assets/01e529a5-61b4-4691-b8b8-546dc1f84f3f" />
 
+Rationale: We use the MVVM pattern in both the Kotlin and Flutter versions of the tutoring app because it cleanly separates UI from business logic, which is crucial when handling dynamic data such as tutor ratings, session history and user actions. The ViewModel manages state and transforms data for the interface, keeping the View simple and reactive while the Model handles all backend and domain operations. This makes the app easier to maintain, test and scale across two different technologies while preserving identical behavior and user experience on both platforms.
+
 ### LoginView Example:
 
 <img width="812" height="526" alt="image" src="https://github.com/user-attachments/assets/c8fe9913-fbbb-4de5-a23d-13698db190da" />
