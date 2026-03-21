@@ -40,6 +40,7 @@ Compare booking rates between users who spend time reading reviews and users who
 Which have been the most used filter/order categories for tutor search? **(Type 3)** 
 
 Rationale:
+THe purpose of this question is to determine how users interact with the filter and ordering options when browsing for tutoring options. By measuring this, it allows the team to determine which filters to prioritize, which ones could be deleted or improved and overall, how to update these features to create a better interaction of the user with the app.
 
 ## BQ 6
 Which tutors/tutor profiles (faculty, subjects, skills, etc) have received the highest ratings and/or retention? **(Type 4)**
