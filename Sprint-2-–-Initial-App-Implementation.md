@@ -95,8 +95,10 @@ The diagram below shows the full flow from the in-app actions we track to the in
 
 <img width="1148" height="585" alt="image" src="https://github.com/user-attachments/assets/00a6adf9-9fd3-4247-a28f-d20b5e694e72" />
 
-
 ### DataFlow (Analytics Engine)
+
+<img width="1277" height="611" alt="image" src="https://github.com/user-attachments/assets/92541fe8-00f1-4896-acf4-78d16696b0f0" />
+
 
 ## Architectural Pattern (MVVM):
 
