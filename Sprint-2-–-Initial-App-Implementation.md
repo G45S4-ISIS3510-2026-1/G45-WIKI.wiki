@@ -1,4 +1,4 @@
-![alt](url)# Business Questions
+# Business Questions
 
 ## BQ 1 
 Which services and in which code sections are most crashes/bug reports presented? **(Type 1)** 
