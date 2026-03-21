@@ -91,12 +91,20 @@ The diagram below shows the full flow from the in-app actions we track to the in
 
 ## Architecture Styles:
 
-### Event Based + Call Return (Own Backend Interaction)
+### Event Based + Call Return (Own Backend Interaction):
+
+<img width="1148" height="585" alt="image" src="https://github.com/user-attachments/assets/00a6adf9-9fd3-4247-a28f-d20b5e694e72" />
+
+
 ### DataFlow (Analytics Engine)
 
 ## Architectural Pattern (MVVM):
 
 <img width="997" height="275" alt="image" src="https://github.com/user-attachments/assets/01e529a5-61b4-4691-b8b8-546dc1f84f3f" />
+
+### LoginView Example:
+
+<img width="812" height="526" alt="image" src="https://github.com/user-attachments/assets/c8fe9913-fbbb-4de5-a23d-13698db190da" />
 
 
 ## Design Patterns:
