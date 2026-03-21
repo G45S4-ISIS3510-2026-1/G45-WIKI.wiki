@@ -138,6 +138,7 @@ Rationale: We use the MVVM pattern in both the Kotlin and Flutter versions of th
 
 <img width="768" height="520" alt="image" src="https://github.com/user-attachments/assets/f291efb4-773b-49bb-ad77-08bc70aead63" />
 
+Furthermore, some of these repositories where asisted by DAO in the management of local DTOs, specifically of the logged user data. Even though the use of local storage through Android Room forced us to implement the DAO pattern, it serves its purpose to simplify the CRUD operation over a miniscule, yet relevant piece of data. As seen in the diagram, the DAO defines crud operations over the UserDTO, which are then implemented by the native room database, which the repository (in our case, auth repository) the refers to to get the implemented DAO and execute the corresponding operations (save the local user when loggin in, erase it when loggin out, etc).
 
 ### Singletons
 <img width="671" height="174" alt="Singleton" src="https://github.com/user-attachments/assets/1283cfd4-edcf-4ec0-9594-dc6c480c92d7" />
