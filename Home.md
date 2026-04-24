@@ -12,3 +12,5 @@ Welcome to the G45-WIKI wiki!
 [MS7 - UI UX Components in Views](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/MicroSprint-7%E2%80%90UI-UX-Components-in-Views)
 
 [Sprint 2 - App Implementation](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Sprint-2-%E2%80%93-Initial-App-Implementation)
+
+[Sprint 3 - App Implementation and Definition](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Sprint-3-%E2%80%93-Further-App-Implementation)
