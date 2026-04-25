@@ -227,6 +227,7 @@ Using another kotlin flow and listener tied to a handlerthread, the app is const
 # 3. Eventual Connectivity
 ## 3.1 Flutter
 ### Diego
+
 ### Carlos 
 
 ## Eventual Connectivity Strategy Implementation
