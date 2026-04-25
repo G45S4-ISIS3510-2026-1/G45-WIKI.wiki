@@ -550,6 +550,31 @@ This setup:
 
 # 5.2 Kotlin
 ### Nicolas
+
+### Room Database: Cache fallback for recommendations
+
+As recommendations needed online-always due to the machine learning behind in the back, we decided to at least save the last recommendation to keep the normal structure of the UI. In order to do so, I implemented a Room database that everytime a successfull call to api is done, saves said recommendation, so in the case a api call fails or there is no connection, that saved recommendation is the one displayed.
+
+<img width="789" height="808" alt="image" src="https://github.com/user-attachments/assets/c9c00cd7-4f8c-45a3-ba27-d3f51eb5ca37" />
+<img width="1086" height="767" alt="image" src="https://github.com/user-attachments/assets/14be3f24-f014-4057-b59e-2f85f6fe3cc8" />
+
+In this case, being a Network falling back to cache.
+
+### Search History Shared Preferences:
+
+Unlike the database this preferences serves no caching strategy, by works as a fundamental part of the smart feature. Rather than sending constantly the user's search history to the back, we save in a reduced queue the ids of said tutors every time the user visits their details, being that list of ids the ones send to the back to perform the smart feature.
+
+<img width="949" height="630" alt="image" src="https://github.com/user-attachments/assets/657b31d4-5168-46cc-b219-495a14dd0328" />
+
+### Theme Configuration Datastore Preference:
+
+Once again, this served no cachin strategy but a user configuration. In order to share the defined configuration and its modification on whether or not to use the dynamic theme, I implemented a datastore with said boolean preference. Furthermore, upon further research I realised about the risks behind using SharedPreferences given how they can block the main thread through commits, which is something I avoided and did not have to consider when using datastore, resulting in an effective, thread-safe measure to save that preference.
+
+<img width="772" height="780" alt="image" src="https://github.com/user-attachments/assets/c79b78e4-d0e8-4e7c-a5c8-19f400f1c72e" />
+
+
+
+
 ### Juan Pablo
 #### Persistent Drafts (SharedPreferences)
 
