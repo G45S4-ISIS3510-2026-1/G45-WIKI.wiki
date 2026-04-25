@@ -4,19 +4,22 @@
 
 ### Mateo (a.jurado) - Flujo para volverse tutor
 
-Implementación del flujo completo para que un usuario estudiante pueda convertirse en tutor dentro de la aplicación.
+## Full Flow Implementation for Allowing a Student User to Become a Tutor
 
-**Pantalla BecomeTutor:**
-- Selector de carrera con autocompletado
-- Selector de skills por carrera (dropdown conectado al backend)
-- Selector de disponibilidad semanal con día y hora, convertido a ISO 8601 para el backend
-- Input de precio por sesión
-- Validaciones de formulario con mensajes de error al usuario
+### **BecomeTutor Screen**
+- Career selector with autocomplete  
+- Skill selector filtered by career (dropdown connected to the backend)  
+- Weekly availability selector with day and time, converted to ISO 8601 for the backend  
+- Session price input  
+- Form validations with user-facing error messages  
 
-**Arquitectura MVVM:**
-- `BecomeTutorViewModel` maneja todo el estado del formulario
-- `UserRepository` realiza tres llamadas secuenciales al backend: activar modo tutor, actualizar skills y actualizar disponibilidad
-- La vista es reactiva al estado del ViewModel via `Provider`
+### **MVVM Architecture**
+- `BecomeTutorViewModel` manages all form state  
+- `UserRepository` performs three sequential backend calls:  
+  1. Activate tutor mode  
+  2. Update skills  
+  3. Update availability  
+- The view reacts to the ViewModel’s state through `Provider`  
 
 ## 2.2 Kotlin
 ### Juan Pablo (j.jerezz)
