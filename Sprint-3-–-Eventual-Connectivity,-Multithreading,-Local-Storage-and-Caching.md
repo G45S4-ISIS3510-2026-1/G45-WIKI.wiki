@@ -163,14 +163,14 @@ This is implemented in the `observeNetwork()` function.
 ### Carlos
 ### Mateo
 
-Implementación de multithreading usando Dart Isolates en el `ConnectionService`.
+## Multithreading Implementation Using Dart Isolates in `ConnectionService`
 
-**Isolate de verificación de conexión:**
-- Se lanza un `Isolate` independiente al inicializar el servicio
-- El isolate corre en un hilo separado y verifica la conexión cada 10 segundos usando `InternetConnection().hasInternetAccess`
-- Se comunica con el hilo principal via `SendPort` y `ReceivePort`
-- El hilo principal recibe el resultado y actualiza el estado sin bloquear la UI
-- Método `stopIsolate()` para liberar recursos cuando sea necesario
+### **Connection Check Isolate**
+- A separate `Isolate` is spawned when the service initializes  
+- The isolate runs on its own thread and checks connectivity every 10 seconds using `InternetConnection().hasInternetAccess`  
+- Communication between the isolate and the main thread is handled through a `SendPort` and `ReceivePort`  
+- The main thread receives the connectivity result and updates the state without blocking the UI  
+- A `stopIsolate()` method is provided to terminate the isolate and free resources when needed  
 
 ## 4.2 Kotlin
 ### Nicolas
@@ -230,18 +230,19 @@ This separation of concerns ensures that I/O bound work never blocks CPU bound w
 ### Diego
 ### Carlos
 ### Mateo
-Implementación de almacenamiento local usando `SharedPreferences`.
 
-**Datos almacenados:**
-- Usuario autenticado: guardado en cache tras login y sincronización con backend
-- Sesiones del estudiante y del tutor: guardadas tras cada fetch exitoso
-- Tutores del catálogo: guardados tras cada carga exitosa
-- Tutores recomendados: guardados tras cada fetch exitoso
-- Historial de tutores vistos (`RecentViewedService`): persiste entre sesiones para el sistema de recomendaciones
+## Local Storage Implementation Using `SharedPreferences`
 
-**Estrategia:**
-- Escritura: cada vez que el backend responde exitosamente
-- Lectura: cuando no hay conexión o el backend falla
+### **Stored Data**
+- Authenticated user: cached after login and backend synchronization  
+- Student and tutor sessions: stored after each successful fetch  
+- Tutor catalog: stored after each successful load  
+- Recommended tutors: stored after each successful fetch  
+- Recently viewed tutors (`RecentViewedService`): persisted across sessions for the recommendation system  
+
+### **Strategy**
+- **Write:** whenever the backend responds successfully  
+- **Read:** when there is no connection or the backend request fails  
 
 # 5.2 Kotlin
 ### Nicolas
@@ -266,18 +267,20 @@ The primary strategy for managing user progress in long forms is a persistent dr
 ### Diego
 ### Carlos
 ### Mateo
-Implementación de estrategia de cache en RAM y en disco.
 
-**Cache en RAM:**
-- `TutorViewModel` mantiene la lista de tutores y recomendados en memoria mientras la app está activa
-- `SessionViewModel` mantiene las sesiones del estudiante y tutor en memoria
-- `AuthViewModel` mantiene el usuario actual en `userCache` para acceso inmediato sin leer disco
-- `RecentViewedService` mantiene los IDs de tutores vistos en RAM y los sincroniza con `SharedPreferences`
+## Cache Strategy Implementation in RAM and Disk
 
-**Cache en disco (SharedPreferences):**
-- Patrón cache-aside: se lee del backend, se guarda en disco, se sirve desde disco si no hay red
-- Control de duplicados en recomendaciones con `lastLoadedIds` para evitar llamadas innecesarias al backend
-- Windowing nativo con `SliverList` para no mantener todos los widgets en memoria simultáneamente
+### **RAM Cache**
+- `TutorViewModel` keeps the list of tutors and recommended tutors in memory while the app is active  
+- `SessionViewModel` keeps the student and tutor sessions in memory  
+- `AuthViewModel` keeps the current user in `userCache` for immediate access without reading from disk  
+- `RecentViewedService` keeps the IDs of recently viewed tutors in RAM and syncs them with `SharedPreferences`  
+
+### **Disk Cache (SharedPreferences)**
+- Cache-aside pattern: data is fetched from the backend, stored on disk, and served from disk when no network is available  
+- Duplicate control in recommendations using `lastLoadedIds` to avoid unnecessary backend calls  
+- Native windowing with `SliverList` to avoid keeping all widgets in memory at the same time 
+
 # 6.2 Kotlin
 ### Nicolas
 ### Juan Pablo
