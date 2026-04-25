@@ -303,3 +303,9 @@ Used primarily in the Catalog and Tutor Details (`TutorRepository.kt`), this str
 
 # Ethics Video:
 https://www.youtube.com/watch?v=FChNZF0N7nE
+
+# Repositories Links
+[Kotlin App Repo](https://github.com/[G45S4-ISIS3510-2026-1/G45-KOTLIN](https://github.com/G45S4-ISIS3510-2026-1/G45-KOTLIN))
+[Flutter App Repo](https://github.com/[G45S4-ISIS3510-2026-1/G45-FLUTTER](https://github.com/G45S4-ISIS3510-2026-1/G45-FLUTTER))
+[Backend Repo](https://github.com/[G45S4-ISIS3510-2026-1/G45-BACKEND](https://github.com/G45S4-ISIS3510-2026-1/G45-BACKEND))
+[Analytics Initial Repo](https://github.com/[G45S4-ISIS3510-2026-1/G45-Analytics](https://github.com/G45S4-ISIS3510-2026-1/G45-Analytics))
