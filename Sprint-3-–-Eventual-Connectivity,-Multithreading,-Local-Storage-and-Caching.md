@@ -1,13 +1,9 @@
 # 1. Bussiness Questions Implemented
 # 2. Features Implementes (SPRINT 2 + SPRINT 3)
 ## 2.1 Flutter
-### Diego
-### Carlos
-### Mateo
+
 ## 2.2 Kotlin
-### Nicolas
-### Juan Pablo
-### Santiago
+
 # 3. Eventual Connectivity
 ## 3.1 Flutter
 ### Diego
