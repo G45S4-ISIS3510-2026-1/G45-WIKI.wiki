@@ -544,41 +544,85 @@ The primary strategy for managing user progress in long forms is a persistent dr
 # 6.1 Flutter
 ### Diego
 ### Carlos
-The app keeps a few things saved on the phone so it feels faster and doesn’t fall apart when the internet is weak or gone. It stores data using **SharedPreferences**, and sometimes holds small values in memory while the app is open.
+
+To keep things snappy (and not fall apart when the internet is slow or unavailable), the app uses a pretty straightforward caching setup. Anything that should survive app restarts goes into SharedPreferences, and anything that only needs to live while the app is open stays in memory.
+
+The idea wasn’t to build a fancy caching system — just something simple that performs well, is easy to reason about, and gives the app decent offline behavior without extra complexity.
 
 ---
 
-## What gets saved
+## 1) SharedPreferences (Persistent Cache)
 
-Here’s what the app stores locally:
+The “main” cache is SharedPreferences, mainly because it’s perfect for small pieces of data that the app should still have after closing and reopening.
 
-* **User session:** so the user stays logged in after signing in  
-* **PQR draft:** so form progress isn’t lost if the app closes or the connection drops  
-* **Reviews:** saved after they load once, so they show up quicker next time  
-* **PQRS:** cached after a successful fetch for faster reloads  
-* **Favorites:** stored on the device so they’re available instantly  
+### What gets saved there
 
----
+- Session/login state (so the user stays signed in)  
+- PQR drafts (so work doesn’t get lost)  
+- Reviews and PQRs that were already fetched  
+- Favorites  
 
-## How it works
+### Why it fits this app
 
-The caching rules are simple:
-
-* **Save it:** after the backend responds successfully  
-* **Use it:** when the phone is offline or a request fails  
-
-That way, the app can still show useful content and stay usable even with bad connectivity.
+- Fast to implement and lightweight  
+- Storing JSON here works fine as long as the payloads aren’t huge  
+- No need to add a database or third-party caching tool just for this  
 
 ---
 
-## Why it helps
+## 2) Cache-Aside Strategy
 
-This setup:
+The app follows a cache-aside flow: it tries to load fresh data first, but if that doesn’t work, it falls back to whatever was saved earlier.
 
-* keeps users from losing what they typed  
-* makes screens load faster  
-* gives a backup when the backend can’t be reached  
-* avoids calling the network more than needed  
+### What happens
+
+- Backend call succeeds → save the response locally  
+- Backend call fails → load the cached version instead  
+
+So most of the time users see up-to-date data, but if the network drops, the app can still show something instead of just failing.
+
+---
+
+## 3) In-Memory Caching
+
+While the app is running, some data is kept in memory just to avoid doing the same work over and over.
+
+### Examples
+
+- User/session details inside AuthViewModel  
+- Tutor and review lists stored in the ViewModels that manage those screens  
+
+### Why it matters
+
+- Fewer duplicate API calls  
+- Screens feel faster when you go back and forth  
+- Navigation doesn’t constantly trigger reloads  
+
+---
+
+## 4) Defensive JSON Handling
+
+The backend responses aren’t always guaranteed to come in one consistent format, so parsing is done defensively to avoid crashes.
+
+### What it accounts for
+
+- Responses that come back as a plain list  
+- Responses wrapped in something like `{ data: [...] }`  
+- Weird edge cases where the shape isn’t what the app expected  
+
+That way, if the API changes slightly or returns something unexpected, the app doesn’t just explode.
+
+---
+
+## 5) Avoiding Heavy Caching Frameworks
+
+There’s no Room database, no cache managers, and no external caching libraries.
+
+### Why that was intentional
+
+- Less code to maintain and debug  
+- Full control over what’s stored and when it gets replaced  
+- For this app’s size and data needs, it’s simply enough  
 ### Mateo
 
 ## Cache Strategy Implementation in RAM and Disk
