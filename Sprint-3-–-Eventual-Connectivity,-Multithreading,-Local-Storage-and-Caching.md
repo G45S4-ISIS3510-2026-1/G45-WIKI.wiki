@@ -417,6 +417,32 @@ This makes it easy to show a loading indicator right away and then automatically
 
 ## 4.2 Kotlin
 ### Nicolas
+
+### Dispatcher(IO) for database/API, withContext(Dispatcher.Main) for uiState.update:
+Following the multhreading logic in which background threads are destined to long/time consuming processes while the main for direct changes and interaction with the UI, I delegated all calls to the API in the gateway and summary of reservations (to submit, cancel, and/or confirm) to said dispatcher(IO) within the corresponding viewModelScope, while the updates of said viewModel states where done with the Dispatcher(Main):
+
+Example (Gateway fetching of tutor availability):
+<img width="913" height="369" alt="image" src="https://github.com/user-attachments/assets/10a1ed66-748d-4e1b-8e88-d44e43ce9cbf" />
+
+While the direct apiCall method in the repository is handled by the higher IO background thread pool of the dispatcher, the changes in the selectionState or uiState are done within the context of the main thread (Dispatcher.Main), ensuring the quickest and most direct update of the UI.
+
+### Flows
+As done before with stateFlows to release information of the uiState to the views, another coroutin element I implemented where flows connected to firestore that retrieve live information from our db. Unlike the apiCalls, the information is constant and therefore most be handed directly to the main thread, ensuring the GUI is updated as soon as new information is received. This is done both for the listed novelties and the listed reservations/sessions:
+
+<img width="935" height="721" alt="image" src="https://github.com/user-attachments/assets/a312b693-c248-4936-8303-15c4006501f1" />
+
+Firestore helps on the configuration of said flows, which as any corouting can be limited to a scope (in this example, de viewModelScope). Once said scope is closed, the listener on the viewModel that constatly updates (.collects upon changes), lets say, the list of unread novelties, is unregistered and the thread closes until the scope (viewModel) is reponed.
+
+### HandlerThread
+
+Despite later realizing the light sensor has few to no impact on the main thread, I decide to implement its, once again, flow under a HandlerThread, which is basically a custom background ThreadPool with its own queue destined exclusively to handle the flow of lux information from the sensor, updating a singleton given to the custom them constructor. In case something where to happen o the sensor, even if not major, this would detatch the lightListener logic from the main thread. Furthermore, it allows to have full control over the thread, deciding when to pause (onStop) an resume (onStart) its use upon the app's lifecycle, which helps on saving resources/battery from a sensor collecting data for no purpose.
+
+<img width="775" height="430" alt="image" src="https://github.com/user-attachments/assets/472672eb-d893-4eed-8ce4-e1b39389db68" />
+<img width="572" height="257" alt="image" src="https://github.com/user-attachments/assets/0d368185-9768-4bd5-a7a6-ef876e06ba45" />
+<img width="321" height="229" alt="image" src="https://github.com/user-attachments/assets/4a8edbdb-0623-4978-8277-892c55fdc6ca" />
+
+
+
 ### Juan Pablo
 In the current implementation of the project, we follow a strict **Multithreading Strategy** using Kotlin Coroutines to ensure the application remains responsive and efficient.
 
