@@ -188,6 +188,7 @@ A personalized management system for students to keep track of their preferred t
 
 #### * Reservation Gateway:
 In order to allow users to scheduled tutoring sessions, I implemented a gateway through which, given the current available week (no sessions scheduled the same day nore on sundays), the tutors availability filtered from the backend, and the skills he/she offeres, scheduled a new session.
+
 <img width="373" height="817" alt="image" src="https://github.com/user-attachments/assets/4f04cf39-2f38-4100-b369-ac4cb151592a" />
 
 #### * Reservation Summary/QR confirmation:
@@ -210,6 +211,7 @@ Along a search engine, we implemented an smart feature that, based on the recent
 #### * Novelties/Notifications:
 
 Included previously push notification, but to ensure messaged were not lost after clicking on said notifications, we added a novelties views that serves a similar purpose, allowing to lively check on varied events as changes in tutor prices, sessions incoming, canceled/confirmed sesssions, etc. They are implemented througha global and view/limited firestore-sourced flow, which allow us to lively see the current number of unmarked novelties the user has received, marking them un the icon of the navigation dashboard, as well as filtering them by time received through firestore queries (also used for sessions).
+
 <img width="370" height="632" alt="image" src="https://github.com/user-attachments/assets/de40f658-a93d-4b86-bce0-8a4b4e854ef0" />
 <img width="530" height="111" alt="image" src="https://github.com/user-attachments/assets/c98575d8-fb80-40af-8197-6313092003bd" />
 
