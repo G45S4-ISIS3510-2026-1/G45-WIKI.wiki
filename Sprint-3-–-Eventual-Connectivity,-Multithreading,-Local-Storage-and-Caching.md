@@ -24,7 +24,76 @@ Rationale: Given the link between skills/majors to tutors and between said tutor
 Rationale: Similar to the previous one, this is an advantage for companies hoping to increase the consumption of their products directing them to those demanding more during the final exam periods. Nonetheless, this info can also improve the user experience within the app, as modification within our smart feature (tutor recommendation) and catalog to promote said tutors would help meet that need for education about the given skill/subject.
 # 2. Features Implementes (SPRINT 2 + SPRINT 3)
 ## 2.1 Flutter
+### Carlos (c.vargas)
 
+### 1. PQR Flow
+
+This feature allows users to submit PQRS (Petitions, Complaints, Claims, Suggestions) directly from the app.
+
+- **Dynamic Form:** Users select the request type from a dropdown, write a description, and optionally associate it with a tutoring session.
+- **Validation:** Prevents empty or invalid submissions and provides immediate UI feedback.
+- **Async Submission:** Uses `async/await` with `PqrRepository` to send requests without blocking the UI.
+- **Connectivity Handling:** Uses `ConnectionService` to block submission when offline, avoiding inconsistent backend states.
+
+---
+
+### 2. PQR List (User History)
+
+Allows users to visualize their previously submitted PQRS.
+
+- **Async Data Loading:** Implemented using `FutureBuilder` for reactive UI updates.
+- **Backend Integration:** Fetches data using `GET /pqrs/by-author`.
+- **Cache Fallback:** If the request fails, data is loaded from local storage.
+- **User Experience:** Includes loading indicators and error handling.
+
+---
+
+### 3. Tutor Reviews System
+
+Provides social interaction and feedback between students and tutors.
+
+- **Reviews Display:** Reviews are shown within the tutor profile (`TutorReviewsSection`).
+- **Review Creation:** Users can submit a review through a modal with:
+  - Rating (numeric)
+  - Text description
+- **Backend Validation:** Prevents duplicate reviews per user/tutor.
+- **Connectivity Control:** Submission is blocked when offline.
+
+---
+
+### 4. Favorites System
+
+Allows users to manage preferred tutors.
+
+- **Persistent Storage:** Favorites are stored locally using `SharedPreferences`.
+- **Sync Strategy:** Favorites are linked to the user and can be retrieved across sessions.
+- **UI Integration:** Users can toggle favorite state directly from tutor views.
+
+---
+
+### 5. Reviews & PQR Integration with Backend
+
+Full integration between frontend and backend services.
+
+- **Repositories Pattern:**
+  - `PqrRepository` handles PQRS requests
+  - `ReviewRepository` handles reviews
+  - `UserRepository` manages user-related data
+- **Error Handling:** Defensive parsing and status code validation
+- **Resilience:** Supports fallback mechanisms when backend is unavailable
+
+---
+
+### 6. UI Interaction & UX Improvements
+
+Enhancements to improve usability and responsiveness.
+
+- **Snackbars:** Used for success and error feedback
+- **Loading Indicators:** Displayed during async operations
+- **Form Persistence:** Prevents loss of user input in PQRS
+- **Navigation Integration:** Smooth transitions between tutor profile and reviews
+
+---
 ### Mateo (a.jurado) - Flujo para volverse tutor
 
 ## Full Flow Implementation for Allowing a Student User to Become a Tutor
