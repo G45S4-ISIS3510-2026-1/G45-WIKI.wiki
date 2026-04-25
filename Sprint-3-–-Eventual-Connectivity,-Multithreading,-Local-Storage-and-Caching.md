@@ -19,6 +19,69 @@ Implementación del flujo completo para que un usuario estudiante pueda converti
 - La vista es reactiva al estado del ViewModel via `Provider`
 
 ## 2.2 Kotlin
+### Juan Pablo (j.jerezz)
+### 1. Become a Tutor Flow
+
+This is a multi-step registration process that allows students to offer their services as tutors.
+
+- **Step-by-Step Configuration:** Users select their Faculty (Major), specific Skills, set their Hourly Price, and define their Weekly Availability.
+
+- **Offline Drafts:** Powered by `BecomeTutorDraftManager`, the app automatically saves progress to local storage. If the user closes the app or loses connection, they can resume exactly where they left off.
+
+- **Resilient Publishing:** The `publishProfile` function orchestrates several sequential API calls (updating major, skills, schedule, and price) using `Dispatchers.IO` to ensure the UI never freezes during the process.
+
+<img width="376" height="719" alt="Captura de pantalla de 2026-04-25 00-27-46" src="https://github.com/user-attachments/assets/f939cdd7-b0e7-41a2-9da2-565414bd9d62" />
+
+<img width="376" height="713" alt="Captura de pantalla de 2026-04-25 00-29-33" src="https://github.com/user-attachments/assets/f02ca09d-016c-4164-b7d6-964a01e0016c" />
+
+<img width="376" height="726" alt="Captura de pantalla de 2026-04-25 00-30-18" src="https://github.com/user-attachments/assets/02eb18ec-6a64-4970-8351-7935546a695c" />
+
+---
+
+### 2. Tutor Catalog (List)
+
+The catalog provides a high-performance searchable list of all available tutors.
+
+- **Smart Filtering:** Users can filter tutors by faculty (e.g., Engineering, Arts, Sciences) or search for specific names/subjects.
+
+- **Optimized Sorting:** Supports ordering tutors by "Best Rating" or "Lowest Price." These operations run on `Dispatchers.Default` to handle large lists without impacting UI fluidity.
+
+- **Pagination:** To save data and improve loading speeds, the list loads tutors in chunks (e.g., 10 at a time) as the user scrolls.
+
+<img width="376" height="746" alt="Captura de pantalla de 2026-04-25 00-31-55" src="https://github.com/user-attachments/assets/a250846c-1909-41ae-aaec-334226f5edfc" />
+
+---
+
+### 3. Tutor Details & Reviews
+
+This feature provides a deep dive into a tutor's profile and social proof.
+
+- **Detailed Profile:** Loads comprehensive information, including the tutor’s specialized skills and full schedule, utilizing a caching system (`LruCache`) to avoid unnecessary data usage.
+
+- **Review Creation:** Students who have completed a session can leave a rating and a comment. The system includes validation logic to ensure only eligible students can post reviews and prevents duplicate entries.
+
+- **Formatted Feedback:** Reviews are automatically formatted and displayed chronologically to help students make informed decisions.
+
+<img width="364" height="717" alt="Captura de pantalla de 2026-04-25 00-34-38" src="https://github.com/user-attachments/assets/e3a958c4-5f26-4a2b-a86f-2f9c32348425" />
+
+<img width="366" height="724" alt="Captura de pantalla de 2026-04-25 00-35-15" src="https://github.com/user-attachments/assets/30860ac9-a034-44dc-a069-17d1f3a0d66e" />
+
+<img width="379" height="746" alt="Captura de pantalla de 2026-04-25 00-35-53" src="https://github.com/user-attachments/assets/1535e72d-1659-465f-b7a0-84121ab6ad9d" />
+
+---
+
+### 4. Favorite Tutors
+
+A personalized management system for students to keep track of their preferred tutors.
+
+- **Optimistic UI:** When a user toggles the "Favorite" star, the UI updates instantly. If the background synchronization with the server fails, the app performs an automatic rollback to the previous state to maintain data integrity.
+
+- **Global Sync:** Favorites are linked to the user's account, ensuring they are available across different devices once the user logs in.
+
+<img width="375" height="616" alt="Captura de pantalla de 2026-04-25 00-32-57" src="https://github.com/user-attachments/assets/327887a5-f694-44c4-844d-49c844c7be53" />
+
+<img width="375" height="741" alt="Captura de pantalla de 2026-04-25 00-33-29" src="https://github.com/user-attachments/assets/d906f29d-447f-43e1-b610-ed7bc24ffda0" />
+
 
 # 3. Eventual Connectivity
 ## 3.1 Flutter
