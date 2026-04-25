@@ -227,7 +227,39 @@ Using another kotlin flow and listener tied to a handlerthread, the app is const
 # 3. Eventual Connectivity
 ## 3.1 Flutter
 ### Diego
-### Carlos
+### Carlos 
+
+## Eventual Connectivity Strategy Implementation
+
+The app uses an eventual connectivity approach: most of the UI stays usable offline, and anything that must reach the backend is handled more strictly.
+
+---
+
+## 1. Centralized Connection Management
+
+Connectivity is managed by a single `ConnectionService`:
+
+* Singleton used across the app
+* Confirms real internet access (not just “connected to Wi-Fi/data”)
+* Shares a `hasConnection` state for the rest of the app
+* Offers quick checks to guard network calls
+
+This keeps behavior consistent across ViewModels and UI.
+
+---
+
+## 2. Action Blocking (Online-Only Flows)
+
+A few actions require an active connection:
+
+* PQR submission (blocked offline)
+* Review submission (blocked offline)
+
+```text
+Reason:
+These flows depend on an immediate backend write. If we accepted them offline, the UI could sh
+```
+
 ### Mateo 
 Implementación de conectividad eventual para que la app funcione con y sin internet.
 
