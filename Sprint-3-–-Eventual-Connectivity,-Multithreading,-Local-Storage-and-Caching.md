@@ -184,6 +184,43 @@ A personalized management system for students to keep track of their preferred t
 
 <img width="375" height="741" alt="Captura de pantalla de 2026-04-25 00-33-29" src="https://github.com/user-attachments/assets/d906f29d-447f-43e1-b610-ed7bc24ffda0" />
 
+### Nicolas:
+
+#### * Reservation Gateway:
+In order to allow users to scheduled tutoring sessions, I implemented a gateway through which, given the current available week (no sessions scheduled the same day nore on sundays), the tutors availability filtered from the backend, and the skills he/she offeres, scheduled a new session.
+<img width="373" height="817" alt="image" src="https://github.com/user-attachments/assets/4f04cf39-2f38-4100-b369-ac4cb151592a" />
+
+#### * Reservation Summary/QR confirmation:
+Furthermore, in case you were to check on the details of said session, I implemented a detailed view of the current status, date, and participants of the session. In case the session is pending (has not been cancelled nor confirmed, and the waiting time after the scheduled date has not past (2 hours)), the users can confirm they meet through a QR verification code. Said code is given to the tutor, while the user has the option tu scan it. Furthermore, the user can check on previous sessions filtering by days since the presented them, upto 30 days or more (all of them)
+
+<img width="369" height="777" alt="image" src="https://github.com/user-attachments/assets/da634578-fd93-42f6-9b0c-42572a7cd1c2" />
+<img width="373" height="620" alt="image" src="https://github.com/user-attachments/assets/21aa00d6-bbfa-49ef-83e1-228141875c58" />
+
+Additionally, I implemented a banner within the home page to advertise the user about his/her upcoming sessions, delivering lively the time pending to said sessions:
+
+<img width="373" height="486" alt="image" src="https://github.com/user-attachments/assets/f148e409-e5d2-46f8-94ce-5ddf906d939a" />
+
+
+#### * Smart feature/Tutor Recommendation:
+
+Along a search engine, we implemented an smart feature that, based on the recent searchs (detail tutors visited), recommends the users/tutors with the most similar profiles, based on a CounterVectorMatriz and the vectorized information of said tutors (find the closes cosine-distanced vectors without including the same searched tutors)
+
+<img width="349" height="257" alt="image" src="https://github.com/user-attachments/assets/ea43b7cc-7737-433e-9f95-c6a963915f90" />
+
+#### * Novelties/Notifications:
+
+Included previously push notification, but to ensure messaged were not lost after clicking on said notifications, we added a novelties views that serves a similar purpose, allowing to lively check on varied events as changes in tutor prices, sessions incoming, canceled/confirmed sesssions, etc. They are implemented througha global and view/limited firestore-sourced flow, which allow us to lively see the current number of unmarked novelties the user has received, marking them un the icon of the navigation dashboard, as well as filtering them by time received through firestore queries (also used for sessions).
+<img width="370" height="632" alt="image" src="https://github.com/user-attachments/assets/de40f658-a93d-4b86-bce0-8a4b4e854ef0" />
+<img width="530" height="111" alt="image" src="https://github.com/user-attachments/assets/c98575d8-fb80-40af-8197-6313092003bd" />
+
+
+#### * CA Feature/ LiveTheme:
+Using another kotlin flow and listener tied to a handlerthread, the app is constantly checking on light variation in the environment, in such way that if the surrounding is too bright, we switch to the light theme, while when it is too dark, it switches to the dark theme. The dynamic theme is options and can be replaced for the device-defined theme, unregistering the listener and closing the thread.
+
+<img width="369" height="688" alt="image" src="https://github.com/user-attachments/assets/a2fe154e-acf9-4cbc-a8b1-6d467f579778" />
+<img width="367" height="664" alt="image" src="https://github.com/user-attachments/assets/da9aabf8-c1ed-4ad6-98a7-4051897ce995" />
+
+
 
 # 3. Eventual Connectivity
 ## 3.1 Flutter
