@@ -329,6 +329,29 @@ This is implemented in the `observeNetwork()` function.
 ## 4.1 Flutter
 ### Diego
 ### Carlos
+This app is designed to feel smooth and responsive by making sure time-consuming tasks—especially network requests—don’t run on the main UI thread. Instead of “pausing” the interface while data loads, it uses asynchronous, non-blocking code so users can continue interacting with the app without lag.
+
+---
+
+## 1) Async/Await for Backend Requests
+
+All backend calls are handled with async/await in the repository layer, including:
+
+- PQR actions (`PqrRepository`)
+- Reviews (`ReviewRepository`)
+- User-related operations (`UserRepository`)
+
+Because these requests run asynchronously, the app can fetch or send data in the background without freezing the screen.
+
+---
+
+## 2) FutureBuilder for Rendering Async Data
+
+For UI that depends on data loading in the background, the app uses `FutureBuilder`. A good example is:
+
+- Loading and displaying the PQR list (`pqr_page.dart`)
+
+This makes it easy to show a loading indicator right away and then automatically update the UI as soon as the data is ready—no extra refresh handling needed.
 ### Mateo
 
 ## Multithreading Implementation Using Dart Isolates in `ConnectionService`
