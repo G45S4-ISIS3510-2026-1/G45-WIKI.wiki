@@ -279,6 +279,11 @@ Implementación de conectividad eventual para que la app funcione con y sin inte
 ---
 
 ## 3.2 Kotlin
+
+To manage the connectivity status of our application, we implemented a NetworkMonitor, a singleton the offers a stateflow with a boolean value that indicated whether the apps is connected to a network. Using a networkCallback already implemented within its own thread back in the Android OS, it checks only on disconnection and reconnection to determine what features to show, block, and/or limit.
+
+<img width="755" height="276" alt="image" src="https://github.com/user-attachments/assets/2d9fe9df-93f0-418a-bb8a-3a46879e1810" />
+
 ### Nicolas
 ### Juan Pablo
 #### 1. Online First, Falling Back to Cache
