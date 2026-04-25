@@ -277,6 +277,58 @@ Implementación de conectividad eventual para que la app funcione con y sin inte
 
 ## 3.2 Kotlin
 ### Nicolas
+
+To manage the connectivity status of our application, we implemented a NetworkMonitor, a singleton the offers a stateflow with a boolean value that indicated whether the apps is connected to a network. Using a networkCallback already implemented within its own thread back in the Android OS, it checks only on disconnection and reconnection to determine what features to show, block, and/or limit.
+
+<img width="755" height="276" alt="image" src="https://github.com/user-attachments/assets/2d9fe9df-93f0-418a-bb8a-3a46879e1810" />
+
+
+#### 1 Reservation Gateway-OnlineOnly:
+
+Given the major rounds of verification on availability and the conflict there could upon concurrent scheduling under the same time slot, we decided to make the ReservationGateway online-only. On one hand, if a user attempts to access the gateway from a tutor, the button will be directly disabled:
+
+<img width="359" height="591" alt="image" src="https://github.com/user-attachments/assets/06ae8ba4-8407-4bec-9f5f-8f17961bf729" />
+
+On the other hand, if the user had the opportunity to enter the gateway, but lost connection mid selection, the submit option would be disabled, returning the user to the tutor detail to avoid any attempt to scheduled. This because of how volatile the availability information of the tutor can be, being of no use to queue the scheduling just to inform the users said slot had been taking while waiting to regain internet access.
+
+<img width="367" height="778" alt="image" src="https://github.com/user-attachments/assets/cfc7d5cf-23e2-44b7-a04c-42e4dc9239b2" />
+<img width="375" height="763" alt="image" src="https://github.com/user-attachments/assets/48df07ad-ac8a-486f-90ab-85db521b2249" />
+
+* Reservation Summary/QR confirmation (cached):
+
+The summary suffers similarly but not as harshly. Through some caching, certain sessions/reservations that were retrieved while being online can still be access, but with the disadvantage that no modification can be made. That includes cancelling and confirming, reason why the QR scanner is disabled without connection. Furthermore, we always warn the user thatm due to lacking connection, the given information of the status could by stale, advising them to check later with better connection.
+
+<img width="377" height="698" alt="image" src="https://github.com/user-attachments/assets/5a9f1a1b-d794-48da-9a48-0c6177d5dbbb" />
+<img width="377" height="782" alt="image" src="https://github.com/user-attachments/assets/c0669a0d-a53d-46f3-8f04-01c5ae94ffb7" />
+<img width="366" height="728" alt="image" src="https://github.com/user-attachments/assets/3f4af9e5-7b21-44b6-8481-fb1b847197da" />
+
+Furthermore, in the case no session was saved (started without connection), we place an placeholder that indicated whether that missing data is due to not having connection or simply because back in the DB there is no record.
+
+<img width="371" height="568" alt="image" src="https://github.com/user-attachments/assets/ad0d2901-7f40-4984-83f3-29d2e4d72cca" />
+<img width="371" height="479" alt="image" src="https://github.com/user-attachments/assets/8a6bfe9e-a0fd-4252-940c-4f7e1d24143d" />
+
+(This widget or placeholder is shared in most listings around the app)
+
+* Smart feature/Tutor Recommendation:
+
+As done before, through caching we are able to save the last given recommendation. In this case, the smart feature is a Network falling back to cache feature, so if by any chance the connection is lost, it will retrived the last saved recommendation to maintain the appearance.
+
+<img width="371" height="715" alt="image" src="https://github.com/user-attachments/assets/068a6fe4-8fa6-4472-9aed-cde820dd5b92" />
+
+In the case no recommendation where to be saved (like having lost connection and never refreshing), it will show the same placeholder as with the listed reservations/sessions.
+
+* Novelties/Notifications:
+
+As with reservations, the is a managed cache that saves certain unread novelties within the flow. However, unlike the sessions, given that novelties are exclusive to one user, and the relevance of whether they are read (meaning marked as read in the DB) or not is questionable, we allowed it to be offline, queueing the marking in local storage, waiting for connectivity to send said marking to the db without having real effect on other data components due to their almost null cohesion. Ofcourse, so the user is aware it is offline, we warn him/she so it can be understood that novelties that have been sent may not be visible due to the flow being currently blocked.
+
+<img width="378" height="692" alt="image" src="https://github.com/user-attachments/assets/92cc77f2-f99a-4c8c-a253-5764c5360475" />
+<img width="359" height="672" alt="image" src="https://github.com/user-attachments/assets/c6ba4c34-f9c5-4240-a71c-bec298f8fbf1" />
+
+
+* CA Feature/ LiveTheme:
+
+This feature is purely device dependent, so there is no blocking or interferance due to connectivity issues.
+
 ### Juan Pablo
 #### 1. Online First, Falling Back to Cache
 
