@@ -246,6 +246,16 @@ Implementación de almacenamiento local usando `SharedPreferences`.
 # 5.2 Kotlin
 ### Nicolas
 ### Juan Pablo
+#### Persistent Drafts (SharedPreferences)
+
+The primary strategy for managing user progress in long forms is a persistent draft system, handled by the `BecomeTutorDraftManager`.
+
+- **Purpose:** It saves the state of the "Become a Tutor" flow, including selected skills, majors, session price, and availability.  
+
+- **Mechanism:** Every time the user interacts with the form (e.g., toggling a skill or updating a price), the `saveDraft()` function is triggered. This serializes the current UI state into JSON and writes it to disk.  
+
+- **Reliability:** Because this is stored on disk, the user can close the app or experience a crash and return later to find their progress exactly where they left it.
+
 ### Santiago
 * **Strategy:** **Local Storage with Room (SQLite) and JSON Serialization.**
 * **Description:** A structured local database (`AuthDatabase`) was implemented to serve as a persistence layer for the user profile and active session. This layer ensures that critical student information is immediately available, removing total dependency on network latency during each login.
@@ -271,6 +281,18 @@ Implementación de estrategia de cache en RAM y en disco.
 # 6.2 Kotlin
 ### Nicolas
 ### Juan Pablo
+#### In-Memory Caching (LruCache)
+
+Used primarily in the Catalog and Tutor Details (`TutorRepository.kt`), this strategy stores data in the device's RAM for instant access during a single app session.
+
+- **Strategy:** Cache-Aside / Lazy Loading.  
+
+- **How it works:** When you request a tutor's details or reviews, the app first checks the memory cache. If the data is there (a "hit"), it is served instantly. If not (a "miss"), it fetches it from the API and saves it in the cache for next time.  
+
+- **Capacity Management:** We use an `LruCache` (Least Recently Used), which automatically removes the oldest or least-viewed data when the memory limit is reached (e.g., keeping only the last 20 tutors viewed).  
+
+- **Benefit:** This makes navigating between the list and details feel instantaneous and saves data by not re-downloading the same profile multiple times.
+
 ### Santiago
 
 ### Santiago
