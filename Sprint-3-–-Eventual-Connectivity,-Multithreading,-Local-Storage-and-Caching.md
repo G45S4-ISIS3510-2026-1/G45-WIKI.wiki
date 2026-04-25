@@ -544,85 +544,59 @@ The primary strategy for managing user progress in long forms is a persistent dr
 # 6.1 Flutter
 ### Diego
 ### Carlos
-
-To keep things snappy (and not fall apart when the internet is slow or unavailable), the app uses a pretty straightforward caching setup. Anything that should survive app restarts goes into SharedPreferences, and anything that only needs to live while the app is open stays in memory.
-
-The idea wasn’t to build a fancy caching system — just something simple that performs well, is easy to reason about, and gives the app decent offline behavior without extra complexity.
+The app uses a simple caching approach to keep things fast and usable even with bad internet. Data that needs to persist is stored in **SharedPreferences**, and temporary data is kept in memory while the app is running.
 
 ---
 
-## 1) SharedPreferences (Persistent Cache)
+## 1) SharedPreferences
 
-The “main” cache is SharedPreferences, mainly because it’s perfect for small pieces of data that the app should still have after closing and reopening.
+Used to store:
 
-### What gets saved there
-
-- Session/login state (so the user stays signed in)  
-- PQR drafts (so work doesn’t get lost)  
-- Reviews and PQRs that were already fetched  
+- User session (keep user logged in)  
+- PQR drafts  
+- Cached reviews and PQRS  
 - Favorites  
 
-### Why it fits this app
-
-- Fast to implement and lightweight  
-- Storing JSON here works fine as long as the payloads aren’t huge  
-- No need to add a database or third-party caching tool just for this  
+It’s lightweight and enough for this app without needing a database.
 
 ---
 
 ## 2) Cache-Aside Strategy
 
-The app follows a cache-aside flow: it tries to load fresh data first, but if that doesn’t work, it falls back to whatever was saved earlier.
+The app tries the backend first. If it fails, it uses cached data.
 
-### What happens
+- Success → save locally  
+- Failure → load cache  
 
-- Backend call succeeds → save the response locally  
-- Backend call fails → load the cached version instead  
-
-So most of the time users see up-to-date data, but if the network drops, the app can still show something instead of just failing.
+This keeps data fresh but still works offline.
 
 ---
 
-## 3) In-Memory Caching
+## 3) In-Memory Data
 
-While the app is running, some data is kept in memory just to avoid doing the same work over and over.
+Some data is kept in memory:
 
-### Examples
+- User info (AuthViewModel)  
+- Tutor/review lists  
 
-- User/session details inside AuthViewModel  
-- Tutor and review lists stored in the ViewModels that manage those screens  
-
-### Why it matters
-
-- Fewer duplicate API calls  
-- Screens feel faster when you go back and forth  
-- Navigation doesn’t constantly trigger reloads  
+This avoids repeated API calls and makes navigation faster.
 
 ---
 
-## 4) Defensive JSON Handling
+## 4) Defensive Parsing
 
-The backend responses aren’t always guaranteed to come in one consistent format, so parsing is done defensively to avoid crashes.
-
-### What it accounts for
-
-- Responses that come back as a plain list  
-- Responses wrapped in something like `{ data: [...] }`  
-- Weird edge cases where the shape isn’t what the app expected  
-
-That way, if the API changes slightly or returns something unexpected, the app doesn’t just explode.
+The app handles different response formats (list or `{ data: [...] }`) to avoid crashes if the backend changes.
 
 ---
 
-## 5) Avoiding Heavy Caching Frameworks
+## Summary
 
-There’s no Room database, no cache managers, and no external caching libraries.
+Simple setup:
+- SharedPreferences for persistence  
+- Memory for speed  
+- Cache fallback for offline  
 
-### Why that was intentional
-
-- Less code to maintain and debug  
-- Full control over what’s stored and when it gets replaced  
-- For this app’s size and data needs, it’s simply enough  
+Enough for performance without extra complexity.
 ### Mateo
 
 ## Cache Strategy Implementation in RAM and Disk
