@@ -457,6 +457,41 @@ The primary strategy for managing user progress in long forms is a persistent dr
 # 6.1 Flutter
 ### Diego
 ### Carlos
+The app keeps a few things saved on the phone so it feels faster and doesn’t fall apart when the internet is weak or gone. It stores data using **SharedPreferences**, and sometimes holds small values in memory while the app is open.
+
+---
+
+## What gets saved
+
+Here’s what the app stores locally:
+
+* **User session:** so the user stays logged in after signing in  
+* **PQR draft:** so form progress isn’t lost if the app closes or the connection drops  
+* **Reviews:** saved after they load once, so they show up quicker next time  
+* **PQRS:** cached after a successful fetch for faster reloads  
+* **Favorites:** stored on the device so they’re available instantly  
+
+---
+
+## How it works
+
+The caching rules are simple:
+
+* **Save it:** after the backend responds successfully  
+* **Use it:** when the phone is offline or a request fails  
+
+That way, the app can still show useful content and stay usable even with bad connectivity.
+
+---
+
+## Why it helps
+
+This setup:
+
+* keeps users from losing what they typed  
+* makes screens load faster  
+* gives a backup when the backend can’t be reached  
+* avoids calling the network more than needed  
 ### Mateo
 
 ## Cache Strategy Implementation in RAM and Disk
