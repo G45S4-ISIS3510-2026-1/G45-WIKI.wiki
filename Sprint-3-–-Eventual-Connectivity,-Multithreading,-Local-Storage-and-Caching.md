@@ -1,4 +1,27 @@
-# 1. Bussiness Questions Implemented
+# 1. Bussiness Questions Implemented:
+- ## T2: Has an student scheduled a tutoring session with a tutor recently? In that case, we should notify the corresponding tutor as soon as possible, ensuring he/she is aware of the new assignment.
+
+Rationale: Through push notifications and novelties displayed within the app, we ensure better user experience by handing the tutors live updates on their upcoming sessions, allowing them to prepare in advance.
+
+- ## T2: Has one of the user's reservations been canceled or confirmed (changed status) by the other participant? In that case, we should notify about the cancellation/confirmation to either participant, ensuring clarity on the current status of the reservation.
+
+Rationale: Similar as before, we enhance user experience by keeping all participants updated on any novelty concerning their sessions, as it could be whether or not the session was confirmed or canceled. In either case, this allows the user the maked further decisions in advance.
+
+- ## T3: How many reviews have been submitted and how complex (long) have them been in the last month?
+
+Rationale: Focusing on the reviews functionality, the usage count can indicate how relevant, helping us as developers to decide whether to optimize them or not. Furthermore, the length of said reviews can work as insight on whether users tend to write long or short reviews, helping us decide on whether to optimize the app for longer reviews, or maybe even discard typed reviews to simple ratings if they are not as used.
+
+- ## T3: How many and how complex have been the PQRS filed in the last month.
+
+Rationale: Similar to the previous one, it served to determine if the PQRS functionality is relevant or not, therefore, worthy of more or less space within our application. Evaluating the length and types of requests that are mostly sent, we can determine whether to optimize it or simply discard it, considering it is not a fundamental component of our application.
+
+- ## T4: During which periods are tutoring sessions scheduled most frequently for each faculty, major, or skill?
+
+Rationale: Given the link between skills/majors to tutors and between said tutors and sessions, when can determine which characteristics demands the most sessions. Said information can be valueble to third-party education institution hoping to offer more products of said subjects within the corresponding periods or seasons arround the year.
+
+- ## T:* Which skill is the most sought-after during final exam periods?
+
+Rationale: Similar to the previous one, this is an advantage for companies hoping to increase the consumption of their products directing them to those demanding more during the final exam periods. Nonetheless, this info can also improve the user experience within the app, as modification within our smart feature (tutor recommendation) and catalog to promote said tutors would help meet that need for education about the given skill/subject.
 # 2. Features Implementes (SPRINT 2 + SPRINT 3)
 ## 2.1 Flutter
 
