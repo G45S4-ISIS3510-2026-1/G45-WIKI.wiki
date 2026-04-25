@@ -615,14 +615,6 @@ The app handles different response formats (list or `{ data: [...] }`) to avoid 
 
 ---
 
-## Summary
-
-Simple setup:
-- SharedPreferences for persistence  
-- Memory for speed  
-- Cache fallback for offline  
-
-Enough for performance without extra complexity.
 ### Mateo
 
 ## Cache Strategy Implementation in RAM and Disk
