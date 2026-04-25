@@ -657,6 +657,21 @@ The app handles different response formats (list or `{ data: [...] }`) to avoid 
 
 # 6.2 Kotlin
 ### Nicolas
+
+### Firestore internal caching:
+
+This is a caching strategy already implemented with the firestore SDK, which could also be mentioned for the local storage it handles. Basically, queries made directly through firestore's SDK save documents in a local storage cache with a Network falling to cache logic. If there is connection, we ask directly to the firestore db. If there is not, every query is left in queue (writes) while read can be done upong the saved documents, waiting for the information to by synced once connectivity is recovered.
+
+### LRU Cache for session details:
+As a more manual implementation in memory/RAM rather than in disk, I implemented a LRU cache for the details of the sessions. The cached information was limited to the same document in firestore (very reduced size), and a timestamp to check on the longevity of the cache. Applying a Cache then network strategy, the repository directly handles out the cached session if it has not been more than 2 minutes. If that is not the case, it falls back to network to check for a more updated instance. Furthermore, if the consult ot firestore fails or there is no connection, the cache is given out directly, alway warning the user that said data could be outdated due to the lack of connection.
+
+<img width="578" height="287" alt="image" src="https://github.com/user-attachments/assets/477f26de-8034-4e79-8a62-107f6c4752d4" />
+
+<img width="1105" height="517" alt="image" src="https://github.com/user-attachments/assets/416dd4b6-7e17-4624-ae06-86ac429d6643" />
+
+<img width="874" height="710" alt="image" src="https://github.com/user-attachments/assets/30ef6954-8316-4803-8337-746835410265" />
+
+
 ### Juan Pablo
 #### In-Memory Caching (LruCache)
 
