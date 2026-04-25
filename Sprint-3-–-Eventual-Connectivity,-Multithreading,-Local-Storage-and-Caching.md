@@ -185,3 +185,7 @@ Implementación de estrategia de cache en RAM y en disco.
 * **Estrategia:** **Disk & Memory Caching con Coil.**
 * **Descripción:** Para la gestión de imágenes (como las foto de los tutores obtenidas desde el back), se implementó la librería **Coil**.
 * **Funcionamiento:** Coil gestiona automáticamente un caché de memoria para acceso instantáneo y un caché de disco persistente. Si el usuario cierra la app y la abre sin internet, la foto de perfil sigue siendo visible porque se recupera directamente del almacenamiento interno, mejorando la percepción de calidad y robustez.
+
+
+# Ethics Video:
+https://www.youtube.com/watch?v=FChNZF0N7nE
