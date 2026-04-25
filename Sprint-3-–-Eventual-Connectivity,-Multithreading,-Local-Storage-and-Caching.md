@@ -110,6 +110,49 @@ Implementación de conectividad eventual para que la app funcione con y sin inte
 ## 3.2 Kotlin
 ### Nicolas
 ### Juan Pablo
+#### 1. Online First, Falling Back to Cache
+
+This is the primary strategy used in `loadMajors()` and `loadSkillsForMajor()`.
+
+- **The Intent:** The app always prefers fresh data from the API to ensure the user sees the most up-to-date academic information.  
+
+- **How it works:** When these functions are called, the code first checks `NetworkMonitor`. If online, it attempts a network request.  
+
+- **The Fallback:** If the network request fails (`onFailure`) or if the monitor detects the device is already offline, the code immediately switches to `draftManager.getMajors()`. This ensures the UI remains functional by populating the list with cached data instead of an empty state.
+
+---
+
+#### 2. Strictly Online (Synchronization Gate)
+
+For the `publishProfile()` function, the strategy shifts to **Strictly Online**.
+
+- **The Intent:** Unlike browsing data, sending data to change a user's status to a tutor cannot be done partially or offline without complex conflict resolution.  
+
+- **How it works:** The `NetworkMonitor` acts as a Gatekeeper. If `isOnline` is `false`, the process is aborted before any code is executed.  
+
+- **Why:** This prevents "out-of-sync" states where a user might think they've successfully registered when the server hasn't actually received the information.
+
+---
+
+#### 3. Automatic Recovery (Reactive Reconciliation)
+
+This is implemented in the `observeNetwork()` function.
+
+- **The Intent:** To minimize user frustration by automatically fixing "Error" states.  
+
+- **How it works:** The ViewModel subscribes to the `NetworkMonitor.isOnline` flow.  
+
+- **Concept:** When the monitor signals a transition from offline to online (`true`), and the app is currently in an error state (empty majors), it automatically triggers `loadMajors()`. This is an **Automatic Reconciliation** strategy—the app "heals" itself as soon as the environment allows, without the user having to press a refresh button.
+
+---
+
+#### 4. Reactive UI State
+
+- **The Intent:** To provide transparent feedback about the connectivity strategy being used.  
+
+- **How it works:** The `isOnline` status from the monitor is mapped directly into the `BecomeTutorUiState`.  
+
+- **Concept:** This allows the UI to show the "Offline Banner", telling the user: *"We are currently in Fallback Mode (using local drafts)"*. This manages user expectations by explaining why they can't publish yet, even if they can still fill out the form.
 ### Santiago
 * **Strategy:** **Online First (Network Falling back to Cache).**
 * **Description:** The application prioritizes fetching profile and session data from the Render backend. If the `NetworkMonitor` detects a lack of connectivity or if the backend request fails, the app performs an automatic "fallback" to the local database (**Room**). 
@@ -132,6 +175,50 @@ Implementación de multithreading usando Dart Isolates en el `ConnectionService`
 ## 4.2 Kotlin
 ### Nicolas
 ### Juan Pablo
+In the current implementation of the project, we follow a strict **Multithreading Strategy** using Kotlin Coroutines to ensure the application remains responsive and efficient.
+
+The strategy revolves around selecting the appropriate Coroutine Dispatcher based on the type of work being performed:
+
+#### 1. Dispatchers.IO (Network & Disk Operations)
+
+This is the primary dispatcher used in `BecomeTutorViewModel` and `TutorRepository`. It is designed to offload blocking tasks from the Main thread.
+
+- **API Calls:** All requests to the backend (fetching majors, skills, and updating profiles) are wrapped in `withContext(Dispatchers.IO)`. This prevents the UI from freezing while waiting for a server response.  
+
+- **Local Storage:** Operations involving the `BecomeTutorDraftManager` (saving/loading drafts and caching lists to disk) are executed on this dispatcher. Since reading from and writing to disk takes time, we ensure it doesn't block user interactions.
+
+---
+
+#### 2. Dispatchers.Default (CPU-Intensive Tasks)
+
+We use this dispatcher for tasks that require significant calculation or data processing.
+
+- **Filtering & Sorting:** In the Tutor Catalog, when a user types in the search bar or changes the sorting order (e.g., "Best Rating"), the logic to filter the list is executed on `Dispatchers.Default`.  
+
+- **Why:** Processing a large list of tutors is a CPU-bound task. By moving it to this dispatcher, we keep the Main thread free to handle animations and touch events, ensuring a smooth 60fps experience.
+
+---
+
+#### 3. Main Thread (UI Updates & State Management)
+
+The `viewModelScope.launch` by default starts coroutines on the Main thread.
+
+- **State Updates:** We use this thread to call `_uiState.update { ... }`. Since Jetpack Compose observes this state, updates must happen on the Main thread to trigger UI recomposition safely.  
+
+- **Network Monitoring:** Observing the `NetworkMonitor` flow happens on the Main thread so the UI can instantly react (showing/hiding banners) when the connection status changes.
+
+---
+
+#### 4. Structured Concurrency
+
+- **viewModelScope:** All background work is tied to the lifecycle of the ViewModel. If the user navigates away and the ViewModel is cleared, all pending network calls or background tasks are automatically cancelled, preventing memory leaks and unnecessary data usage.  
+
+- **withContext vs launch:** We use `launch(Dispatchers.IO)` for "fire-and-forget" tasks (like saving a draft) and `withContext(Dispatchers.IO)` when we need to wait for a result (like fetching a list) before continuing the logic on the Main thread.
+
+---
+
+This separation of concerns ensures that I/O bound work never blocks CPU bound work, and neither ever blocks the User Interface.
+
 ### Santiago
 
 ### Santiago
