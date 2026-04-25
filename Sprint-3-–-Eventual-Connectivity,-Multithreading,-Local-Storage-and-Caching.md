@@ -45,6 +45,9 @@ Implementación de conectividad eventual para que la app funcione con y sin inte
 ### Nicolas
 ### Juan Pablo
 ### Santiago
+* **Estrategia:** **Online First (Network Falling back to Cache).**
+* **Descripción:** La aplicación prioriza la obtención de datos del perfil y sesión desde el backend en Render. Si el `NetworkMonitor` detecta falta de conectividad o si la solicitud al backend falla, la app realiza un "fallback" automático hacia la base de datos local (**Room**). 
+* **Escenario gestionado:** Si un estudiante inicia sesión y luego pierde la conexión, puede seguir viendo su información de perfil y estado de cuenta gracias a que las credenciales y el DTO de usuario quedaron persistidos en el `AuthHolder` y la base de datos local.
 # 4. Multithreading
 ## 4.1 Flutter
 ### Diego
@@ -64,6 +67,10 @@ Implementación de multithreading usando Dart Isolates en el `ConnectionService`
 ### Nicolas
 ### Juan Pablo
 ### Santiago
+
+* **Estrategia:** **Coroutines con Dispatchers.IO.**
+* **Descripción:** Para evitar el bloqueo del hilo principal (Main Thread) y garantizar una UI fluida, todas las operaciones de lectura y escritura en la base de datos de Room y las llamadas a la API de Firebase/Render se ejecutan en hilos de fondo.
+* **Implementación:** Se utiliza `viewModelScope.launch(Dispatchers.IO)` en el flujo de autenticación y guardado de perfil, asegurando que el procesamiento de datos pesados no afecte la experiencia del usuario.
 # 5. Local Storage
 # 5.1 Flutter
 ### Diego
@@ -86,6 +93,10 @@ Implementación de almacenamiento local usando `SharedPreferences`.
 ### Nicolas
 ### Juan Pablo
 ### Santiago
+* **Estrategia:** **Local Storage con Room (SQLite) y Serialización JSON.**
+* **Descripción:** Se implementó una base de datos local estructurada (`AuthDatabase`) que funciona como soporte de persistencia para el perfil del usuario y la sesión activa. Esta capa garantiza que la información crítica del estudiante esté disponible de forma inmediata, eliminando la dependencia absoluta de latencia de red en cada inicio de sesión.
+* **Detalle Técnico:** Para superar las limitaciones de SQLite con tipos de datos no primitivos (como las habilidades del tutor o metadatos de Firebase), se desarrollaron **TypeConverters** personalizados utilizando la librería **Gson**. 
+* **Funcionamiento:** Este mecanismo permite la serialización de objetos complejos a cadenas de texto JSON para su almacenamiento físico y su posterior deserialización a objetos de Kotlin al ser consultados. La arquitectura asegura la integridad de los datos mediante el uso de **Data Transfer Objects (DTOs)**, permitiendo que la aplicación reconstruya el estado del usuario localmente con una precisión idéntica a la respuesta del servidor en Render.
 # 6. Caching Strategies/Structures
 # 6.1 Flutter
 ### Diego
@@ -107,3 +118,7 @@ Implementación de estrategia de cache en RAM y en disco.
 ### Nicolas
 ### Juan Pablo
 ### Santiago
+
+* **Estrategia:** **Disk & Memory Caching con Coil.**
+* **Descripción:** Para la gestión de imágenes (como las foto de los tutores obtenidas desde el back), se implementó la librería **Coil**.
+* **Funcionamiento:** Coil gestiona automáticamente un caché de memoria para acceso instantáneo y un caché de disco persistente. Si el usuario cierra la app y la abre sin internet, la foto de perfil sigue siendo visible porque se recupera directamente del almacenamiento interno, mejorando la percepción de calidad y robustez.
