@@ -6,6 +6,8 @@
 ### (Multi)Threading
 ## Flutter
 ### UI rendering
+This part of UI rendering, is the frame when we click on the catalog.
+![alt](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/Captura%20de%20pantalla%202026-05-23%20a%20la(s)%200.03.24.png)
 ### Memory Management
 ### Memory Management
 
