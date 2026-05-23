@@ -345,8 +345,20 @@ The code uses two isolates. `notification_service.dart` decodes the notification
 # New Implemented BQs for this Sprint
 # Implemented Features
 ## Sprint 2
-### Kotlin
-### Flutter
+### Bussines features
+
+- View details of tutoring sessions
+- List tutors based on certain criteria (skills)
+- Make reservation for a tutoring
+- View tutor profile
+
+### Requested features
+
+- Recomendations of tutor by recent searchs
+- Open the camera for the QR lecture (CAS feature)
+- Login with microsoft (Authentication)
+- Notification for upcoming session
+- Limitation by hour
 ## Sprint 3
 ### Kotlin
 ### Flutter
