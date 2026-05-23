@@ -137,11 +137,58 @@ Created files:
 #### Local Storage
 #### Multithreading
 #### Eventual Connectivity
-### Carlos
+
+
+## Carlos
 #### Caching (Memory)
-#### Local Storage
+In Sprint 4 we mainly worked on making the new history screens feel quick and not “reload” all the time. Instead of relying on backend GET endpoints for everything, we moved a lot of the flow to the Firestore SDK. That way we automatically get Firestore’s local cache and offline persistence, and the app can reuse data it already pulled before.
+
+The Reservation History, PQR History, and Review History screens now use Firestore snapshots, so the UI stays updated without constantly making new network calls. We also improved profile images by using cached image providers, so the same pictures don’t get downloaded over and over.
+
+On the UI side, we broke the history screens into smaller pieces (`Page`, `List`, `Card`) and tightened up performance with:
+- `ListView.builder`
+- `RepaintBoundary`
+- `ValueKey`
+- keeping streams out of `build()`
+
+This helped cut down rebuilds, made scrolling smoother, and reduced memory spikes when moving between pages.
+
+---
+
+### Local storage
+
+For local storage, we leaned on Firestore offline persistence plus SharedPreferences.
+
+Firestore keeps history data that’s already been loaded on the device, so users can still open Reservation, PQR, and Review history even if the connection drops for a bit.
+
+Then we used SharedPreferences for small, quick stuff like:
+- PQR drafts
+- recently viewed tutors
+- cached session info
+- local app preferences
+
+So when the app opens again, it can bring back what the user was doing without having to fetch everything again.
+
+---
+
 #### Multithreading
+
+Most of the Sprint 4 work is async so the UI stays responsive.
+
+History pages load through Firestore snapshots and async calls, so data comes in while the user can still scroll and tap around normally. We also used `async/await` and `Future`s for local storage, analytics events, and sync tasks.
+
+We also postponed a few startup tasks using `addPostFrameCallback` so the app can render the first screen faster and feel snappier right away.
+
+---
+
 #### Eventual Connectivity
+
+For eventual connectivity, the idea was basically:  
+> “show what we have first, sync when we can.”
+
+Since Firestore keeps a local copy of previously fetched documents, the history screens still work with weak or unstable internet. Users can browse Reservation History, PQR History, and Review History without needing an immediate connection.
+
+Once the device is online again, Firestore syncs automatically in the background. This worked especially well for history features since they’re mostly read-heavy and benefit a lot from caching and offline support.
 ### Mateo
 #### Caching (Memory)
 #### Local Storage
