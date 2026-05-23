@@ -50,6 +50,13 @@ This is because this composable paints its background by default, so we had to a
 
 Given that almost every view had a Scaffold, as well as the main screen view, this reduces several layers among multiple views:
 
+| View | Before | After |
+|---|---|---|
+| Home | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Home.png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Home.png" width="250"/> |
+| Novelties | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Novelties.png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Novelties.png" width="250"/> |
+| Profile | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Profile.png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Profile.png" width="250"/> |
+| Login | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Login.png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Login.png" width="250"/> |
+
 
 ### Memory Management
 ### (Multi)Threading
