@@ -93,7 +93,9 @@ The initial profiling showed:
 - Higher memory usage caused by duplicated async calls and widget rebuilds.
 
 ##### Before Optimization Screenshot
-<img width="1874" height="897" alt="image" src="https://github.com/user-attachments/assets/2de81ede-2e20-4f69-b135-adb4eb16d56c" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2de81ede-2e20-4f69-b135-adb4eb16d56c" width="700"/>
+</p>
 
 After analyzing the profiling results, the following optimizations were implemented:
 
@@ -149,8 +151,10 @@ After implementing the optimizations, profiling showed:
 - Reduced Firestore query recreation.
 
 ##### After Optimization Screenshot
-<img width="1874" height="888" alt="image" src="https://github.com/user-attachments/assets/b85f0e37-1498-4b7f-8033-1a01ad90c07d" />
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b85f0e37-1498-4b7f-8033-1a01ad90c07d" width="700"/>
+</p>
 
 The optimizations focused mainly on rendering stability, widget lifecycle management, Firestore cache handling, and reducing unnecessary rebuilds rather than aggressively minimizing memory usage. The final result produced a smoother and more stable experience during repeated navigation and scrolling scenarios.
 
