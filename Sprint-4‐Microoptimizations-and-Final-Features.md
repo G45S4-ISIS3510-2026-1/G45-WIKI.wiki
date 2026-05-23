@@ -429,17 +429,166 @@ Detail screens opened from the history lists. Each reads its record cache-first 
 #### Multithreading
 #### Eventual Connectivity
 ### Juan Pablo
-#### Caching (Memory)
-#### Local Storage
-#### Multithreading
+#### Local Storage — Draft Persistence
+
+The PQR creation form uses `PqrDraftManager`, a dedicated class backed by
+`SharedPreferences`, to persist the user's in-progress form state across
+navigation events and process death.
+
+**How it works:**
+
+- `PqrDraftManager` holds a single key (`pqr_draft_json`) in a private
+  `SharedPreferences` file (`pqr_draft_prefs`).
+- The draft is serialised to JSON with **Gson** on every user interaction
+  (`onTypeSelected`, `onReasonSelected`, `onDescriptionChanged`,
+  `onSessionSelected`) and written synchronously via `SharedPreferences.edit
+  { putString(...) }` using AndroidX's KTX extension.
+- On ViewModel initialisation (`init { loadDraft() }`) the saved JSON is
+  deserialised back into a `PqrDraft` object and restored to the UI state.
+- On successful submission `draftManager.clearDraft()` removes the key,
+  so a stale draft never pre-populates a fresh report.
+
+**Singleton safety:**
+
+`PqrDraftManager` is instantiated once per process through a thread-safe
+double-checked locking singleton (`@Volatile` + `synchronized`), provided
+to the ViewModel via `PqrViewModelFactory`. This prevents multiple
+instances from writing to the same `SharedPreferences` file concurrently.
+
+```
+User types → saveDraft() → SharedPreferences (JSON)
+                                    ↓
+App killed / navigates away → process restarts
+                                    ↓
+PqrViewModel.init → loadDraft() → form pre-populated
+```
+
+---
+
+#### Multithreading — Coroutines & Structured Concurrency
+
+All asynchronous work in `PqrViewModel` runs inside `viewModelScope`,
+which is bound to the ViewModel's lifecycle and cancelled automatically
+when the screen is destroyed.
+
+**Session loading (`fetchSessions`)**
+
+```kotlin
+viewModelScope.launch {
+    reservationRepository.getUserSessions(userId)
+        .collect { sessions ->
+            _uiState.update {
+                it.copy(sessions = sessions.filter { it.status != "Pendiente" })
+            }
+        }
+}
+```
+
+- `getUserSessions` returns a cold `Flow<List<SessionDto>>` backed by a
+  Firestore `callbackFlow` with `.conflate()`.
+- `.conflate()` ensures that if Firestore pushes a new snapshot while the
+  collector is still processing the previous one, only the latest snapshot
+  is delivered — intermediate states are dropped rather than queued.
+- The `filter { it.status != "Pendiente" }` runs on the collection thread
+  before touching the UI state, so the main thread only receives the
+  already-filtered list.
+
+**Report submission (`submitReport`)**
+
+```kotlin
+viewModelScope.launch {
+    _uiState.update { it.copy(isLoading = true, error = null) }
+    profileRepository.createPqr(request)
+        .onSuccess { ... }
+        .onFailure { ... }
+}
+```
+
+- The HTTP call (Retrofit suspend function) runs on Retrofit's internal
+  dispatcher (OkHttp thread pool), never blocking the main thread.
+- `_uiState` is a `MutableStateFlow` updated with `.update {}` — the
+  atomic lambda guarantees that concurrent updates do not produce a
+  lost-write race condition.
+- `isLoading = true` is set before the call and cleared in both the
+  success and failure paths, so the spinner is always consistent with the
+  actual network state.
+
+---
+
+#### Caching — Session List
+
+The PQR form needs the user's past sessions to populate the optional
+"link a tutoring session" picker. Rather than making a one-shot network
+request, it subscribes to a **live Firestore snapshot listener**:
+
+```
+Firestore (remote) ──snapshot──▶ callbackFlow ──conflate──▶ PqrViewModel
+                                                              ──filter──▶ UI
+```
+
+- The listener is registered when `fetchSessions()` is called in `init`
+  and automatically cancelled when `viewModelScope` is cancelled (i.e.
+  when the ViewModel is cleared).
+- **No additional in-memory cache is needed** for this list because
+  Firestore's SDK has its own on-device persistence layer: if the network
+  is unavailable, the SDK serves the last known snapshot from its local
+  cache and the Flow emits that data immediately, keeping the session
+  picker populated even offline.
+
+---
+
 #### Eventual Connectivity
+
+The form is fully aware of network state via `NetworkMonitor`, a
+process-level singleton that wraps `ConnectivityManager.NetworkCallback`
+and exposes a `StateFlow<Boolean>` (`isOnline`).
+
+**UI layer (`PqrScreen`)**
+
+```kotlin
+val isOnline by NetworkMonitor.isOnline.collectAsState()
+
+Button(
+    onClick = viewModel::submitReport,
+    enabled = !uiState.isLoading && isOnline   // disabled while offline
+) { ... }
+```
+
+- The submit button is **disabled** whenever `isOnline` is `false`.
+- The button label and icon switch from *"Send Report / send icon"* to
+  *"No Connection / cloud-off icon"* to make the reason for disablement
+  explicit.
+- An inline error row appears below the session list with a `CloudOff`
+  icon and the message *"Sin conexión. No es posible enviar el reporte."*
+
+**Reactive reconnection:**
+
+Because `isOnline` is a `StateFlow`, Compose recomposes automatically the
+moment connectivity is restored — no polling, no manual refresh. The
+button re-enables and the offline banner disappears as soon as
+`NetworkMonitor` fires `onAvailable`.
+
+**What works offline:**
+
+| Capability | Offline behaviour |
+|---|---|
+| View the form | ✅ Fully functional |
+| See session list | ✅ Served from Firestore local cache |
+| Load a saved draft | ✅ Read from SharedPreferences |
+| Save draft while typing | ✅ Written to SharedPreferences |
+| Submit the report | ❌ Blocked — button disabled |
+
+The draft persistence strategy complements eventual connectivity: if the
+user fills in the form, loses connectivity before submitting, and closes
+the app, the draft is preserved in `SharedPreferences` and automatically
+reloaded the next time they open the creation screen.
+
 ## Flutter:
 ### Diego
 #### Caching (Memory)
 #### Local Storage
 #### Multithreading
 #### Eventual Connectivity
-
 
 ## Carlos
 #### Caching (Memory)
