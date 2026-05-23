@@ -676,8 +676,16 @@ Furthermore, the FCM custom service works in a background thread upon new messag
 <img width="984" height="433" alt="image" src="https://github.com/user-attachments/assets/c1cc030f-ea8b-4c42-8eb3-91a6a15cae24" />
 
 
-
 #### Eventual Connectivity
+
+On one hand, the responsive notifications are a online only feature, as it is mandatory to have internet connection to even received metadata of the message. Even if the image could not be fetched, an stablished general placeholder for it would cover just fine. Nonetheless, getting the notification and accessing the content related to it assumed we have connection, with the previous EC implemented in the views of the related entity (tutor profile or session detail) handling over.
+
+As for the agenda, we worked upon the cached sessions and locally saved data to show both the most recently fetched sessions and the availability in the case of tutors. Nonetheless, if there were to be an error, the list of slots and session would be replaced by an error placeholder inviting the user to check on its connection, while also an error message indicating that any visible data could be outdated given it comes from cache, inviting the user to regain connectivity to ensure the data is up to date.
+
+<img width="356" height="630" alt="image" src="https://github.com/user-attachments/assets/fcc10884-eae6-459b-8e56-c41600f98db6" />
+<img width="359" height="623" alt="image" src="https://github.com/user-attachments/assets/bb40fc1d-9fe9-48de-8cfb-439b26da015c" />
+
+
 ### Santiago
 #### Caching (Memory)
 #### Local Storage
