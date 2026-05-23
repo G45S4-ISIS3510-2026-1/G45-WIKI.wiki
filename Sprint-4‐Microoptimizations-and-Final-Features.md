@@ -2,6 +2,21 @@
 # Micro-optimizations
 ## Kotlin
 ### UI rendering
+| View | Image | Key Overdraw Findings |
+|---|---|---|
+| Reservation Gateway | ![](assets/overdraws/before/ReservationGateway.png) | Heavy **pink/red areas** around cards, buttons, and schedule sections indicate **3x–4x overdraw** caused by multiple layered backgrounds and nested containers. Large cyan areas suggest reusable surface backgrounds could be simplified. |
+| Session Details | ![](assets/overdraws/before/Session%20Details.png) | Significant **red overlay** in the confirmation section and action button indicates excessive stacked UI layers. Multiple rounded cards appear to redraw the same background surfaces repeatedly. |
+| Tutor Detail | ![](assets/overdraws/before/TutorDetail.png) | The profile header and tutor card show strong **red/pink overdraw**, likely from image overlays, gradients, and nested cards. Decorative containers contribute unnecessary redraw passes. |
+| Agenda Availability | ![](assets/overdraws/before/Agenda%20Availability.png) | Calendar cells and availability cards contain large **pink regions**, showing repeated background rendering. The stacked availability sections create avoidable layered drawing. |
+| Agenda Schedule | ![](assets/overdraws/before/Agenda%20Schedule.png) | The schedule list produces **3x overdraw** in repeated card components. Action buttons and highlighted schedule entries generate concentrated red hotspots. |
+| Catalog | ![](assets/overdraws/before/Catalog.png) | Repeated course cards and filter chips create moderate-to-heavy **pink overdraw**. Nested containers and repeated rounded backgrounds increase rendering cost across the scrollable list. |
+| Edit General | ![](assets/overdraws/before/Edit%20General.png) | Mostly moderate overdraw, but the CTA button and form containers still show **stacked background rendering**. Large empty surfaces could be flattened to reduce unnecessary layers. |
+| Home | ![](assets/overdraws/before/Home.png) | The dashboard cards and quick actions contain widespread **pink/red overdraw**. Multiple surface backgrounds and shadows are likely being drawn on top of each other. |
+| Listings (General) | ![](assets/overdraws/before/Listings%20(General).png) | Repeated reservation cards generate persistent **3x overdraw** throughout the screen. Layered badges, containers, and list items increase GPU workload during scrolling. |
+| Login | ![](assets/overdraws/before/Login.png) | The login screen is relatively simple, but the centered card and full-screen background still create noticeable **2x–3x overdraw** due to stacked surfaces. |
+| Novelties | ![](assets/overdraws/before/Novelties.png) | This screen has lower overall complexity, though the main content card and navigation bar still show moderate **blue/pink overdraw** from repeated background painting. |
+| Profile | ![](assets/overdraws/before/Profile.png) | Profile sections and settings cards create concentrated **pink/red regions**, especially in grouped list items. Repeated rounded containers and separators increase redraw depth. |
+
 ### Memory Management
 ### (Multi)Threading
 ## Flutter
