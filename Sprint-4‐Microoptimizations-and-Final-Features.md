@@ -352,6 +352,13 @@ The code uses two isolates. `notification_service.dart` decodes the notification
 ### Flutter
 ## Sprint 4
 ### Kotlin
+  #### PQR Creation Form                                                                                                                                                                                                       
+  - New screen (`PqrScreen`) that lets users submit a Petición, Queja, or Reclamo.                                                                                                                                             
+  - Dropdown selectors for report type and reason/topic; free-text description field.                                                                                                                                          
+  - Optional session linking: users can attach a past tutoring session to the report. Each session item shows the tutor's profile photo.                                                                                       
+  - Only concluded or cancelled sessions are shown in the picker — pending sessions are excluded because the backend rejects PQRs filed against sessions that have not yet taken place.                                        
+  - Submit button is automatically disabled when the device is offline, with a contextual error message.                                                                                                                       
+  - Draft persistence via `PqrDraftManager`: the form state survives navigation and process death, and is cleared on successful submission.
 ### Flutter
 ## Carlos
 ## Flutter
