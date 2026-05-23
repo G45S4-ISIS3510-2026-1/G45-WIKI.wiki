@@ -342,7 +342,18 @@ Favorites fetches all favorited tutors at once. `favorites_page.dart` maps the s
 #### Mateo
 The code uses two isolates. `notification_service.dart` decodes the notification image via`compute(downloadImage, ...)`, off the UI isolate. `conection_service.dart` uses `Isolate.spawn` for a connectivity poller that reports over a `SendPort`/`ReceivePort`.
 
-# New Implemented BQs for this Sprint
+# New Implemented BQs for this Sprint:
+- **T3:** How frequently do users review reservation history compared to agenda views, and are there opportunities to reduce redundancy or prioritize one interface over the other?
+
+- **T3/T4:** Which skills have been the least requested over the past year, and should efforts in those areas be reduced or removed from the platform’s skill catalog?
+
+- **T3:** How much time does a user spend on average submitting a PQR (Petitions, Complaints, and Claims) request, and does its usage justify further optimization efforts?
+
+- **T2:** How can users be notified when tutors marked as favorites modify their availability schedules?
+
+- **T2:** How can users be notified when they receive a new review, including information about when their last tutoring session with that reviewer took place?
+
+- **T1:** What is the average application startup latency during examination periods, and how does platform performance behave under peak demand conditions?
 # Implemented Features
 ## Sprint 2
 ### Bussines features
