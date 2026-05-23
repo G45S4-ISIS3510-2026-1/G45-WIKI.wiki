@@ -40,6 +40,13 @@ We can easily fix that by removing the extra container, while enforcing the orig
 | Session Details | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Session%20Details.png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Session%20Details.png" width="250"/> |
 | Listings (General) | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Listings%20(General).png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Listings%20(General).png" width="250"/> |
 
+Furthermore, the use of Scaffold for an easier layout also imposed an extra layer, specially on the edit views or become tutor views, which all tended to use Scaffold (that without mentioning the main Screen is mainly a Scaffold. 
+<img width="351" height="199" alt="image" src="https://github.com/user-attachments/assets/9dcf8398-d9ca-4791-9148-dc4ee1c7e68b" />
+
+
+This is because this composable paints its background by default, so we had to avoid this by ensuring they were transparent though its container color:
+
+<img width="663" height="57" alt="image" src="https://github.com/user-attachments/assets/975368b7-2511-442c-9823-ccd1c1b3edbe" />
 
 ### Memory Management
 ### (Multi)Threading
