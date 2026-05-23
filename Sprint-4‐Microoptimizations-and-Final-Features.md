@@ -20,6 +20,8 @@ We decided to tackle the UI rendering profile under the on device Debug Overdraw
 | Novelties | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Novelties.png" width="250"/> | This screen has lower overall complexity, though the main content card and navigation bar still show moderate **blue/pink overdraw** from repeated background painting. |
 | Profile | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Profile.png" width="250"/> | Profile sections and settings cards create concentrated **pink/red regions**, especially in grouped list items. Repeated rounded containers and separators increase redraw depth. |
 
+Overall, there seems to be a relatively acceptable level of overdraw. Nonetheless, there are certain views that seem to have clear unnecesary layers, such as the reservations listings/gateway, catalog with green overlays (2 overdraw layers) at the background level, being that similar views like the Novelties lists only have blue overlays (1 overdraw layer), showing up the redundance.
+
 ### Memory Management
 ### (Multi)Threading
 ## Flutter
