@@ -579,6 +579,10 @@ Using another kotlin flow and listener tied to a handlerthread, the app is const
   #### Agenda Section-Nicolas
   -User can now scatter around dates for previous precise sessions, either through a week banner or choosing an specifc date through the calendar option.
  - Furthermore, tutors can also check the availability currently used, displaying slots from 7 to 20.
+ #### Price and Availability Update:
+- Recycling the become tutor flow, this sections allow an already stablished tutor to update either the price per session/hour or the time slots to offer tutoring sessions monday through saturday.
+
+
 
 <img width="345" height="652" alt="image" src="https://github.com/user-attachments/assets/49a593f0-cee8-4ac2-bd9f-337199ce5288" />
 
