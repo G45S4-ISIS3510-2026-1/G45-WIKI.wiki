@@ -688,9 +688,73 @@ As for the agenda, we worked upon the cached sessions and locally saved data to 
 
 ### Santiago
 #### Caching (Memory)
+For the review detail flow, I implemented an in-memory cache using Android’s native LruCache.
+
+Instead of serializing entire review DTOs through navigation or re-fetching the same review from Firestore, the app now stores recently opened reviews directly in RAM through ReviewLruCache.
+
+The flow works like this:
+
+When the user taps a review card, the review object is stored in cache using its Firestore document ID.
+Navigation only passes reviewId.
+ReviewDetailScreen retrieves the review instantly from RAM.
+
+This reduced unnecessary Firestore reads, avoided large navigation bundles, and made the detail screen render immediately without waiting for network/database operations.
+
+Additionally, cache hit/miss logs were added for debugging and profiling purposes.
+
+
 #### Local Storage
+
+The review history and PQR history screens rely on Firestore Offline Persistence as their main local storage strategy.
+
+Instead of creating a separate Room database for these lists, the app reuses Firestore’s built-in local SQLite cache. This allows previously loaded reviews and PQRs to remain accessible even when the device temporarily loses connectivity.
+
+The UI also reacts to connectivity changes through NetworkMonitor, showing offline banners while still rendering cached content already stored on-device.
+
+This approach reduced architectural complexity while still satisfying the local storage and eventual connectivity requirements for Sprint 4.
+
+
 #### Multithreading
+
+All Firestore operations for review and PQR histories were implemented using coroutines and background dispatchers.
+
+ReviewListViewModel and PqrListViewModel perform data loading inside:
+
+viewModelScope.launch(Dispatchers.IO)
+
+This prevents Firestore operations from blocking the UI thread.
+
+The reviews history uses a reactive Flow backed by Firestore snapshot listeners, while PQR history uses suspend-based fetching depending on the screen requirements.
+
+Additionally:
+
+review filtering,
+Firestore snapshot collection,
+and state updates
+
+were structured to avoid unnecessary recompositions and duplicated async work.
+
+
 #### Eventual Connectivity
+
+Eventual Connectivity
+
+The review and PQR history screens were designed to continue functioning under unstable or missing connectivity.
+
+Using NetworkMonitor, the UI reacts immediately when the device goes offline:
+
+showing contextual offline banners,
+disabling operations that require active synchronization,
+while still rendering cached Firestore data already available locally.
+
+Because Firestore automatically synchronizes pending updates once connectivity returns, the history views follow an eventual consistency model where:
+
+“the latest known state is shown immediately, and synchronization happens transparently in the background.”
+
+This was especially useful for read-heavy screens like histories, where responsiveness and continuity are more important than forcing constant live network access.
+
+
+
 ### Juan Pablo
 #### Local Storage — Draft Persistence
 
