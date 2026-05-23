@@ -645,8 +645,22 @@ Detail screens opened from the history lists. Each reads its record cache-first 
 # Strategies for Sprint 4 Features:
 ## Kotlin:
 ### Nicolas
-#### Caching (Memory)
+#### Caching (Memory):
+
+The strategies for this sprint were limited to image bitmaps through the specialized library Coil. Specifically, to render images of the corresponding peer (tutor or student) the notification came from.
+
+<img width="691" height="236" alt="image" src="https://github.com/user-attachments/assets/23bdb84a-dd81-4ffa-a4d3-9fe727efbc69" />
+<img width="734" height="236" alt="image" src="https://github.com/user-attachments/assets/6d0de616-106d-4f58-a437-96f06649f391" />
+
 #### Local Storage
+
+The Agenda View defines new methods onto the firestore manager for reservations, which already implements local storage along with caching strategies of network falling down to cache. Additionally, availability is stored previously for tutor users upon login in in a Room serialized database, allowing the saving of document-like objects like the user document back in firestore.
+
+<img width="776" height="507" alt="image" src="https://github.com/user-attachments/assets/ec836bc1-70e4-4a36-b83e-aa8ddf5d8241" />
+<img width="612" height="793" alt="image" src="https://github.com/user-attachments/assets/f56f4d14-a1b7-4421-a775-1280a54930b1" />
+
+This database also persist changes like updated prices or availability.
+
 #### Multithreading
 #### Eventual Connectivity
 ### Santiago
