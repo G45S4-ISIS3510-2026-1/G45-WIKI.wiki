@@ -320,9 +320,25 @@ Detail screens opened from the history lists. Each reads its record cache-first 
 ## Flutter:
 ### Diego
 #### Caching (Memory)
-#### Local Storage
-#### Multithreading
-#### Eventual Connectivity
+  `DetailCacheService` keeps the last 20 reservation/PQR details in an in-memory
+  LRU map (remove, insert at front, trim on overflow). Reopening a detail reads
+  from RAM, with no extra Firestore call.
+
+  #### Local Storage
+  Firestore offline persistence is the on-disk store. `main.dart` sets
+  `persistenceEnabled: true` and caps `cacheSizeBytes` at 100 MB. The detail pages
+  read this disk cache when the device is offline.
+
+  #### Multithreading
+  `reservation_detail_viewmodel.dart` and `agenda_viewmodel.dart` load their
+  records with `Future.wait` instead of one await after another. Non-critical
+  startup work runs from `addPostFrameCallback` in `main.dart`, after the first
+  frame.
+
+  #### Eventual Connectivity
+  The detail pages subscribe to `ConnectionService.connectionStream` and show an
+  offline banner. Reads fall back to the Firestore disk cache, so a detail opened
+  earlier still loads without a connection.
 
 
 ## Carlos
