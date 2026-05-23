@@ -5,9 +5,70 @@
 ### Memory Management
 ### (Multi)Threading
 ## Flutter
-### UI rendering
-This part of UI rendering, is the frame when we click on the catalog.
-![alt](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/blob/main/Captura%20de%20pantalla%202026-05-23%20a%20la(s)%200.03.24.png)
+# UI Rendering Micro-Optimization – Tutor Catalog
+ 
+## Context
+ 
+The tutor catalog screen (`CatalogPage`) renders a dynamic list of tutor cards (`TutorCard`), each displaying a profile image loaded from a remote URL, skill chips, rating, and price. During profiling, this screen showed consistent rendering issues under normal usage.
+ 
+## Profiling – Before Optimization
+ 
+The Flutter DevTools Performance tab was used to profile the catalog screen while scrolling through the tutor list.
+ 
+**Results:**
+- Average FPS: **25 FPS**
+- Raster phase: **25.1 ms** (target is under 16 ms for 60 FPS)
+- **Raster Jank Detected** on multiple frames
+- Slow frames visible as red bars in the frame chart
+**Root causes identified:**
+ 
+1. **`NetworkImage` without caching** – every time a `TutorCard` was rebuilt, Flutter re-decoded the profile image from the network, causing heavy raster work on each frame.
+2. **`print()` inside `build()`** – each card called `print()` on every render cycle, blocking the UI thread unnecessarily and adding overhead to every rebuild.
+## Optimization Applied
+ 
+### 1. Replaced `NetworkImage` with `CachedNetworkImageProvider`
+ 
+```dart
+// Before
+backgroundImage: NetworkImage(tutor.profileImageUrl!)
+ 
+// After
+backgroundImage: CachedNetworkImageProvider(tutor.profileImageUrl!)
+```
+ 
+`cached_network_image` stores decoded images in memory and disk, so subsequent renders skip the network and decoding steps entirely. This directly reduced the raster phase time.
+ 
+### 2. Removed `print()` from `build()`
+ 
+```dart
+// Removed from TutorCard.build()
+print("""
+------ TUTOR DEBUG ------
+ID: ${tutor.id}
+...
+""");
+```
+ 
+Calling `print()` on every frame for every card in the list added unnecessary CPU work on the UI thread. Removing it eliminated this overhead.
+ 
+## Profiling – After Optimization
+ 
+The same actions were performed on the catalog screen after applying the changes.
+ 
+**Results:**
+- Average FPS: **24–45 FPS**
+- Raster phase: **1.5 ms**
+- No Raster Jank Detected on normal frames
+- Red jank frames significantly reduced
+## Summary
+ 
+| Metric | Before | After |
+|---|---|---|
+| Raster phase | 25.1 ms | 1.5 ms |
+| Raster Jank | Detected | Not detected |
+| Average FPS | 25 FPS | 24–45 FPS |
+ 
+The raster phase dropped by **~94%**, from 25.1 ms to 1.5 ms. The main gain came from eliminating redundant image decoding through caching, which is especially impactful in list-heavy screens where the same images are rendered repeatedly during scroll.
 ### Memory Management
 ### Memory Management
 
