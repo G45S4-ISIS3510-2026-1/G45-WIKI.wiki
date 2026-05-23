@@ -64,48 +64,48 @@ Expected profiling improvements:
 ## Carlos
 ## Flutter
 
-### Historial de Reservas
-Se implementó una nueva pantalla de historial de reservas conectada a Firestore utilizando carga asíncrona y persistencia offline automática.
+### Reservation History
+A new reservation history screen was implemented using Firestore with asynchronous loading and automatic offline persistence.
 
-La funcionalidad fue modularizada en:
+The feature was modularized into:
 - `ReservationHistoryPage`
 - `ReservationHistoryList`
 - `ReservationHistoryCard`
 
-Además:
-- Navegación desde Profile.
-- Soporte offline gracias al cache automático de Firestore.
-- Separación visual entre historial de estudiante y tutor.
+Additionally:
+- Navigation from the Profile page was integrated.
+- Offline support was enabled through Firestore automatic caching.
+- Visual separation between student and tutor histories was implemented.
 
 ---
 
-### Historial de PQRs
-Se implementó una nueva pantalla de historial de PQRs utilizando streams/snapshots de Firestore.
+### PQR History
+A new PQR history screen was implemented using Firestore streams/snapshots.
 
-Características:
-- Actualización en tiempo real.
-- Soporte offline automático.
-- Cards modulares reutilizables.
-- Navegación desde el menú Profile.
-- Diseño visual consistente con la aplicación.
+Features:
+- Real-time updates.
+- Automatic offline support.
+- Reusable modular cards.
+- Navigation from the Profile menu.
+- Consistent visual design with the rest of the application.
 
-Archivos creados:
+Created files:
 - `pqr_history_page.dart`
 - `pqr_history_list.dart`
 - `pqr_history_card.dart`
 
 ---
 
-### Historial de Reviews
-Se implementó una nueva pantalla de historial de reviews conectada directamente a Firestore.
+### Review History
+A new review history screen was implemented directly connected to Firestore.
 
-Características:
-- Streams en tiempo real.
-- Cache automático.
-- Cards modulares.
-- Actualización parcial de UI.
+Features:
+- Real-time streams.
+- Automatic caching.
+- Modular cards.
+- Partial UI updates.
 
-Archivos creados:
+Created files:
 - `review_history_page.dart`
 - `review_history_list.dart`
 - `review_history_card.dart`
