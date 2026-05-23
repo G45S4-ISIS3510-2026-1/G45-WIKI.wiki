@@ -34,6 +34,12 @@ We can easily fix that by removing the extra container, while enforcing the orig
 
 <img width="771" height="162" alt="image" src="https://github.com/user-attachments/assets/2acc6321-daf1-4e4d-99c2-11abdbc38d96" />
 
+| View | Before | After |
+|---|---|---|
+| Reservation Gateway | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/ReservationGateway.png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/ReservationGateway.png" width="250"/> |
+| Session Details | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Session%20Details.png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Session%20Details.png" width="250"/> |
+| Listings (General) | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Listings%20(General).png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Listings%20(General).png" width="250"/> |
+
 
 ### Memory Management
 ### (Multi)Threading
