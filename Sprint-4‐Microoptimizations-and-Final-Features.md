@@ -22,6 +22,19 @@ We decided to tackle the UI rendering profile under the on device Debug Overdraw
 
 Overall, there seems to be a relatively acceptable level of overdraw. Nonetheless, there are certain views that seem to have clear unnecesary layers, such as the reservations listings/gateway, catalog with green overlays (2 overdraw layers) at the background level, being that similar views like the Novelties lists only have blue overlays (1 overdraw layer), showing up the redundance.
 
+Thanks to JetPack Compose NavHost, he can have a clear glance upong the composables that conform each section of the app rather than directly on the views. We attempted this to be so each View composable is directly called within the composable region withot further composable wrappers like Surfaces or Boxes around, for example:
+
+<img width="747" height="639" alt="image" src="https://github.com/user-attachments/assets/a908bf7c-6ec6-4423-9c04-7dc649dec1a0" />
+
+However, we found some initial views ommited this and added redundant surfaces, for example, with the reservation listing:
+
+<img width="712" height="171" alt="image" src="https://github.com/user-attachments/assets/e41038b3-dc8f-4194-bab1-838964e6b448" />
+
+We can easily fix that by removing the extra container, while enforcing the original view to be the one filling the whole screen:
+
+<img width="771" height="162" alt="image" src="https://github.com/user-attachments/assets/2acc6321-daf1-4e4d-99c2-11abdbc38d96" />
+
+
 ### Memory Management
 ### (Multi)Threading
 ## Flutter
