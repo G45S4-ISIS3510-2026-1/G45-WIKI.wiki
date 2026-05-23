@@ -69,10 +69,33 @@ The same actions were performed on the catalog screen after applying the changes
 | Average FPS | 25 FPS | 24–45 FPS |
  
 The raster phase dropped by **~94%**, from 25.1 ms to 1.5 ms. The main gain came from eliminating redundant image decoding through caching, which is especially impactful in list-heavy screens where the same images are rendered repeatedly during scroll.
-### Memory Management
+
 ### Memory Management
 
 For Sprint 4, several memory management and micro-optimization strategies were implemented in Flutter in order to reduce memory pressure, avoid duplicated listeners, improve Firestore resource handling, and optimize rendering performance.
+
+Before implementing the optimizations, the application was profiled using Flutter DevTools Memory Profiler while executing repeated navigation and scrolling scenarios across the new history screens.
+
+The profiling scenario included:
+- Opening Profile multiple times.
+- Navigating between Reservation History, Review History, and PQR History.
+- Repeated scrolling through large lists.
+- Switching repeatedly between student/tutor reservation history.
+- Opening and closing tutor profiles repeatedly.
+
+#### Before Optimization
+
+The initial profiling showed:
+- Higher memory allocation activity during repeated navigation.
+- More frequent garbage collection events.
+- Increased rebuild activity during scrolling.
+- Repeated Firestore query recreation.
+- Higher memory usage caused by duplicated async calls and widget rebuilds.
+
+##### Before Optimization Screenshot
+<img width="1874" height="897" alt="image" src="https://github.com/user-attachments/assets/2de81ede-2e20-4f69-b135-adb4eb16d56c" />
+
+After analyzing the profiling results, the following optimizations were implemented:
 
 Implemented optimizations:
 - Added proper subscription lifecycle management and cleanup using `dispose`.
@@ -112,6 +135,25 @@ Expected profiling improvements:
 - Smoother scrolling in history pages.
 - Lower repaint activity in lists.
 - Reduced Firestore query recreation.
+
+#### After Optimization
+
+After implementing the optimizations, profiling showed:
+- Lower memory allocation spikes.
+- Reduced garbage collection frequency.
+- Fewer duplicated listeners and subscriptions.
+- Reduced rebuild allocations.
+- More stable memory usage during navigation.
+- Smoother scrolling in history pages.
+- Lower repaint activity in lists.
+- Reduced Firestore query recreation.
+
+##### After Optimization Screenshot
+<img width="1874" height="888" alt="image" src="https://github.com/user-attachments/assets/b85f0e37-1498-4b7f-8033-1a01ad90c07d" />
+
+
+The optimizations focused mainly on rendering stability, widget lifecycle management, Firestore cache handling, and reducing unnecessary rebuilds rather than aggressively minimizing memory usage. The final result produced a smoother and more stable experience during repeated navigation and scrolling scenarios.
+
 ### (Multi)Threading
 # New Implemented BQs for this Sprint
 # Implemented Features
