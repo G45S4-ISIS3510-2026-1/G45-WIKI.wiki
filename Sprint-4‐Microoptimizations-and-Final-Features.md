@@ -9,7 +9,7 @@
 ### Memory Management
 ### Memory Management
 
-For Sprint 4, several memory management and micro-optimization strategies were implemented in Flutter in order to reduce memory pressure, avoid duplicated listeners, improve Firestore resource handling, and optimize rendering performance. :contentReference[oaicite:0]{index=0}
+For Sprint 4, several memory management and micro-optimization strategies were implemented in Flutter in order to reduce memory pressure, avoid duplicated listeners, improve Firestore resource handling, and optimize rendering performance.
 
 Implemented optimizations:
 - Added proper subscription lifecycle management and cleanup using `dispose`.
