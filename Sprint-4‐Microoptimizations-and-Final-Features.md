@@ -52,3 +52,5 @@
 #### Local Storage
 #### Multithreading
 #### Eventual Connectivity
+# Ethic reflection:
+[Video](https://www.youtube.com/watch?v=wCp_3Wb8NZc)
