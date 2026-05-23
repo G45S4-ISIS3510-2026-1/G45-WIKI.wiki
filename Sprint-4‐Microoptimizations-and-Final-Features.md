@@ -360,8 +360,209 @@ The code uses two isolates. `notification_service.dart` decodes the notification
 - Notification for upcoming session
 - Limitation by hour
 ## Sprint 3
-### Kotlin
-### Flutter
+
+# 2. Features Implementes (SPRINT 2 + SPRINT 3)
+## 2.1 Flutter
+---
+
+### Carlos (c.vargas)
+
+### 1. PQR Flow
+
+Users can submit **PQRS** (Petitions, Complaints, Claims, Suggestions) straight from the app.
+
+* **Dynamic Form:** A dropdown sets the request type. The user writes a short description and, if it applies, links it to a tutoring session.
+* **Validation:** The submit button won’t go through with empty fields or invalid input. The UI shows the issue right away.
+* **Async Submission:** Requests are sent with `async/await` through `PqrRepository`, so the screen stays responsive.
+* **Connectivity Handling:** `ConnectionService` blocks submission when there’s no connection. This avoids sending half-baked requests or ending up with mismatched states.
+
+---
+
+### 2. PQR List (User History)
+
+Shows the user what they’ve already submitted, without making the screen feel “stuck” while loading.
+
+* **Async Data Loading:** Uses `FutureBuilder` so the UI reacts cleanly to loading / success / error states.
+* **Backend Integration:** Pulls the list from `GET /pqrs/by-author`.
+* **Cache Fallback:** If the request fails, the app loads whatever is available in local storage instead of showing an empty screen.
+* **User Experience:** Includes a loader, handles errors gracefully, and still lets the user continue using the app.
+
+---
+
+### 3. Tutor Reviews System
+
+Students can leave feedback on tutors and see what others have said.
+
+* **Reviews Display:** Reviews render inside the tutor profile via `TutorReviewsSection`.
+* **Review Creation:** A modal collects:
+
+  * Rating (numeric)
+  * Text description
+* **Backend Validation:** The backend prevents multiple reviews from the same user for the same tutor (keeps ratings from being spammed).
+* **Connectivity Control:** When offline, submission is blocked to prevent “ghost reviews” that never reach the server.
+
+---
+
+### 4. Favorites System
+
+Lets users mark tutors they like and find them again quickly.
+
+* **Persistent Storage:** Stored locally with `SharedPreferences`.
+* **Sync Strategy:** Favorites are associated with the current user so they can be restored reliably across sessions.
+* **UI Integration:** The favorite toggle is available directly on tutor views (no extra screen needed).
+
+---
+
+### 5. Reviews & PQR Integration with Backend
+
+Wires the features into backend endpoints using a repository pattern to keep networking code in one place.
+
+* **Repositories Pattern:**
+
+  * `PqrRepository` for PQRS requests
+  * `ReviewRepository` for reviews
+  * `UserRepository` for user-related reads/writes
+* **Error Handling:** Validates status codes and uses defensive parsing to avoid crashes on unexpected responses.
+* **Resilience:** When the backend fails, the UI falls back where possible instead of hard-stopping the user.
+
+---
+
+### 6. UI Interaction & UX Improvements
+
+Small changes that make the flows feel faster and less frustrating.
+
+* **Snackbars:** Quick success/error feedback (no guessing if something worked).
+* **Loading Indicators:** Shown during async calls so users know the app didn’t freeze.
+* **Form Persistence:** PQRS drafts aren’t lost during rebuilds/navigation.
+* **Navigation Integration:** Moving between tutor profile and reviews is smooth and predictable.
+
+---
+
+
+
+### Mateo (a.jurado) - Flujo para volverse tutor
+
+## Full Flow Implementation for Allowing a Student User to Become a Tutor
+
+### **BecomeTutor Screen**
+- Career selector with autocomplete  
+- Skill selector filtered by career (dropdown connected to the backend)  
+- Weekly availability selector with day and time, converted to ISO 8601 for the backend  
+- Session price input  
+- Form validations with user-facing error messages  
+
+### **MVVM Architecture**
+- `BecomeTutorViewModel` manages all form state  
+- `UserRepository` performs three sequential backend calls:  
+  1. Activate tutor mode  
+  2. Update skills  
+  3. Update availability  
+- The view reacts to the ViewModel’s state through `Provider`  
+
+## 2.2 Kotlin
+### Juan Pablo (j.jerezz)
+### 1. Become a Tutor Flow
+
+This is a multi-step registration process that allows students to offer their services as tutors.
+
+- **Step-by-Step Configuration:** Users select their Faculty (Major), specific Skills, set their Hourly Price, and define their Weekly Availability.
+
+- **Offline Drafts:** Powered by `BecomeTutorDraftManager`, the app automatically saves progress to local storage. If the user closes the app or loses connection, they can resume exactly where they left off.
+
+- **Resilient Publishing:** The `publishProfile` function orchestrates several sequential API calls (updating major, skills, schedule, and price) using `Dispatchers.IO` to ensure the UI never freezes during the process.
+
+<img width="376" height="719" alt="Captura de pantalla de 2026-04-25 00-27-46" src="https://github.com/user-attachments/assets/f939cdd7-b0e7-41a2-9da2-565414bd9d62" />
+
+<img width="376" height="713" alt="Captura de pantalla de 2026-04-25 00-29-33" src="https://github.com/user-attachments/assets/f02ca09d-016c-4164-b7d6-964a01e0016c" />
+
+<img width="376" height="726" alt="Captura de pantalla de 2026-04-25 00-30-18" src="https://github.com/user-attachments/assets/02eb18ec-6a64-4970-8351-7935546a695c" />
+
+---
+
+### 2. Tutor Catalog (List)
+
+The catalog provides a high-performance searchable list of all available tutors.
+
+- **Smart Filtering:** Users can filter tutors by faculty (e.g., Engineering, Arts, Sciences) or search for specific names/subjects.
+
+- **Optimized Sorting:** Supports ordering tutors by "Best Rating" or "Lowest Price." These operations run on `Dispatchers.Default` to handle large lists without impacting UI fluidity.
+
+- **Pagination:** To save data and improve loading speeds, the list loads tutors in chunks (e.g., 10 at a time) as the user scrolls.
+
+<img width="376" height="746" alt="Captura de pantalla de 2026-04-25 00-31-55" src="https://github.com/user-attachments/assets/a250846c-1909-41ae-aaec-334226f5edfc" />
+
+---
+
+### 3. Tutor Details & Reviews
+
+This feature provides a deep dive into a tutor's profile and social proof.
+
+- **Detailed Profile:** Loads comprehensive information, including the tutor’s specialized skills and full schedule, utilizing a caching system (`LruCache`) to avoid unnecessary data usage.
+
+- **Review Creation:** Students who have completed a session can leave a rating and a comment. The system includes validation logic to ensure only eligible students can post reviews and prevents duplicate entries.
+
+- **Formatted Feedback:** Reviews are automatically formatted and displayed chronologically to help students make informed decisions.
+
+<img width="364" height="717" alt="Captura de pantalla de 2026-04-25 00-34-38" src="https://github.com/user-attachments/assets/e3a958c4-5f26-4a2b-a86f-2f9c32348425" />
+
+<img width="366" height="724" alt="Captura de pantalla de 2026-04-25 00-35-15" src="https://github.com/user-attachments/assets/30860ac9-a034-44dc-a069-17d1f3a0d66e" />
+
+<img width="379" height="746" alt="Captura de pantalla de 2026-04-25 00-35-53" src="https://github.com/user-attachments/assets/1535e72d-1659-465f-b7a0-84121ab6ad9d" />
+
+---
+
+### 4. Favorite Tutors
+
+A personalized management system for students to keep track of their preferred tutors.
+
+- **Optimistic UI:** When a user toggles the "Favorite" star, the UI updates instantly. If the background synchronization with the server fails, the app performs an automatic rollback to the previous state to maintain data integrity.
+
+- **Global Sync:** Favorites are linked to the user's account, ensuring they are available across different devices once the user logs in.
+
+<img width="375" height="616" alt="Captura de pantalla de 2026-04-25 00-32-57" src="https://github.com/user-attachments/assets/327887a5-f694-44c4-844d-49c844c7be53" />
+
+<img width="375" height="741" alt="Captura de pantalla de 2026-04-25 00-33-29" src="https://github.com/user-attachments/assets/d906f29d-447f-43e1-b610-ed7bc24ffda0" />
+
+### Nicolas:
+
+#### * Reservation Gateway:
+In order to allow users to scheduled tutoring sessions, I implemented a gateway through which, given the current available week (no sessions scheduled the same day nore on sundays), the tutors availability filtered from the backend, and the skills he/she offeres, scheduled a new session.
+
+<img width="373" height="817" alt="image" src="https://github.com/user-attachments/assets/4f04cf39-2f38-4100-b369-ac4cb151592a" />
+
+#### * Reservation Summary/QR confirmation:
+Furthermore, in case you were to check on the details of said session, I implemented a detailed view of the current status, date, and participants of the session. In case the session is pending (has not been cancelled nor confirmed, and the waiting time after the scheduled date has not past (2 hours)), the users can confirm they meet through a QR verification code. Said code is given to the tutor, while the user has the option tu scan it. Furthermore, the user can check on previous sessions filtering by days since the presented them, upto 30 days or more (all of them)
+
+<img width="369" height="777" alt="image" src="https://github.com/user-attachments/assets/da634578-fd93-42f6-9b0c-42572a7cd1c2" />
+<img width="373" height="620" alt="image" src="https://github.com/user-attachments/assets/21aa00d6-bbfa-49ef-83e1-228141875c58" />
+
+Additionally, I implemented a banner within the home page to advertise the user about his/her upcoming sessions, delivering lively the time pending to said sessions:
+
+<img width="373" height="486" alt="image" src="https://github.com/user-attachments/assets/f148e409-e5d2-46f8-94ce-5ddf906d939a" />
+
+
+#### * Smart feature/Tutor Recommendation:
+
+Along a search engine, we implemented an smart feature that, based on the recent searchs (detail tutors visited), recommends the users/tutors with the most similar profiles, based on a CounterVectorMatriz and the vectorized information of said tutors (find the closes cosine-distanced vectors without including the same searched tutors)
+
+<img width="349" height="257" alt="image" src="https://github.com/user-attachments/assets/ea43b7cc-7737-433e-9f95-c6a963915f90" />
+
+#### * Novelties/Notifications:
+
+Included previously push notification, but to ensure messaged were not lost after clicking on said notifications, we added a novelties views that serves a similar purpose, allowing to lively check on varied events as changes in tutor prices, sessions incoming, canceled/confirmed sesssions, etc. They are implemented througha global and view/limited firestore-sourced flow, which allow us to lively see the current number of unmarked novelties the user has received, marking them un the icon of the navigation dashboard, as well as filtering them by time received through firestore queries (also used for sessions).
+
+<img width="370" height="632" alt="image" src="https://github.com/user-attachments/assets/de40f658-a93d-4b86-bce0-8a4b4e854ef0" />
+<img width="530" height="111" alt="image" src="https://github.com/user-attachments/assets/c98575d8-fb80-40af-8197-6313092003bd" />
+
+
+#### * CA Feature/ LiveTheme:
+Using another kotlin flow and listener tied to a handlerthread, the app is constantly checking on light variation in the environment, in such way that if the surrounding is too bright, we switch to the light theme, while when it is too dark, it switches to the dark theme. The dynamic theme is options and can be replaced for the device-defined theme, unregistering the listener and closing the thread.
+
+<img width="369" height="688" alt="image" src="https://github.com/user-attachments/assets/a2fe154e-acf9-4cbc-a8b1-6d467f579778" />
+<img width="367" height="664" alt="image" src="https://github.com/user-attachments/assets/da9aabf8-c1ed-4ad6-98a7-4051897ce995" />
+
+
+
 ## Sprint 4
 ### Kotlin
   #### PQR Creation Form                                                                                                                                                                                                       
