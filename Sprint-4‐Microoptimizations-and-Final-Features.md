@@ -40,27 +40,136 @@ We can easily fix that by removing the extra container, while enforcing the orig
 | Session Details | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Session%20Details.png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Session%20Details.png" width="250"/> |
 | Listings (General) | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Listings%20(General).png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Listings%20(General).png" width="250"/> |
 
-Furthermore, the use of Scaffold for an easier layout also imposed an extra layer, specially on the edit views or become tutor views, which all tended to use Scaffold (that without mentioning the main Screen is mainly a Scaffold. 
-<img width="351" height="199" alt="image" src="https://github.com/user-attachments/assets/9dcf8398-d9ca-4791-9148-dc4ee1c7e68b" />
-
-
-This is because this composable paints its background by default, so we had to avoid this by ensuring they were transparent though its container color:
-
-<img width="663" height="57" alt="image" src="https://github.com/user-attachments/assets/975368b7-2511-442c-9823-ccd1c1b3edbe" />
-
-Given that almost every view had a Scaffold, as well as the main screen view, this reduces several layers among multiple views:
-
-| View | Before | After |
-|---|---|---|
-| Home | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Home.png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Home.png" width="250"/> |
-| Novelties | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Novelties.png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Novelties.png" width="250"/> |
-| Profile | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Profile.png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Profile.png" width="250"/> |
-| Login | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Login.png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Login.png" width="250"/> |
-
-While it may not be perfect, It certainly reduce excesive ammount of overdraw around all views, serving as an effective microoptimization
 
 ### Memory Management
 ### (Multi)Threading
+<img width="1848" height="981" alt="Captura de pantalla de 2026-05-23 03-44-34" src="https://github.com/user-attachments/assets/c5207b8d-66b0-45fc-bda7-b707fe53389a" />
+
+#### 1. Analysis Methodology
+The trace was recorded with Simpleperf using two simultaneous events:
+**cpu-clock** (CPU cycle samples every ~10 ms) and **sched:sched_switch**
+(kernel-level thread context switches). The binary was inspected with `strings`
+to extract method symbols present in sampled call stacks. Each appearance of a
+symbol means that method was **actively executing on the CPU** during a sample.
+A baseline was established: most ViewModels appear **2 times** in the symbol
+set (e.g. `AgendaViewModel.`, `HomeViewModel.`). Symbols exceeding
+that baseline were flagged as anomalies.
+| Symbol | CPU samples | Interpretation |
+|--------|-------------|----------------|
+| `AgendaViewModel.` | 2× | Normal baseline |
+| `HomeViewModel.` | 2× | Normal baseline |
+| `PqrListViewModel.` | **6×** | n 3× above baseline |
+| `TutorViewModel.` | **6×** | n 3× above baseline |
+| `PqrViewModelFactory.create` | **6×** | n 3× above baseline |
+| `listenToUserSessions$1.invoke` | **4×** | n concurrent with 2 others |
+| `listenToReviews$1.invoke` | **4×** | n concurrent with 2 others |
+| `listenToUnreadNovelties$1.invoke` | **4×** | n concurrent with 2 others |
+| `flatMapLatest$1.invoke` (ReviewListVM) | **4×** | n 2 restarts per reload |
+---
+#### 2. Finding 1 — Concurrent Fetches from ViewModel Recreation
+> **Profiling evidence:** `PqrListViewModel.` → **6 CPU samples** (3× the
+> 2-sample baseline). `PqrViewModelFactory.create` → **6 CPU samples**.
+### Diagnosis
+`PqrListViewModel` appears 6 times in the trace, indicating it was constructed
+at least 3 times during the session. Each construction fires `fetchPqrs()` in
+`init {}`. Without a cancellation guard, if the previous ViewModel was not
+destroyed before a new one started, **both fetches run concurrently**: two
+parallel Firestore reads for the same data, with two `_uiState` updates arriving
+in non-deterministic order.
+### Fix — `PqrListViewModel.kt`
+```kotlin
+// Before
+fun fetchPqrs() {
+val userId = AuthHolder.authRepo.getCurrentUserId() ?: return
+viewModelScope.launch {
+_uiState.update { it.copy(isLoading = true) }
+// Firestore fetch...
+}
+}
+// After
+private var fetchJob: Job? = null
+fun fetchPqrs() {
+val userId = AuthHolder.authRepo.getCurrentUserId() ?: return
+fetchJob?.cancel() // cancel in-flight fetch
+fetchJob = viewModelScope.launch {
+_uiState.update { it.copy(isLoading = true) }
+// Firestore fetch...
+}
+}
+```
+**Effect:** Eliminates the race condition where two Firestore calls update
+`_uiState` in non-deterministic order.
+---
+#### 3. Finding 2 — Double-Emit Causing Redundant flatMapLatest Restarts
+> **Profiling evidence:** `ReviewListViewModel$listenReviews$1$invokeSuspend`
+> `$$inlined$flatMapLatest$1.invoke` → **4 CPU samples**. Each invocation
+> cancels and relaunches an inner coroutine.
+### Diagnosis
+`reLoadReviews()` forced a re-emission by assigning `null` then the original
+value back to `_dayFilter`. This produces **two distinct emissions** from
+`combine()`, each restarting the `flatMapLatest` inner coroutine — the first
+is cancelled mid-execution and discarded. With 2 reload events during the
+session, the lambda appears **4 times** instead of the expected 2.
+### Fix — `ReviewListViewModel.kt`
+```kotlin
+// Before
+fun reLoadReviews() {
+_uiState.update { it.copy(error = "") }
+val current = _dayFilter.value
+_dayFilter.value = null // emit 1 → restarts flatMapLatest
+_dayFilter.value = current // emit 2 → restarts flatMapLatest
+}
+// After
+private val _refreshTrigger = MutableSharedFlow(extraBufferCapacity = 1)
+fun reLoadReviews() {
+_uiState.update { it.copy(error = "") }
+_refreshTrigger.tryEmit(Unit) // exactly 1 emit
+}
+// In listenReviews():
+combine(
+_isTutor, _dayFilter,
+_refreshTrigger.onStart { emit(Unit) }
+) { t, d, _ -> Pair(t, d) }
+.flatMapLatest { ... }
+```
+**Effect:** Each `reLoadReviews()` call triggers exactly **one** flatMapLatest
+invocation instead of two. Cancelled mid-flight coroutines are eliminated.
+---
+## 4. Finding 3 — Three Firestore Listeners Executing Simultaneously
+> **Profiling evidence:** Three Firestore callback lambdas appear at the same
+> frequency (**4× each**) within the same trace window.
+### Diagnosis
+All three listeners are `callbackFlow` implementations. The Firestore SDK
+dispatches snapshots on its own thread pool. When all three receive an update
+simultaneously (e.g. initial snapshot on session start), their callbacks run
+in parallel. The default `callbackFlow` buffer is `Channel.BUFFERED` (64 slots),
+so if Firestore sends rapid snapshots while the collector is busy, they
+**accumulate in the buffer** and each triggers a redundant `_uiState` update.
+### Fix — `ReservationsFireStoreManager.kt`, `ProfileListsFireStoreManager.kt`,
+`NoveltyFirestoreManager.kt`
+```kotlin
+// Before
+fun listenToUserSessions(...): Flow> = callbackFlow {
+// query + addSnapshotListener...
+awaitClose { registration.remove() }
+}
+// After
+fun listenToUserSessions(...): Flow> = callbackFlow {
+// query + addSnapshotListener...
+awaitClose { registration.remove() }
+}.conflate() // only latest snapshot delivered when collector is busy
+```
+**Effect:** Intermediate Firestore snapshots are discarded when the collector
+is busy. The final state is always correct (most recent snapshot) with fewer
+CPU cycles and fewer redundant `_uiState` updates.
+---
+#### 5. Change Summary
+| # | Finding | Trace symbol | Samples | Modified file |
+|---|---------|--------------|---------|---------------|
+| 1 | Concurrent fetches from ViewModel recreation | `PqrListViewModel.` 6×, `PqrViewModelFactory.create` 6× | 6× | `PqrListViewModel.kt` |
+| 2 | Double-emit causing redundant `flatMapLatest` restarts | `listenReviews$flatMapLatest$1.invoke` 4× | 4× | `ReviewListViewModel.kt` |
+| 3 | 3 simultaneous Firestore listeners with buffered channel | `listenToUserSessions$1`, `listenToReviews$1`, `listenToUnreadNovelties$1` (4× each) | 4× each | `ReservationsFireStoreManager.kt`, `ProfileListsFireStoreManager.kt`, `NoveltyFirestoreManager.kt` |
+
 ## Flutter
 # UI Rendering Micro-Optimization – Tutor Catalog
  
@@ -320,25 +429,9 @@ Detail screens opened from the history lists. Each reads its record cache-first 
 ## Flutter:
 ### Diego
 #### Caching (Memory)
-  `DetailCacheService` keeps the last 20 reservation/PQR details in an in-memory
-  LRU map (remove, insert at front, trim on overflow). Reopening a detail reads
-  from RAM, with no extra Firestore call.
-
-  #### Local Storage
-  Firestore offline persistence is the on-disk store. `main.dart` sets
-  `persistenceEnabled: true` and caps `cacheSizeBytes` at 100 MB. The detail pages
-  read this disk cache when the device is offline.
-
-  #### Multithreading
-  `reservation_detail_viewmodel.dart` and `agenda_viewmodel.dart` load their
-  records with `Future.wait` instead of one await after another. Non-critical
-  startup work runs from `addPostFrameCallback` in `main.dart`, after the first
-  frame.
-
-  #### Eventual Connectivity
-  The detail pages subscribe to `ConnectionService.connectionStream` and show an
-  offline banner. Reads fall back to the Firestore disk cache, so a detail opened
-  earlier still loads without a connection.
+#### Local Storage
+#### Multithreading
+#### Eventual Connectivity
 
 
 ## Carlos
