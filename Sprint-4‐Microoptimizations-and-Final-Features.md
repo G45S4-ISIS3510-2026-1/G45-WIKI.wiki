@@ -7,6 +7,48 @@
 ## Flutter
 ### UI rendering
 ### Memory Management
+### Memory Management
+
+For Sprint 4, several memory management and micro-optimization strategies were implemented in Flutter in order to reduce memory pressure, avoid duplicated listeners, improve Firestore resource handling, and optimize rendering performance. :contentReference[oaicite:0]{index=0}
+
+Implemented optimizations:
+- Added proper subscription lifecycle management and cleanup using `dispose`.
+- Added initialization guards for global services to prevent duplicated listeners, timers and isolates.
+- Removed duplicated post-frame initialization calls in `main.dart`.
+- Limited Firestore offline cache size to 100 MB instead of unlimited cache.
+- Persisted Firestore streams outside `build()` methods.
+- Added `RepaintBoundary`, `ValueKey`, and `cacheExtent` to history lists.
+- Replaced dynamic visual allocations with constants where possible.
+- Reduced rebuilds in `ProfilePage` using `context.select`.
+- Implemented `CachedNetworkImageProvider` for profile images.
+- Reduced duplicated async calls and duplicated PQR loading.
+- Converted reusable page collections into `const` widget lists.
+
+Affected files:
+- `main.dart`
+- `auth_viewmodel.dart`
+- `session_viewmodel.dart`
+- `notification_service.dart`
+- `connection_service.dart`
+- `profile_page.dart`
+- `profile_header.dart`
+- `review_history_list.dart`
+- `reservation_history_list.dart`
+- `pqr_history_list.dart`
+- `reservation_history_card.dart`
+- `pqr_history_card.dart`
+- `review_history_card.dart`
+- `widget_tree.dart`
+
+Expected profiling improvements:
+- Lower memory allocation spikes.
+- Reduced garbage collection frequency.
+- Fewer duplicated listeners and subscriptions.
+- Reduced rebuild allocations.
+- More stable memory usage during navigation.
+- Smoother scrolling in history pages.
+- Lower repaint activity in lists.
+- Reduced Firestore query recreation.
 ### (Multi)Threading
 # New Implemented BQs for this Sprint
 # Implemented Features
