@@ -48,6 +48,9 @@ This is because this composable paints its background by default, so we had to a
 
 <img width="663" height="57" alt="image" src="https://github.com/user-attachments/assets/975368b7-2511-442c-9823-ccd1c1b3edbe" />
 
+Given that almost every view had a Scaffold, as well as the main screen view, this reduces several layers among multiple views:
+
+
 ### Memory Management
 ### (Multi)Threading
 ## Flutter
