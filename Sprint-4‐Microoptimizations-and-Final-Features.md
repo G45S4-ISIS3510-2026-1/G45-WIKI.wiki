@@ -57,6 +57,7 @@ Given that almost every view had a Scaffold, as well as the main screen view, th
 | Profile | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Profile.png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Profile.png" width="250"/> |
 | Login | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/before/Login.png" width="250"/> | <img src="https://raw.githubusercontent.com/G45S4-ISIS3510-2026-1/G45-WIKI/main/assets/overdraws/after/Login.png" width="250"/> |
 
+While it may not be perfect, It certainly reduce excesive ammount of overdraw around all views, serving as an effective microoptimization
 
 ### Memory Management
 ### (Multi)Threading
