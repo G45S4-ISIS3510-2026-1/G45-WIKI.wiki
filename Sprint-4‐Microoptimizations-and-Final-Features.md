@@ -577,7 +577,13 @@ Using another kotlin flow and listener tied to a handlerthread, the app is const
   - Notifications regarding a upcoming or modified sessions will guide the user to the session detail upon app launch
   - Notifications regarding a upcoming or modified aspect of a tutor will guide the user to the tutor profile upon app launch
   #### Agenda Section-Nicolas
-  -User can now scatter around dates
+  -User can now scatter around dates for previous precise sessions, either through a week banner or choosing an specifc date through the calendar option.
+ - Furthermore, tutors can also check the availability currently used, displaying slots from 7 to 20.
+
+<img width="345" height="652" alt="image" src="https://github.com/user-attachments/assets/49a593f0-cee8-4ac2-bd9f-337199ce5288" />
+
+<img width="341" height="628" alt="image" src="https://github.com/user-attachments/assets/66b69044-58cb-486f-ba61-0f0806fd33ab" />
+
 
 ### Flutter
 ## Carlos
