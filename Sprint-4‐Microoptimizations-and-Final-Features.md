@@ -663,9 +663,20 @@ The Agenda View defines new methods onto the firestore manager for reservations,
 <img width="776" height="507" alt="image" src="https://github.com/user-attachments/assets/ec836bc1-70e4-4a36-b83e-aa8ddf5d8241" />
 <img width="612" height="793" alt="image" src="https://github.com/user-attachments/assets/f56f4d14-a1b7-4421-a775-1280a54930b1" />
 
-This database also persist changes like updated prices or availability.
+This database also persist changes like updated prices or availability, allowing updated to be faster given the current value can be retrieved almost instantly for reference.
 
 #### Multithreading
+
+On one hand, the correct use of Dispatchers.IO for network and local storage along with the Dispatcher.Main to update the ViewModel state, which directly affects the UI. Al within the scope of the viewmodel assigned to the new Views. For example, we have its use in the data fetching for the agenda screen:
+
+<img width="1045" height="390" alt="image" src="https://github.com/user-attachments/assets/bea6c460-9de6-467e-aebd-05f3c5cf458f" />
+
+Furthermore, the FCM custom service works in a background thread upon new messages received, along with a runBlocking within an IO Dispatcher. This worked as an syncronous execution of the coroutine, which allowed the service to fetch and render the image of the corresponding peer. The reason we did not simply use the service lifecycle or "main thread" as it was in background was that its lifecycle was very short, leaving no time to fetch the image, furthermore preventing the notification builder from even initiating the notification.
+
+<img width="984" height="433" alt="image" src="https://github.com/user-attachments/assets/c1cc030f-ea8b-4c42-8eb3-91a6a15cae24" />
+
+
+
 #### Eventual Connectivity
 ### Santiago
 #### Caching (Memory)
