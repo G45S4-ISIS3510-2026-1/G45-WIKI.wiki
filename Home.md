@@ -14,3 +14,5 @@ Welcome to the G45-WIKI wiki!
 [Sprint 2 - App Implementation](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Sprint-2-%E2%80%93-Initial-App-Implementation)
 
 [Sprint 3 - App Implementation and Definition](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Sprint-3-–-Eventual-Connectivity,-Multithreading,-Local-Storage-and-Caching)
+
+[Sprint 4 - Microop and final features](https://github.com/G45S4-ISIS3510-2026-1/G45-WIKI/wiki/Sprint-3-–-Eventual-Connectivity,-Multithreading,-Local-Storage-and-Caching)
