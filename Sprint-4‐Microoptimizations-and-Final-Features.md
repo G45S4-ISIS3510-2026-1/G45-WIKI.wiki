@@ -198,6 +198,23 @@ After implementing the optimizations, profiling showed:
 The optimizations focused mainly on rendering stability, widget lifecycle management, Firestore cache handling, and reducing unnecessary rebuilds rather than aggressively minimizing memory usage. The final result produced a smoother and more stable experience during repeated navigation and scrolling scenarios.
 
 ### (Multi)Threading
+#### Diego 
+The history detail pages load their data in parallel instead of in series. `reservation_detail_viewmodel.dart` and `agenda_viewmodel.dart` group their Firestore/network calls in `Future.wait`. Non-critical startup work (analytics) runs from `addPostFrameCallback` in `main.dart`, after the first frame.
+
+#### Carlos
+Favorites fetches all favorited tutors at once. `favorites_page.dart` maps the saved IDs to `getUserById` and joins them with `Future.wait`, instead of awaiting each one in a loop. A per-ID try/catch drops failed fetches:
+
+    final fetched = await Future.wait(
+      favIds.map((id) async {
+        try { return await repo.getUserById(id); }
+        catch (_) { return null; }
+      }),
+    );
+      final tutors = fetched.whereType<User>().toList();
+
+#### Mateo
+The code uses two isolates. `notification_service.dart` decodes the notification image via`compute(downloadImage, ...)`, off the UI isolate. `conection_service.dart` uses `Isolate.spawn` for a connectivity poller that reports over a `SendPort`/`ReceivePort`.
+
 # New Implemented BQs for this Sprint
 # Implemented Features
 ## Sprint 2
@@ -257,6 +274,11 @@ Created files:
 - `review_history_page.dart`
 - `review_history_list.dart`
 - `review_history_card.dart`
+
+## Diego
+
+### Reservation / PQR detail
+Detail screens opened from the history lists. Each reads its record cache-first (`DetailCacheService` + Firestore offline) and loads related data with `Future.wait`. Both react to `ConnectionService` and show an offline banner. Files: `reservation_history_detail_page.dart`, `pqr_detail_page.dart`, `detail_cache_service.dart`.
 
 ---
 
